@@ -29,3 +29,7 @@ IDs independem do texto e da posição de uma linha derivada. Alterações prese
 ## Termos para Q2 e Q3
 
 Comportamento esperado decorre de regras e atribuições documentadas. Comportamento típico é o padrão empírico observado em um recorte de referência definido. Comportamento observado é a conduta registrada em um episódio específico. Comparar essas três referências por agente e papel, documentando exceções e limitações de exposição.
+
+## Limite de publicação (Og, 06/12/2026)
+
+O GitHub é público. A coleção completa com trechos originais e os resultados que contenham conteúdo do corpus ficam em ambiente local/Drive autorizado; a projeção pública usa os mesmos IDs, versões, hashes e caminhos internos, sem trechos do corpus nem URLs/IDs de acesso ao Drive. Não comitar originais, saídas de notebook com esses conteúdos ou credenciais. O W2 documenta a transformação entre projeções e testa integridade e resolução local. Rastreabilidade para colaboradores autorizados não equivale a publicação integral.
