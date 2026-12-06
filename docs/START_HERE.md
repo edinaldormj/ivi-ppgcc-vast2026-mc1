@@ -1,0 +1,16 @@
+# Comece aqui · MC1 TenantThread
+
+**Base de trabalho:** Plano Diretor v0.3 e fundação W1. Consulte o [estado](status.md) e o [relatório público](works/relatorio-w1.md) antes de executar uma tarefa. O Og coordena e avalia cada incremento.
+
+1. Leia o [plano](plan.md), as [decisões](decisions.md) e o [requisito](requirements.csv) associado à sua [issue](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues).
+2. Identifique o insumo pelo [manifesto de integridade](../data/manifest.json). No Drive já compartilhado com a equipe, abra **Desafio-Final → Work 1 — Fundação → W01_Manifesto_de_insumos_v01.json** para obter os endereços dos originais. O índice do Drive também aponta para esta página.
+3. Siga a [reprodução do ambiente](../data/README.md). Receba do Og um [pacote versionado](templates.md) com objetivo, entradas, cenários, limites e aceite. O pacote de investigação independente exclui as narrativas dos benchmarks.
+4. Use o [contrato do Evidence Ledger](evidence.md), a [rastreabilidade](traceability.csv) e a [revisão por PR](configuracao.md). O [documento de transição](works/transicao-w2.md) identifica as dependências para W2.
+
+## Conhecimento herdado
+
+No Drive, abra **Work 0 — Seleção e transferência de conhecimento**. Leia 00 para orientação geral, 01 para o diagnóstico dos dados e limites dos artefatos, 02 para o histórico de escolha e 03 para a validação e as referências de design. As revisões originais e os links constam do manifesto de acesso. As respostas de terceiros são reservadas à revisão metodológica.
+
+## Navegação dos colaboradores
+
+O guia do Drive chama-se **LEIA PRIMEIRO — MC1 | Guia de colaboração**, na pasta **Og — Organização geral**. A [Wiki](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/wiki) está habilitada como ponto de navegação complementar. As versões oficiais do plano, das decisões e dos pareceres ficam nesta árvore Git.

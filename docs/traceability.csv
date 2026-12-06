@@ -1,0 +1,18 @@
+requisito,tarefa,work,fonte,artefato_previsto,claim_ids,evidencia_de_verificacao,estado,github_issue
+Q1,T05,W3,formulário,"Linha do tempo, explicação causal qualificada e registros vinculados",,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/5
+Q2,T06,W3,formulário,"Baseline explícita com recorte, exposição e comparação por papel",,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/6
+Q3,T07,W3,formulário,"Comparações datadas, fontes das regras e limites sobre ausência de registro",,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/7
+V01,T12,W6,formulário,Proveniência de cada fonte empírica verificada,,,condicional à submissão,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/12
+V02,T12,W6,formulário,Checklist caso haja submissão ao evento,,,condicional à submissão,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/12
+V03,T12,W6,formulário,Metadados do formulário revisados se houver submissão,,,condicional à submissão,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/12
+A01,T11,W5,orientação informada,Vídeo abre e apresenta resultados das três questões,,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/11
+A02,T11,W5,preferência do proprietário,Arquivos coerentes e referências cruzadas; reprodução testada,,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/11
+A03,T12,W6,cronograma,Entrega revisada dentro do prazo acadêmico,,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/12
+P01,T01,W2,D-07/D-10/D-12,"Chaves, nulos, campos e contagens reconciliados",,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/1
+P02,T02,W2,D-11,"Todos os 749 valores localizáveis, com 174 candidatos separados",,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/2
+P03,T03,W2,D-09,Claim percorre link e registro até o original e tem revisão,,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/3
+P04,T04,W2,D-02/D-03,Notebook reproduz uma vista e recupera o registro original,,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/4
+P05,T08,W3,D-12/D-15,Divergências adjudicadas e resultados por cenário,,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/8
+P06,T10,W4,D-06/D-16,"Vista legível, protocolo, resultados e limitações",,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/10
+P07,W1,W1,D-04/D-13/D-14,"Guia, fontes oficiais, manifesto, GitHub privado e backlog verificáveis",,docs/works/relatorio-w1.md,entregue para avaliação do Og,
+P08,T09,W4,D-03,"Protótipos com legenda, filtros e retorno à origem",,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/9

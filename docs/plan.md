@@ -1,0 +1,114 @@
+# Plano Diretor v0.3
+
+**VAST Challenge 2026 · MC1 TenantThread | IVI · PPGCC/UFPA**
+
+## Objetivo e recorte
+
+Explicar, por análise visual reproduzível, como uma publicação ultrapassou os controles de embargo. A conclusão sobre conduta deliberada, falha sistêmica, combinação de fatores ou insuficiência de evidências permanece aberta. O Retention Optimizer contextualiza a crise. O corpus empírico consiste nas comunicações, participantes e contexto ambiental das 23 rodadas.
+
+A unidade de coordenação é o Work. Uma tarefa resolve uma parte delimitada; uma iteração é o ciclo de execução e revisão; o incremento é seu produto utilizável. O marco corresponde ao aceite ou a uma entrega identificada por versão.
+
+## Produtos e precedência
+
+Vídeo de apresentação dos resultados informado pelo professor. Relatório técnico-acadêmico central, notebook Colab/Jupyter, slides e vídeo são os produtos preferidos do proprietário. O formato acadêmico detalhado e a rubrica do professor seguem em aberto. Aplicação web própria é opcional. As condições do formulário do evento têm trilha separada na [matriz de requisitos](requirements.csv).
+
+## Plano por Work
+
+| Work | Objetivo | Entrada e dependência | Atividades e entregáveis | Responsável | Prioridade | Critério de aceite |
+|---|---|---|---|---|---|---|
+| W0 | Selecionar desafio e transferir conhecimento | ZIPs e análises anteriores | Documentos 00–03 e auditoria histórica no Drive | Proprietário + W0 | Concluído | Documentos e originais identificáveis |
+| W1 | Habilitar colaboração reproduzível | Transição W0, mandato v0.3 | A: Git/Drive. B: plano, matrizes e contratos. C: ambiente, teste, backlog e transição | ChatGPT Work 1 + Og | Prioridade imediata | Reproduzir auditoria, conferir E01–E14 e registrar exceções |
+| W2 | Entregar primeira fatia executável | Aceite W1, manifesto, JSON e normalização auditada | Integrar contexto e participantes; reconstruir relações com origem preservada; ligar um registro a uma alegação revisável e uma vista | ChatGPT Works; Claude em engenharia | Crítico | Do original à vista e de volta ao ID; testes de contagem, cenário e integridade |
+| W3 | Responder às três questões | MVP W2, registros, cenários e rubrica | Q1: sequência e decisões; Q2: referência empírica por agente; Q3: episódios prévios e lacunas. Conduzir revisão independente | ChatGPT Works; Gemini e Grok em revisão | Crítico, em paralelo a W4 | Alegações com evidências, alternativas e impacto S0–S2; divergências registradas |
+| W4 | Testar o desenho visual e a explicitação da incerteza | MVP W2 e amostras rastreáveis de W3 | Prototipar vistas de sequência, comparação e sinais; comparar duas versões da mesma vista nas mesmas tarefas | ChatGPT Works; Kimi em design | Paralelo após MVP | Conseguir recuperar um registro, distinguir hipótese/observação e explicar divergências; documentar limites do ensaio |
+| W5 | Integrar argumentos e produtos acadêmicos | Resultados W3 + W4 revisados | Costurar relatório, notebook executável, figuras, slides e roteiro/gravação do vídeo | ChatGPT Works + proprietário | Crítico após as duas frentes | Q1–Q3 cobertas; referências cruzadas resolvem; versão candidata ao aceite |
+| W6 | Verificar reprodução e preparar entrega | Versão candidata W5 e critérios acadêmicos vigentes | Reexecutar notebook, conferir afirmações, cenários, créditos, vídeo e abertura dos arquivos | Revisor independente + Og; proprietário entrega | Crítico; contingência ao final | Parecer, limites, artefatos acessíveis e concordância do proprietário antes da entrega |
+
+## Integração e dimensionamento
+
+Usar uma issue por resultado testável, uma branch curta e revisão por PR. O executor identifica versão dos insumos, teste e risco residual. O Og registra aceite, ressalva ou devolução e atualiza o estado. O proprietário decide ampliação de escopo. Durante W3/W4, revisar conjuntamente as vistas quando o comportamento de uma hipótese depender do cenário. A evidência poderá exigir retorno ao W2.
+
+Estimativa inicial de esforço relativo: W1 médio, W2 e W3 altos, W4 médio com extensão experimental ajustável, W5 médio e W6 médio. Horas humanas disponíveis ainda não confirmadas. Priorizar o percurso completo pelas três perguntas. Se a reserva diminuir, reduzir a sofisticação visual e manter reprodução e revisão. Riscos e medidas por frente estão em [risks.md](risks.md).
+
+## A · Desenvolvimento por incrementos
+
+O aceite da solução mínima libera duas frentes. Divergências entre o desenho e os dados retornam à investigação.
+
+```mermaid
+flowchart TD
+W0[Transição W0] --> W1[Fundação W1]
+W1 --> G[Aceite do Og]
+G --> W2[Solução mínima W2]
+W2 --> W3[Investigação W3]
+W2 --> W4[Design W4]
+W4 --> W3
+W3 --> W5[Consolidação W5]
+W4 --> W5
+W5 --> W6[Auditoria W6]
+```
+
+## B · Ciclo de uma iteração
+
+Cada ciclo começa com uma questão delimitada e termina com um incremento passível de revisão.
+
+```mermaid
+flowchart TD
+I[Issue e critério] --> P[Produzir incremento]
+P --> T[Testar e registrar limites]
+T --> R{Og aceita?}
+R -->|Ajustar| P
+R -->|Aceitar| M[Integrar e atualizar estado]
+M --> I
+```
+
+## C · Colaboração
+
+O Og entrega a cada executor apenas os insumos da tarefa. O revisor recebe evidências primárias e registra discordâncias antes de consultar opiniões alheias.
+
+```mermaid
+flowchart TD
+D[Drive e originais] --> O[Og e pacote versionado]
+G[GitHub e backlog] --> O
+O --> E[Executor da tarefa]
+O --> R[Revisor independente]
+E --> A[Og avalia divergências]
+R --> A
+A --> G
+A -->|Escopo ou impasse| P[Proprietário]
+```
+
+## D · Dos registros às conclusões
+
+Cada conclusão poderá ser percorrida no sentido inverso até o texto e o campo do JSON de origem.
+
+```mermaid
+flowchart TD
+B[JSON e manifesto] --> R[Registros com ID]
+R --> S[Cenários S0 S1 S2]
+R --> L[Vínculos de evidência]
+S --> L
+L --> H[Alegações e alternativas]
+H --> V[Revisão e sustentação]
+V --> F[Figuras e respostas]
+V -->|Reexaminar| L
+```
+
+## E · Dependências e caminho crítico
+
+Meta interna em 18/12. Dias 19 e 20 reservados à contingência. Entre W2 e W5, a frente que terminar por último determina a conclusão da etapa.
+
+```mermaid
+flowchart TD
+A[W1 e aceite] --> B[W2 e MVP]
+B --> C[W3 e revisão]
+B --> D[W4 e experimento mínimo]
+C --> E[W5 e consolidação]
+D --> E
+E --> F[W6 e auditoria]
+F --> I[Meta 18 dez]
+I --> J[Entrega até 20 dez]
+```
+
+## Condições de saída
+
+Ao encerrar cada incremento, registrar o requisito, o produto localizado, os testes realizados, o estado das alegações e a versão de integração. Entrega acadêmica prevista até 20/12/2026. As datas intermediárias cedem aos critérios de aceite. [Decisões D-01 a D-17](decisions.md) · [Estado corrente](status.md)
