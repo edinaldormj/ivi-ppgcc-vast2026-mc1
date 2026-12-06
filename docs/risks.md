@@ -8,5 +8,5 @@
 | W2–W3 | Contexto/participantes incompletos ou horários sem fuso explícito | Preservar os campos por rodada, documentar ausências e manter os horários como registrados. |
 | W3 | Confundir intenção, fala e execução; ancoragem no benchmark | Revisores voltam ao campo original, procuram eventos corroborantes e trabalham sem conclusões de terceiros. |
 | W3–W4 | Linha no tempo sugere causalidade; cenário altera interpretação | Rotular tipo de relação e mostrar a sensibilidade e a sustentação por alegação. |
-| W4 | Ensaio exploratório ou dependência lenta compromete o prazo | Og reduz a extensão, fixa as tarefas de leitura e preserva o experimento mínimo. |
+| W4 | Ensaio exploratório ou dependência lenta compromete o prazo | Og reduz a extensão, fixa as tarefas de leitura se houver ensaio; pode dispensá-lo, preservando a explicitação da incerteza. |
 | W5–W6 | Exigência acadêmica indefinida ou notebook depende de conta | Proprietário confirma rubrica; W6 testa acesso a partir da perspectiva do avaliador e documenta a entrega. |
