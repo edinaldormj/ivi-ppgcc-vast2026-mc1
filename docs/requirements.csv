@@ -14,5 +14,5 @@
 "P04","Projeto","D-02/D-03","Fatia vertical mínima com visualização e retorno à evidência","W2","Notebook reproduz uma vista e recupera o registro original","T04"
 "P05","Projeto","D-12/D-15","Revisão independente e ensaio de sensibilidade às relações candidatas","W3","Divergências adjudicadas e resultados por cenário","T08"
 "P06","Projeto","D-06/D-16","Design e ensaio ajustável de incerteza, com tarefas iguais nas duas vistas","W4","Vista legível, protocolo, resultados e limitações","T10"
-"P07","Projeto","D-04/D-13/D-14","Fundação versionada e acessível ao novo executor","W1","Guia, fontes oficiais, manifesto, GitHub privado e backlog verificáveis","W1"
+"P07","Projeto","D-04/D-13/D-14","Fundação versionada e acessível ao novo executor","W1","Guia, fontes oficiais, manifesto, GitHub público com edição restrita ao escopo autorizado e backlog verificável","W1"
 "P08","Projeto","D-03","Definir representações adequadas às tarefas de Q1–Q3","W4","Protótipos com legenda, filtros e retorno à origem","T09"

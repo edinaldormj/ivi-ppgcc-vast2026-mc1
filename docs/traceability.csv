@@ -14,5 +14,5 @@ P03,T03,W2,D-09,Claim percorre link e registro até o original e tem revisão,,,
 P04,T04,W2,D-02/D-03,Notebook reproduz uma vista e recupera o registro original,,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/4
 P05,T08,W3,D-12/D-15,Divergências adjudicadas e resultados por cenário,,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/8
 P06,T10,W4,D-06/D-16,"Vista legível, protocolo, resultados e limitações",,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/10
-P07,W1,W1,D-04/D-13/D-14,"Guia, fontes oficiais, manifesto, GitHub privado e backlog verificáveis",,docs/works/relatorio-w1.md,entregue para avaliação do Og,
+P07,W1,W1,D-04/D-13/D-14,"Guia, fontes oficiais, manifesto, GitHub público com edição restrita ao escopo autorizado e backlog verificável",,docs/works/relatorio-w1.md,entregue para avaliação do Og,
 P08,T09,W4,D-03,"Protótipos com legenda, filtros e retorno à origem",,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/9
