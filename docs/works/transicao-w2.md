@@ -1,6 +1,6 @@
 # Transição para o Work 2
 
-**Situação em 06/12/2026.** Este documento prepara a próxima equipe. O início depende do parecer do Og e da autorização correspondente. Adotar o Plano Diretor v0.3 e a base de referência W1.
+**Situação em 06/12/2026.** Este documento prepara a próxima equipe. O parecer do Og aceitou W1 com ressalvas não impeditivas; o início depende da autorização do proprietário. Consulte o [parecer](parecer-og-w1.md) e o [prompt](prompt-w2.md). Adotar o Plano Diretor v0.3 e a base de referência W1.
 
 ## Entradas
 
