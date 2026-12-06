@@ -20,7 +20,7 @@ Vídeo de apresentação dos resultados informado pelo professor. Relatório té
 | W1 | Habilitar colaboração reproduzível | Transição W0, mandato v0.3 | A: Git/Drive. B: plano, matrizes e contratos. C: ambiente, teste, backlog e transição | ChatGPT Work 1 + Og | Prioridade imediata | Reproduzir auditoria, conferir E01–E14 e registrar exceções |
 | W2 | Entregar primeira fatia executável | Aceite W1, manifesto, JSON e normalização auditada | Integrar contexto e participantes; reconstruir relações com origem preservada; ligar um registro a uma alegação revisável e uma vista | ChatGPT Works; Claude em engenharia | Crítico | Do original à vista e de volta ao ID; testes de contagem, cenário e integridade |
 | W3 | Responder às três questões | MVP W2, registros, cenários e rubrica | Q1: sequência e decisões; Q2: referência empírica por agente; Q3: episódios prévios e lacunas. Conduzir revisão independente | ChatGPT Works; Gemini e Grok em revisão | Crítico, em paralelo a W4 | Alegações com evidências, alternativas e impacto S0–S2; divergências registradas |
-| W4 | Testar o desenho visual e a explicitação da incerteza | MVP W2 e amostras rastreáveis de W3 | Prototipar vistas de sequência, comparação e sinais; comparar duas versões da mesma vista nas mesmas tarefas | ChatGPT Works; Kimi em design | Paralelo após MVP | Conseguir recuperar um registro, distinguir hipótese/observação e explicar divergências; documentar limites do ensaio |
+| W4 | Testar o desenho visual e a explicitação da incerteza | MVP W2 e amostras rastreáveis de W3 | Prototipar vistas de sequência, comparação e sinais; se viável, comparar duas versões da mesma vista nas mesmas tarefas | ChatGPT Works; Kimi em design | Paralelo após MVP | Conseguir recuperar um registro, distinguir hipótese/observação e explicar divergências; documentar limites do ensaio, se realizado |
 | W5 | Integrar argumentos e produtos acadêmicos | Resultados W3 + W4 revisados | Costurar relatório, notebook executável, figuras, slides e roteiro/gravação do vídeo | ChatGPT Works + proprietário | Crítico após as duas frentes | Q1–Q3 cobertas; referências cruzadas resolvem; versão candidata ao aceite |
 | W6 | Verificar reprodução e preparar entrega | Versão candidata W5 e critérios acadêmicos vigentes | Reexecutar notebook, conferir afirmações, cenários, créditos, vídeo e abertura dos arquivos | Revisor independente + Og; proprietário entrega | Crítico; contingência ao final | Parecer, limites, artefatos acessíveis e concordância do proprietário antes da entrega |
 
@@ -101,13 +101,17 @@ Meta interna em 18/12. Dias 19 e 20 reservados à contingência. Entre W2 e W5, 
 flowchart TD
 A[W1 e aceite] --> B[W2 e MVP]
 B --> C[W3 e revisão]
-B --> D[W4 e experimento mínimo]
+B --> D[W4 e design essencial]
 C --> E[W5 e consolidação]
 D --> E
 E --> F[W6 e auditoria]
 F --> I[Meta 18 dez]
 I --> J[Entrega até 20 dez]
 ```
+
+## Esclarecimento do Og — 06/12/2026
+
+Conforme D-16, o experimento comparativo pode ser reduzido ou dispensado se ameaçar a entrega; a comunicação explícita da incerteza e a rastreabilidade permanecem essenciais. A cópia PDF de 06/12 é histórica; este Markdown contém a orientação vigente. Ver [parecer W1](works/parecer-og-w1.md).
 
 ## Condições de saída
 
