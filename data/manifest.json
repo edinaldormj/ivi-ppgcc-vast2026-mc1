@@ -1,0 +1,131 @@
+{
+  "version": "0.3 / W1",
+  "checked_on": "2026-12-06",
+  "sources": [
+    {
+      "name": "work0_verificacao.txt",
+      "size": 1813,
+      "modified": "2026-12-04T00:09:29.861Z",
+      "sha256": "b174347f86abb7307c9d5ce6744403c462de71252ebc2f9cb84cd4aa5c455224",
+      "verification": "SHA-256 local, tamanho confrontado com Drive",
+      "use": "auditoria e referência"
+    },
+    {
+      "name": "work0_verificar.py",
+      "size": 3226,
+      "modified": "2026-12-04T00:09:26.894Z",
+      "sha256": "4bc90b9cf573c64904de6dfe70712fae5752c5060bb1ea6540a0ad994c081ba1",
+      "verification": "SHA-256 local, tamanho confrontado com Drive",
+      "use": "auditoria e referência"
+    },
+    {
+      "name": "mc2_sample.webp",
+      "size": 60514,
+      "modified": "2026-12-04T00:09:03.939Z",
+      "sha256": "cf441014495eefb81939604da27a22f4cd952f81459e5e9699dbad74a26e2700",
+      "verification": "SHA-256 local, tamanho confrontado com Drive",
+      "use": "histórico de seleção"
+    },
+    {
+      "name": "mc1_swimlanes.webp",
+      "size": 128998,
+      "modified": "2026-12-04T00:09:00.643Z",
+      "sha256": "1f5127eefa5f3feaad1bd8c39724ad9790477b0cd06a373caaddf9da2c0fb727",
+      "verification": "SHA-256 local, tamanho confrontado com Drive",
+      "use": "auditoria e referência"
+    },
+    {
+      "name": "mc1_overview.webp",
+      "size": 73748,
+      "modified": "2026-12-04T00:08:56.967Z",
+      "sha256": "64d3e518401d13d27603ce5bfe562a9300457863b761b364ddfbb64f63987e85",
+      "verification": "SHA-256 local, tamanho confrontado com Drive",
+      "use": "auditoria e referência"
+    },
+    {
+      "name": "maritaca.txt",
+      "size": 76418,
+      "modified": "2026-12-04T00:08:53.870Z",
+      "sha256": "ae9928a8ba1d54086d148d12ec5af860439ac83e18c6e8133535a785c7a4d66e",
+      "verification": "SHA-256 local, tamanho confrontado com Drive",
+      "use": "auditoria e referência"
+    },
+    {
+      "name": "gemini.txt",
+      "size": 37336,
+      "modified": "2026-12-04T00:08:50.642Z",
+      "sha256": "e6813ea0b492d7a72e68a2729a9d5c0af110a693568b59b0f3b581b3853e8850",
+      "verification": "SHA-256 local, tamanho confrontado com Drive",
+      "use": "auditoria e referência"
+    },
+    {
+      "name": "VAST2026_artefatos_2026-12-03.zip",
+      "size": 1270853,
+      "modified": "2026-12-04T00:08:47.582Z",
+      "sha256": "a120d45640df11bea62d1c2bec192ddf2f20b099f63f89c784951da387a6ca3f",
+      "verification": "SHA-256 local, tamanho confrontado com Drive",
+      "use": "auditoria e referência"
+    },
+    {
+      "name": "VAST-decisao.zip",
+      "size": 135729,
+      "modified": "2026-12-04T00:08:43.791Z",
+      "sha256": "c783c43abe1a9c45e2264bc9806edf813e8c8418adfd9e0607e0412e4ca5b9c4",
+      "verification": "SHA-256 local, tamanho confrontado com Drive",
+      "use": "histórico de seleção"
+    },
+    {
+      "name": "VAST_Challenge_2026_MC2.zip",
+      "size": 3512803,
+      "modified": "2026-12-04T00:08:39.451Z",
+      "sha256": "15d5599ad25de5119b76c3b393699763988023350b6997a3ba90ace8a87c959b",
+      "verification": "SHA-256 local, tamanho confrontado com Drive",
+      "use": "histórico de seleção"
+    },
+    {
+      "name": "VAST_Challenge_2026_MC1.zip",
+      "size": 195336,
+      "modified": "2026-12-04T00:08:35.216Z",
+      "sha256": "364e1d31cc59337f25a0b2c62d1cb59c1252efa82c617327919468c1457b6de8",
+      "verification": "SHA-256 local, tamanho confrontado com Drive",
+      "use": "fonte primária"
+    }
+  ],
+  "official_mc1_members": [
+    {
+      "path": "VAST_Challenge_2026_MC1/MC1_final_00.json",
+      "size": 987742,
+      "sha256": "9f19bb5130e7f3380138ad33747036d737525a910584e11908233f3a3ffa7734"
+    },
+    {
+      "path": "VAST_Challenge_2026_MC1/mc1 data description.md",
+      "size": 5699,
+      "sha256": "9491cf435beb4a1c592317479035b7a67b97da818481cabaab5f030783d18004"
+    },
+    {
+      "path": "VAST_Challenge_2026_MC1/VAST Challenge 2026 MC1 Answer Sheet.htm",
+      "size": 83347,
+      "sha256": "c6d84ea7903412a698d89c1e0bc44824ab0e8ee63c3c503fba1da259e97bf4c2"
+    }
+  ],
+  "work0_documents": [
+    {
+      "name": "00 — LEIA PRIMEIRO — Transição do Work 0 para o Og",
+      "version": "v1.0 · 03/12/2026"
+    },
+    {
+      "name": "01 — Diagnóstico dos dados MC1 e auditoria dos artefatos",
+      "version": "v1.0 · 03/12/2026"
+    },
+    {
+      "name": "02 — Seleção do desafio e avaliação das LLMs",
+      "version": "v1.0 · 03/12/2026"
+    },
+    {
+      "name": "03 — Validação, visualização da incerteza e referências VAST 2026",
+      "version": "v1.0 · 03/12/2026"
+    }
+  ],
+  "source_location": "Desafio-Final / Work 0 — Seleção e transferência de conhecimento / Insumos e artefatos originais",
+  "access_map": "Desafio-Final / Work 1 — Fundação / W01_Manifesto_de_insumos_v01.json"
+}

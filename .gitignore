@@ -1,0 +1,14 @@
+__pycache__/
+.pytest_cache/
+.venv/
+.ipynb_checkpoints/
+.env
+.env.*
+*.pem
+*.key
+*.zip
+*.bundle
+data/raw/
+data/local/
+outputs/
+*.executed.ipynb
