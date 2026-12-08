@@ -1,4 +1,4 @@
-# Plano Diretor v0.3
+# Plano Diretor v0.4
 
 **VAST Challenge 2026 · MC1 TenantThread | IVI · PPGCC/UFPA**
 
@@ -16,13 +16,13 @@ Vídeo de apresentação dos resultados informado pelo professor. Relatório té
 
 | Work | Objetivo | Entrada e dependência | Atividades e entregáveis | Responsável | Prioridade | Critério de aceite |
 |---|---|---|---|---|---|---|
-| W0 | Selecionar desafio e transferir conhecimento | ZIPs e análises anteriores | Documentos 00–03 e auditoria histórica no Drive | Proprietário + W0 | Concluído | Documentos e originais identificáveis |
+| W0 | Selecionar desafio e transferir conhecimento | ZIPs e análises anteriores | Documentos 00–04 e auditoria histórica no Drive | Proprietário + W0 | Concluído | Documentos e originais identificáveis |
 | W1 | Habilitar colaboração reproduzível | Transição W0, mandato v0.3 | A: Git/Drive. B: plano, matrizes e contratos. C: ambiente, teste, backlog e transição | ChatGPT Work 1 + Og | Prioridade imediata | Reproduzir auditoria, conferir E01–E14 e registrar exceções |
 | W2 | Entregar primeira fatia executável | Aceite W1, manifesto, JSON e normalização auditada | Integrar contexto e participantes; reconstruir relações com origem preservada; ligar um registro a uma alegação revisável e uma vista | ChatGPT Works; Claude em engenharia | Crítico | Do original à vista e de volta ao ID; testes de contagem, cenário e integridade |
-| W3 | Responder às três questões | MVP W2, registros, cenários e rubrica | Q1: sequência e decisões; Q2: referência empírica por agente; Q3: episódios prévios e lacunas. Conduzir revisão independente | ChatGPT Works; Gemini e Grok em revisão | Crítico, em paralelo a W4 | Alegações com evidências, alternativas e impacto S0–S2; divergências registradas |
-| W4 | Testar o desenho visual e a explicitação da incerteza | MVP W2 e amostras rastreáveis de W3 | Prototipar vistas de sequência, comparação e sinais; se viável, comparar duas versões da mesma vista nas mesmas tarefas | ChatGPT Works; Kimi em design | Paralelo após MVP | Conseguir recuperar um registro, distinguir hipótese/observação e explicar divergências; documentar limites do ensaio, se realizado |
-| W5 | Integrar argumentos e produtos acadêmicos | Resultados W3 + W4 revisados | Costurar relatório, notebook executável, figuras, slides e roteiro/gravação do vídeo | ChatGPT Works + proprietário | Crítico após as duas frentes | Q1–Q3 cobertas; referências cruzadas resolvem; versão candidata ao aceite |
-| W6 | Verificar reprodução e preparar entrega | Versão candidata W5 e critérios acadêmicos vigentes | Reexecutar notebook, conferir afirmações, cenários, créditos, vídeo e abertura dos arquivos | Revisor independente + Og; proprietário entrega | Crítico; contingência ao final | Parecer, limites, artefatos acessíveis e concordância do proprietário antes da entrega |
+| W3 | Responder às três questões | MVP W2, registros, cenários e rubrica | A: Ledger generalizado e exploração transversal; B: Q1; C: Q2; D: Q3; E: revisão adversarial. Produzir Atlas exploratório V01–V07, expectativas, resíduos e validação lógica | ChatGPT Works; Gemini e Grok em revisão | Crítico, em paralelo a W4 | Q1–Q3, contagens e O/E/r reproduzíveis, deduções revisadas, evidências e impacto S0–S2; Atlas exploratório |
+| W4 | Testar o desenho visual e a explicitação da incerteza | MVP W2 e amostras rastreáveis de W3 | A: Atlas/identidade; B: vistas estatísticas/investigativas; C: interatividade/coordenação/incerteza; D: avaliação e ensaio opcional | ChatGPT Works; Kimi em design | Paralelo após MVP | V01–V07 executáveis quando empíricas, filtros/legendas, recuperar registro, distinguir hipótese/observação e explicar divergências; documentar limites do ensaio, se realizado |
+| W5 | Integrar argumentos e produtos acadêmicos | Resultados W3 + W4 revisados | Integrar notebook modular em cinco partes/doze capítulos, Atlas anterior à estatística, relatório, figuras, slides e roteiro/gravação do vídeo | ChatGPT Works + proprietário | Crítico após as duas frentes | Q1–Q3 cobertas; referências cruzadas resolvem; versão candidata ao aceite |
+| W6 | Verificar reprodução e preparar entrega | Versão candidata W5 e critérios acadêmicos vigentes | Reexecutar notebook, conferir afirmações, cenários, créditos, vídeo e abertura dos arquivos; avaliar onze tarefas de compreensão/exploração | Revisor independente + Og; proprietário entrega | Crítico; contingência ao final | Parecer, limites, artefatos acessíveis e concordância do proprietário antes da entrega |
 
 ## Integração e dimensionamento
 
@@ -32,16 +32,17 @@ Estimativa inicial de esforço relativo: W1 médio, W2 e W3 altos, W4 médio com
 
 ## A · Desenvolvimento por incrementos
 
-O aceite da solução mínima libera duas frentes. Divergências entre o desenho e os dados retornam à investigação.
+A integração e o aceite da solução mínima, com autorização específica do proprietário, habilitam duas frentes. Divergências entre o desenho e os dados retornam à investigação.
 
 ```mermaid
 flowchart TD
 W0[Transição W0] --> W1[Fundação W1]
 W1 --> G[Aceite do Og]
 G --> W2[Solução mínima W2]
-W2 --> W3[Investigação W3]
-W2 --> W4[Design W4]
-W4 --> W3
+W2 --> W3[W3: Ledger, exploração, Q1-Q3, revisão]
+W2 --> W4[W4: Atlas, design e incerteza]
+W3 -->|Dados e evidências estáveis| W4
+W4 -->|Ajustes e lacunas| W3
 W3 --> W5[Consolidação W5]
 W4 --> W5
 W5 --> W6[Auditoria W6]
@@ -99,9 +100,9 @@ Meta interna em 18/12. Dias 19 e 20 reservados à contingência. Entre W2 e W5, 
 
 ```mermaid
 flowchart TD
-A[W1 e aceite] --> B[W2 e MVP]
-B --> C[W3 e revisão]
-B --> D[W4 e design essencial]
+A[W1 e aceite] --> B[W2 integrado e MVP]
+B --> C[W3: exploração, Q1-Q3 e revisão]
+B --> D[W4: Atlas e design essencial]
 C --> E[W5 e consolidação]
 D --> E
 E --> F[W6 e auditoria]
@@ -113,6 +114,20 @@ I --> J[Entrega até 20 dez]
 
 Conforme D-16, o experimento comparativo pode ser reduzido ou dispensado se ameaçar a entrega; a comunicação explícita da incerteza e a rastreabilidade permanecem essenciais. A cópia PDF de 06/12 é histórica; este Markdown contém a orientação vigente. Ver [parecer W1](works/parecer-og-w1.md).
 
+## Adendos aprovados em 08/12/2026 — D-18–D-33
+
+[Metodologia W3](methodology-w3.md): exploração transversal, duas expectativas, resíduos de Pearson, lógica proposicional/trivalente, deôntica condicional, Ledger generalizado e cinco incrementos. [Atlas do MC1](atlas.md): sete famílias fundamentais, geração por código, arquitetura narrativa e critérios de compreensão. [Diretrizes W3–W6](works/diretrizes-w3-w6.md) complementam os futuros prompts; não são autorização. Ordem narrativa não replica ordem operacional. Preservar núcleo P0, simplificar extensão P1/P2 se necessário; meta 18/12, entrega 20/12 e reserva 19–20 mantidas. Estimativas adicionais 3–5 h quantitativa e 8–13 h Atlas com sobreposição, não medidas; não somar automaticamente. W2 não modificado nem integrado por este adendo. PDF v0.3 histórico.
+
+## F · Progressão narrativa
+
+```mermaid
+flowchart TD
+A[Conhecer: contexto e Atlas] --> B[Compreender: comportamento típico]
+B --> C[Descobrir: estatística e hipóteses]
+C --> D[Investigar e validar: Q1-Q3, lógica e incerteza]
+D --> E[Concluir: resultados e limites]
+```
+
 ## Condições de saída
 
-Ao encerrar cada incremento, registrar o requisito, o produto localizado, os testes realizados, o estado das alegações e a versão de integração. Entrega acadêmica prevista até 20/12/2026. As datas intermediárias cedem aos critérios de aceite. [Decisões D-01 a D-17](decisions.md) · [Estado corrente](status.md)
+Ao encerrar cada incremento, registrar o requisito, o produto localizado, os testes realizados, o estado das alegações e a versão de integração. Entrega acadêmica prevista até 20/12/2026. As datas intermediárias cedem aos critérios de aceite. [Decisões D-01 a D-33](decisions.md) · [Estado corrente](status.md)
