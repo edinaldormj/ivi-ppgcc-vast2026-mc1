@@ -1,6 +1,6 @@
 # Comece aqui · MC1 TenantThread
 
-**Base de trabalho:** Plano Diretor v0.3 e fundação W1. Consulte o [estado](status.md) e o [relatório público](works/relatorio-w1.md) antes de executar uma tarefa. O Og coordena e avalia cada incremento. W1 foi [aceito com ressalvas](works/parecer-og-w1.md); o [prompt W2](works/prompt-w2.md) está disponível, execução autorizada pelo proprietário em 07/12/2026.
+**Base de trabalho:** Plano Diretor v0.4 e fundação W1. Consulte o [estado](status.md) e o [relatório público](works/relatorio-w1.md) antes de executar uma tarefa. O Og coordena e avalia cada incremento. W1 foi [aceito com ressalvas](works/parecer-og-w1.md); o [prompt W2](works/prompt-w2.md) está disponível, execução autorizada pelo proprietário em 07/12/2026; candidato W2 aceito com ressalvas no chat Og, integração formal pendente. D-18–D-33 aprovadas em 08/12; leia [metodologia W3](methodology-w3.md), [Atlas](atlas.md) e [diretrizes W3–W6](works/diretrizes-w3-w6.md). Nenhum novo Work está autorizado.
 
 1. Leia o [plano](plan.md), as [decisões](decisions.md) e o [requisito](requirements.csv) associado à sua [issue](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues).
 2. Identifique o insumo pelo [manifesto de integridade](../data/manifest.json). No Drive já compartilhado com a equipe, abra **Desafio-Final → Work 1 — Fundação → W01_Manifesto_de_insumos_v01.json** para obter os endereços dos originais. O índice do Drive também aponta para esta página.
@@ -9,7 +9,7 @@
 
 ## Conhecimento herdado
 
-No Drive, abra **Work 0 — Seleção e transferência de conhecimento**. Leia 00 para orientação geral, 01 para o diagnóstico dos dados e limites dos artefatos, 02 para o histórico de escolha e 03 para a validação e as referências de design. As revisões originais e os links constam do manifesto de acesso. As respostas de terceiros são reservadas à revisão metodológica.
+No Drive, abra **Work 0 — Seleção e transferência de conhecimento**. Leia 00 para orientação geral, 01 para o diagnóstico dos dados e limites dos artefatos, 02 para o histórico de escolha e 03 para a validação e as referências de design, 04 para investigação quantitativa e validação lógica. As revisões originais e os links constam do manifesto de acesso. As respostas de terceiros são reservadas à revisão metodológica.
 
 ## Navegação dos colaboradores
 

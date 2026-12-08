@@ -10,3 +10,7 @@
 | W3–W4 | Linha no tempo sugere causalidade; cenário altera interpretação | Rotular tipo de relação e mostrar a sensibilidade e a sustentação por alegação. |
 | W4 | Ensaio exploratório ou dependência lenta compromete o prazo | Og reduz a extensão, fixa as tarefas de leitura se houver ensaio; pode dispensá-lo, preservando a explicitação da incerteza. |
 | W5–W6 | Exigência acadêmica indefinida ou notebook depende de conta | Proprietário confirma rubrica; W6 testa acesso a partir da perspectiva do avaliador e documenta a entrega. |
+
+| W3 | Desvios/resíduos confundidos com significância, infração ou causa; baseline contaminada | Separar expectativas, exposição, composição, regras, alternativas e limites de dependência. |
+| W3 | Validade lógica confundida com verdade; ausência de registro inferida como falso | Premissas rastreáveis, aplicabilidade e indeterminação/conflito explícitos. |
+| W3–W6 | Atlas e adendo ampliam escopo | Preservar P0, simplificar P1/P2, reutilizar componentes W2, não duplicar visuais; manter reserva. |

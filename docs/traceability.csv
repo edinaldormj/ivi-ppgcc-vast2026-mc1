@@ -16,3 +16,9 @@ P05,T08,W3,D-12/D-15,Divergências adjudicadas e resultados por cenário,,,plane
 P06,T10,W4,D-06/D-16,"Vista legível; se houver ensaio, protocolo, resultados e limitações; senão, justificar redução de escopo",,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/10
 P07,W1,W1,D-04/D-13/D-14,"Guia, fontes oficiais, manifesto, GitHub público com edição restrita ao escopo autorizado e backlog verificável",,docs/works/parecer-og-w1.md,aceito com ressalvas,
 P08,T09,W4,D-03,"Protótipos com legenda, filtros e retorno à origem",,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/9
+"P09","T06","W3","D-18–D-20/D-25","Tabelas e módulo quantitativo com O/E/r","","","planejado","https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/6"
+"P10","T08","W3","D-21/D-22","Protocolo lógico, revisão e matriz piloto se útil","","","planejado","https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/8"
+"P11","T05–T08","W3","D-23/D-24","Ledger genérico, testes e compatibilidade MVP","","","planejado","https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/5"
+"P12","T05–T09","W3/W4","D-26/D-29–D-31/D-33","Atlas V01–V07 e matriz de fontes/testes","","","planejado","https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/9"
+"P13","T11","W5","D-27/D-28/D-30","Notebook narrativo e produtos integrados","","","planejado","https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/11"
+"P14","T12","W6","D-32","Avaliação das onze perguntas e reprodução","","","planejado","https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/12"
