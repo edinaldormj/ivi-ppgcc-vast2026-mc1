@@ -29,3 +29,22 @@ Abra o notebook pelo menu Arquivo → Fazer upload de notebook. Carregue o ZIP a
 ## Conhecimento reutilizável
 
 A normalização auditada do Maritaca conserva os 11 campos mapeados e a rodada das 912 mensagens. Há 86 mensagens com estado interno preenchido. Dos 749 valores de responding_to, 483 apontam para IDs existentes. Destes, 309 não apontam ao futuro e 174 apontam para a rodada das 18h de 05/06/2046. As 266 outras referências foram classificadas como menções. Os 174 candidatos mantêm o valor bruto intacto e substituem somente o segmento de rodada no alvo derivado. O teste do W1 verifica anterioridade estrita, mesmo canal e ausência de autorreferência no corpus identificado por hash. A adequação semântica de cada vínculo permanece por avaliar. Ver [contrato e cenários](../docs/evidence.md).
+
+## Reprodução do W2
+
+Na revisão candidata da PR #19, coloque o ZIP MC1 e `VAST2026_artefatos_2026-12-03.zip` em `data/raw/` com os nomes do manifesto. Também são aceitos caminhos absolutos em `MC1_INPUT` e `MC1_MARITACA`, respectivamente. O W2 requer os dois ZIPs. Use o ambiente do projeto e execute na raiz.
+
+```bash
+python -m pytest -q tests
+python scripts/executar_celulas.py notebooks/verificar_ambiente.ipynb
+python scripts/executar_celulas.py notebooks/work2_mvp.ipynb
+python -m src.mc1_demo
+```
+
+O executor em lote usa a mesma sessão IPython para todas as células de cada notebook e valida a especificação Altair. Para ver os controles, abra o segundo notebook no Jupyter. A última ordem gera `outputs/W02_resultados_restritos_v01.zip`, com 11 coleções JSONL e manifesto interno. A projeção pública reproduzível fica em `data/ledger/`. O [dicionário de dados](../docs/works/dados-w2.md) registra tipos e nulos de todas as tabelas de entrada.
+
+No Colab, abra a [revisão congelada do notebook](https://colab.research.google.com/github/edinaldormj/ivi-ppgcc-vast2026-mc1/blob/78a8f3a398fd02456344a99801f4d0659341f76f/notebooks/work2_mvp.ipynb). Carregue os dois ZIPs na área de arquivos da sessão em `/content`. A primeira célula clona o código na revisão técnica fixa. Se faltar uma dependência, instale Pandas e Altair nas versões de referência indicadas em `requirements.txt`, reinicie a sessão e execute tudo. No seletor, S0 exibe origem e alvo bruto, S1 somente a origem e S2 a origem e o candidato. Clique num marcador, copie seu record_id para a célula de consulta e confirme o ponteiro e o valor. Registre versões, resultado e eventual erro no canal de colaboração. Separe a cópia executada com trechos das versões públicas.
+
+## Registro de encerramento W2 — 09/12/2026
+
+A execução hospedada do MVP foi reportada como bem-sucedida em 07/12 (Chrome, Python 3.13.18, Pandas 2.2.3, Altair 6.3.0), incluindo filtros e retorno ao campo original. Consultar o parecer W2. A divergência das versões usadas permanece para harmonização no W5. Os comandos históricos acima permanecem como referência; preservar saídas restritas.
