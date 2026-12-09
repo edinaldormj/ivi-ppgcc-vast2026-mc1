@@ -8,11 +8,17 @@ V03,T12,W6,formulário,Metadados do formulário revisados se houver submissão,,
 A01,T11,W5,orientação informada,Vídeo abre e apresenta resultados das três questões,,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/11
 A02,T11,W5,preferência do proprietário,Arquivos coerentes e referências cruzadas; reprodução testada,,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/11
 A03,T12,W6,cronograma,Entrega revisada dentro do prazo acadêmico,,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/12
-P01,T01,W2,D-07/D-10/D-12,"Chaves, nulos, campos e contagens reconciliados",,tests/test_w2_data.py,verificado localmente - aguarda Og,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/1
-P02,T02,W2,D-11,"Todos os 749 valores localizáveis, com 174 candidatos separados",,tests/test_w2_relations.py,verificado localmente - aguarda Og,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/2
-P03,T03,W2,D-09,Claim percorre link e registro até o original e tem revisão,C-W2-01 e C-W2-02,tests/test_w2_ledger.py,verificado localmente - aguarda Og,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/3
-P04,T04,W2,D-02/D-03,Notebook reproduz uma vista e recupera o registro original,C-W2-01 e C-W2-02,tests/test_w2_demo.py,verificado localmente - aguarda Og,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/4
+P01,T01,W2,D-07/D-10/D-12,"Chaves, nulos, campos e contagens reconciliados",,tests/test_w2_data.py; docs/works/parecer-og-w2.md,aceito com ressalvas não impeditivas,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/1
+P02,T02,W2,D-11,"Todos os 749 valores localizáveis, com 174 candidatos separados",,tests/test_w2_relations.py; docs/works/parecer-og-w2.md,aceito com ressalvas não impeditivas,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/2
+P03,T03,W2,D-09,Claim percorre link e registro até o original e tem revisão,C-W2-01 e C-W2-02,tests/test_w2_ledger.py; docs/works/parecer-og-w2.md,aceito com ressalvas não impeditivas,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/3
+P04,T04,W2,D-02/D-03,Notebook reproduz uma vista e recupera o registro original,C-W2-01 e C-W2-02,tests/test_w2_demo.py; docs/works/parecer-og-w2.md,aceito com ressalvas não impeditivas,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/4
 P05,T08,W3,D-12/D-15,Divergências adjudicadas e resultados por cenário,,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/8
 P06,T10,W4,D-06/D-16,"Vista legível; se houver ensaio, protocolo, resultados e limitações; senão, justificar redução de escopo",,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/10
 P07,W1,W1,D-04/D-13/D-14,"Guia, fontes oficiais, manifesto, GitHub público com edição restrita ao escopo autorizado e backlog verificável",,docs/works/parecer-og-w1.md,aceito com ressalvas,
 P08,T09,W4,D-03,"Protótipos com legenda, filtros e retorno à origem",,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/9
+"P09","T06","W3","D-18–D-20/D-25","Tabelas e módulo quantitativo com O/E/r","","","planejado","https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/6"
+"P10","T08","W3","D-21/D-22","Protocolo lógico, revisão e matriz piloto se útil","","","planejado","https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/8"
+"P11","T05–T08","W3","D-23/D-24","Ledger genérico, testes e compatibilidade MVP","","","planejado","https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/5"
+"P12","T05–T09","W3/W4","D-26/D-29–D-31/D-33","Atlas V01–V07 e matriz de fontes/testes","","","planejado","https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/9"
+"P13","T11","W5","D-27/D-28/D-30","Notebook narrativo e produtos integrados","","","planejado","https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/11"
+"P14","T12","W6","D-32","Avaliação das onze perguntas e reprodução","","","planejado","https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/12"

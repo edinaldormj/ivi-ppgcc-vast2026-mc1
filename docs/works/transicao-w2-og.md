@@ -10,3 +10,7 @@
 6. As PRs foram empilhadas para manter os diffs por incremento. Após a avaliação, é possível integrar #19 em #18, depois #18 em #17, depois #17 em #16 e por último #16 na main. Conferir o destino de cada merge. Encerrar as quatro issues após verificação e registrar o parecer no repositório.
 
 **Colaboração.** Nenhuma nova chamada a LLM externa foi necessária para executar a engenharia. A independência da futura revisão exige outro revisor, amostra congelada e registro próprio de divergências. A mobilização e o início de W3/W4 aguardam decisão do Og e do proprietário.
+
+## Complemento do Og — 09/12/2026
+
+O teste hospedado de 07/12 foi registrado na transição reservada do Drive: seis células, S0/S1/S2 e recuperação do campo original confirmados pelo executor. O Og aceita W2 com ressalvas não impeditivas, conforme [parecer](parecer-og-w2.md). Próximos Works seguem o [Plano v0.4](../plan.md), [metodologia](../methodology-w3.md), [Atlas](../atlas.md) e [diretrizes](diretrizes-w3-w6.md); generalização do Ledger e revisão semântica no W3, ambiente no W5. Não há autorização para iniciar W3 ou W4.
