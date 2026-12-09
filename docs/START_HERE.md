@@ -2,6 +2,8 @@
 
 **Base de trabalho:** Plano Diretor v0.3 e fundação W1. Consulte o [estado](status.md) e o [relatório público](works/relatorio-w1.md) antes de executar uma tarefa. O Og coordena e avalia cada incremento. W1 foi [aceito com ressalvas](works/parecer-og-w1.md); o [prompt W2](works/prompt-w2.md) está disponível, execução autorizada pelo proprietário em 07/12/2026.
 
+**Work 2 para avaliação.** Consulte o [relatório de execução](works/relatorio-w2.md), a [transição ao Og](works/transicao-w2-og.md) e o [notebook demonstrativo](../notebooks/work2_mvp.ipynb). Os originais e o pacote com trechos ficam no Drive de colaboração.
+
 1. Leia o [plano](plan.md), as [decisões](decisions.md) e o [requisito](requirements.csv) associado à sua [issue](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues).
 2. Identifique o insumo pelo [manifesto de integridade](../data/manifest.json). No Drive já compartilhado com a equipe, abra **Desafio-Final → Work 1 — Fundação → W01_Manifesto_de_insumos_v01.json** para obter os endereços dos originais. O índice do Drive também aponta para esta página.
 3. Siga a [reprodução do ambiente](../data/README.md). Receba do Og um [pacote versionado](templates.md) com objetivo, entradas, cenários, limites e aceite. O pacote de investigação independente exclui as narrativas dos benchmarks.
