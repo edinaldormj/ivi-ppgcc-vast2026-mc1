@@ -1,0 +1,2 @@
+{"claim_id": "C-W2-01", "version": 1, "previous_version": null, "date": "2026-12-07", "questions": ["Q1"], "epistemic_class": "observacao", "state": "verificada_no_corpus", "scenario": "S0", "support": "forte"}
+{"claim_id": "C-W2-02", "version": 1, "previous_version": null, "date": "2026-12-07", "questions": ["Q1"], "epistemic_class": "insuficiencia", "state": "ambigua", "scenario": "S2", "support": "insuficiente"}
