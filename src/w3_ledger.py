@@ -67,7 +67,11 @@ def validate_general(ledger, corpus, source_hash, frames, *, public=None):
         if "kind" not in rec:
             continue
         check(rec["source_sha256"] == source_hash and rec["member"] == MEMBER, "Fonte divergente")
-        if rec["kind"] == "aggregate":
+        if rec["kind"] == "model_cell":
+            from .w3_behavior import model_cell
+            q=rec["query"]
+            rebuilt=model_cell(frames,source_hash,q["column"],q["category"],q["period"])
+        elif rec["kind"] == "aggregate":
             q = rec["query"]
             rebuilt = aggregate(q["unit"], q["filters"], q["denominator_filters"], frames, source_hash)
         else:
