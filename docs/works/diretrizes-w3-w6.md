@@ -11,3 +11,7 @@ W4-A Atlas e identidade; B vistas estatísticas/investigativas; C interatividade
 Integrar notebook final em cinco partes e doze capítulos, Atlas antes da estatística/lógica; manter código didático e modular, não duplicar vistas. Harmonizar dependências (ressalva W2), checar execução limpa Colab/Jupyter, fontes e outputs restritos. Integrar relatório, slides e roteiro/vídeo com resultados Q1–Q3, limitações e incerteza. Preservar rastreabilidade. 
 ## W6 — Auditoria (T12)
 Reexecutar a versão congelada, auditar contagens, versões, evidências, cenários, regras, visualizações e artefatos. Avaliar onze perguntas de familiarização e tarefas de exploração, com leitor não familiarizado se viável; caso contrário declarar revisão estruturada. Corrigir ou explicitar lacunas. Conferir entrega acadêmica e separar requisitos de submissão oficial VAST. Meta 18/12, prazo 20/12. Sem autorização automática.
+
+## Liberação W3 — 09/12/2026
+
+W3 autorizado pelo proprietário. Mandatos [W3-P](prompt-w3-p.md) e [W3-COL](prompt-w3-col.md), com [protocolo de colaboração](colaboracao-w3.md). A distribuição não altera os cinco incrementos. W4–W6 continuam condicionados a autorização específica.
