@@ -26,6 +26,9 @@ def frames(tables, relations):
     ids = [r["source_id"] for r in relations]
     if len(ids) != len(set(ids)) or not set(ids).issubset(message.message_id):
         raise ValueError("Origem relacional repetida ou ausente")
+    indexed_relations = {r["source_id"]: r for r in relations}
+    for field in ("temporal_status", "relation_type"):
+        message[field] = message.message_id.map({k:v[field] for k,v in indexed_relations.items()})
     quality = {r["source_id"]: r["temporal_status"] or r["relation_type"] for r in relations}
     message["reference_class"] = message.message_id.map(quality)
     if "internal_state" not in message or not message.internal_state.map(lambda x: isinstance(x, dict)).all():
@@ -33,7 +36,7 @@ def frames(tables, relations):
     for key in ("reacting", "rationalizing", "deliberating"):
         message[key] = message.internal_state.map(lambda state: bool((state or {}).get(key)))
     presences = result["participants"]
-    if not presences.agent_round_metadata.map(lambda x: isinstance(x, dict) and
+    if "agent_round_metadata" not in presences or not presences.agent_round_metadata.map(lambda x: isinstance(x, dict) and
             {"action_classification", "sentiment_at_turn"}.issubset(x)).all():
         raise ValueError("Metadados de participante inválidos")
     for key in ("action_classification", "sentiment_at_turn"):

@@ -52,6 +52,14 @@ def validate_general(ledger, corpus, source_hash, frames, *, public=None):
     indices = {}
     for table, rows in ledger.items():
         key = IDS[table]
+        for row in rows:
+            fields = W3_RECORD_PUBLIC if table == "records" and "kind" in row else PUBLIC[table]
+            check(all(field in row for field in fields), "Campos obrigatórios ausentes")
+            check(isinstance(row[key], str) and bool(row[key]), "ID inválido")
+            if table == "links":
+                check(all(row.get(k) for k in ("responsible","rationale","rule")), "Vínculo incompleto")
+            if table == "reviews":
+                check(all(k in row for k in ("reviewer","counterevidence_search","alternatives","disagreements","adjudication")), "Revisão incompleta")
         idx = {(r[key], r["version"]):r for r in rows}
         check(len(idx) == len(rows), "ID/versão duplicado")
         for (rid, version), row in idx.items():
@@ -81,10 +89,17 @@ def validate_general(ledger, corpus, source_hash, frames, *, public=None):
                 matches = matches.loc[matches[key].eq(rec["key"][key])]
             check(len(matches) == 1, "Chave primária ausente ou ambígua")
             rebuilt = primary(unit, matches.iloc[0], rec["field"], corpus, source_hash)
+        if rec.get("kind") == "model_cell" and rec.get("previous_version"):
+            parent = indices["records"][rec["record_id"], rec["previous_version"]]
+            check(parent["kind"] == "model_cell" and parent["query"]["filters"] == rec["query"]["filters"],
+                  "Revisão de modelo sem correspondência")
+            rebuilt["record_id"] = parent["record_id"]
         for field in rebuilt.keys() - HEADER.keys():
             check(rec[field] == rebuilt[field], "Registro divergente: " + field)
     for c in ledger["claims"]:
         check(c["epistemic_class"] in CLASSES and c["support"] in SUPPORT, "Classe/sustentação")
+        if c["version"] > 1:
+            check(bool(c.get("change_reason")), "Versão de alegação sem justificativa")
         check(all(field in c for field in PUBLIC["claims"]+("text","alternatives","responsible","rationale")),
               "Alegação incompleta")
     for row in ledger["links"] + ledger["reviews"]:
