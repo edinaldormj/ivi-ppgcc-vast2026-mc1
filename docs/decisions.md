@@ -68,3 +68,11 @@ Oito deliberações e ratificação complementar da arquitetura do W0 expressame
 | D-42 | Preservar arquitetura narrativa do W0, sete objetivos cognitivos e doze capítulos D-27; incorporar público jurídico, abdução, testes discriminantes e incerteza sem alterar objetivos aprovados. |
 
 Detalhamento vinculante: [revisão multi-LLM](works/revisao-multillm-w3.md), [mandatos](works/externos/README.md), [narrativa](atlas.md). v0.5 é revisão do plano, não nova release técnica.
+
+## Deliberação superveniente do proprietário — 10/12/2026
+
+| ID | Decisão vigente |
+|---|---|
+| D-43 | Revogar indicação anterior de encerramento do W3; autorizar revisão complementar limitada com Maritaca e Qwen em duas fases, preservar W3-F e julgamentos congelados, avaliar independência por item, dispor diferenças rastreáveis e submeter adjudicação ao proprietário antes do parecer final. |
+
+[Protocolo complementar D-43](works/revisao-complementar-w3.md). D-01–D-42 preservadas. Sem autorização de integração técnica, nova release ou início W4–W6.
