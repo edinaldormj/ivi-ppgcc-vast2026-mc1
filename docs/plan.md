@@ -138,4 +138,4 @@ Ao encerrar cada incremento, registrar o requisito, o produto localizado, os tes
 
 ## Deliberações D-43–D-50 — 10/12/2026
 
-D-43 revisão limitada encerrada; D-44–D-50 aprovaram ressalvas, preservação W3-F, integração e mobilização W4. [Parecer final W3](works/parecer-og-w3.md) e [plano W4](works/plano-w4.md) complementam v0.5; objetivos, critérios P0, cronograma e precedências mantidos. W3 integrado PR #30; W4 autorizado, W5/W6 aguardam decisão. Release v0.2.0 pendente de publicação manual.
+D-43 revisão limitada encerrada; D-44–D-50 aprovaram ressalvas, preservação W3-F, integração e mobilização W4. [Parecer final W3](works/parecer-og-w3.md) e [plano W4](works/plano-w4.md) complementam v0.5; objetivos, critérios P0, cronograma e precedências mantidos. W3 integrado PR #30; W4 autorizado, W5/W6 aguardam decisão. Release v0.2.0 publicada pelo proprietário e verificada pelo Og.

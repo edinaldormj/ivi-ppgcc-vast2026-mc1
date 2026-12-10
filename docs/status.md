@@ -7,7 +7,7 @@
 | W1-B | Aceito | Plano v0.3, D-01–D-17, manifesto, matrizes, riscos, benchmarks e contrato do Ledger |
 | W1-C | Aceito com ressalvas | Quatro células executadas no kernel em processo, três testes aprovados e backlog no GitHub |
 | W2 | Aceito com ressalvas não impeditivas; encerramento autorizado em 09/12 | [Parecer](works/parecer-og-w2.md); base candidata ec969b9396c758f854557d62c55af63f792db5cf; integração #16–19; tag v0.1.0 publicada e verificada no commit 971c010abbc428a916cde01438fe99c589d11016 |
-| W3 | Encerrado, aceito com ressalvas autorizadas | [Parecer final](works/parecer-og-w3.md); candidato congelado d42868aa; PR #30 integrada, 26/26 blobs conferidos; tag/release v0.2.0 pendente de publicação manual. |
+| W3 | Encerrado, aceito com ressalvas autorizadas | [Parecer final](works/parecer-og-w3.md); candidato congelado d42868aa; PR #30 integrada, 26/26 blobs conferidos; tag/release v0.2.0 publicada e verificada. |
 | W4 | Autorizado após integração W3; mobilização inicial preparada | [Plano W4](works/plano-w4.md); W4-A primeiro gate, mandatos P/COL/Kimi/Gemini/NotebookLM depositados; retornos pendentes. |
 | W5–W6 | Planejados, não autorizados | Aguardar autorização específica. |
 
@@ -17,6 +17,6 @@
 
 **Revisão 09/12:** D-34–D-42 aprovadas; [Plano v0.5](plan.md), [RACI e protocolo](works/revisao-multillm-w3.md), [mandatos R1–R3](works/externos/README.md). W3-P e W3-COL preservados; revisão externa necessária antes do aceite definitivo W3. Não iniciar W4–W6. Acessos/execuções externas a confirmar por devolutiva.
 
-**Estado vigente 10/12 — D-43:** a revisão complementar limitada substitui a indicação anterior de encerramento. Preservados candidato W3-F, julgamentos e pareceres anteriores. Inventário das devolutivas ainda em curso; conteúdo novo não avaliado. Não integrar W3, publicar v0.2.0 nem iniciar W4–W6. Ver [protocolo complementar](works/revisao-complementar-w3.md).
+**Registro histórico 10/12 — D-43 (superado por D-44–D-50):** a revisão complementar limitada substitui a indicação anterior de encerramento. Preservados candidato W3-F, julgamentos e pareceres anteriores. Inventário das devolutivas ainda em curso; conteúdo novo não avaliado. Não integrar W3, publicar v0.2.0 nem iniciar W4–W6. Ver [protocolo complementar](works/revisao-complementar-w3.md).
 
-**Estado vigente — D-44–D-50 (10/12):** D-43 encerrada; W3 integrado e aceito com ressalvas P05/P15 expressamente autorizadas. Nenhuma alegação alterada. [Parecer](works/parecer-og-w3.md) e [W4](works/plano-w4.md). Os estados anteriores acima são históricos. Tag v0.2.0 ainda não publicada pelo conector. W4 autorizado; W5/W6 não.
+**Estado vigente — D-44–D-50 (10/12):** D-43 encerrada; W3 integrado e aceito com ressalvas P05/P15 expressamente autorizadas. Nenhuma alegação alterada. [Parecer](works/parecer-og-w3.md) e [W4](works/plano-w4.md). Os estados anteriores acima são históricos. Tag v0.2.0 publicada pelo proprietário em 10/12/2026 às 12h49 (UTC−03), verificada pelo Og no commit `031477659445ed6a7802e5abcfe0dfd382fb5a83`. W4 autorizado; W5/W6 não.
