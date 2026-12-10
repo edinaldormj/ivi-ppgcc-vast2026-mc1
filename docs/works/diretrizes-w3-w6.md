@@ -15,3 +15,7 @@ Reexecutar a versão congelada, auditar contagens, versões, evidências, cenár
 ## Liberação W3 — 09/12/2026
 
 W3 autorizado pelo proprietário. Mandatos [W3-P](prompt-w3-p.md) e [W3-COL](prompt-w3-col.md), com [protocolo de colaboração](colaboracao-w3.md). A distribuição não altera os cinco incrementos. W4–W6 continuam condicionados a autorização específica.
+
+## Revisão D-34–D-42
+
+Aplicar [protocolo](revisao-multillm-w3.md), [mandatos](externos/README.md), P15 e [Atlas atualizado](../atlas.md). Gemini Pro é investigador externo principal; W3-COL ampliado Q1–Q3; auditorias Claude/Grok/DeepSeek delimitadas e confrontação R3 antes do aceite. RACI proprietário A planejamento/adjudicação. W5/W6 preservam arquitetura original W0 e doze capítulos, seis atos editoriais e público jurídico. Sem autorização de W4–W6.

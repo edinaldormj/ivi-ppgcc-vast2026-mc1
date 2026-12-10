@@ -1,4 +1,4 @@
-# Plano Diretor v0.4
+# Plano Diretor v0.5
 
 **VAST Challenge 2026 · MC1 TenantThread | IVI · PPGCC/UFPA**
 
@@ -18,8 +18,8 @@ Vídeo de apresentação dos resultados informado pelo professor. Relatório té
 |---|---|---|---|---|---|---|
 | W0 | Selecionar desafio e transferir conhecimento | ZIPs e análises anteriores | Documentos 00–04 e auditoria histórica no Drive | Proprietário + W0 | Concluído | Documentos e originais identificáveis |
 | W1 | Habilitar colaboração reproduzível | Transição W0, mandato v0.3 | A: Git/Drive. B: plano, matrizes e contratos. C: ambiente, teste, backlog e transição | ChatGPT Work 1 + Og | Prioridade imediata | Reproduzir auditoria, conferir E01–E14 e registrar exceções |
-| W2 | Entregar primeira fatia executável | Aceite W1, manifesto, JSON e normalização auditada | Integrar contexto e participantes; reconstruir relações com origem preservada; ligar um registro a uma alegação revisável e uma vista | ChatGPT Works; Claude em engenharia | Crítico | Do original à vista e de volta ao ID; testes de contagem, cenário e integridade |
-| W3 | Responder às três questões | MVP W2, registros, cenários e rubrica | A: Ledger generalizado e exploração transversal; B: Q1; C: Q2; D: Q3; E: revisão adversarial. Produzir Atlas exploratório V01–V07, expectativas, resíduos e validação lógica | ChatGPT Works; Gemini e Grok em revisão | Crítico, em paralelo a W4 | Q1–Q3, contagens e O/E/r reproduzíveis, deduções revisadas, evidências e impacto S0–S2; Atlas exploratório |
+| W2 | Entregar primeira fatia executável | Aceite W1, manifesto, JSON e normalização auditada | Integrar contexto e participantes; reconstruir relações com origem preservada; ligar um registro a uma alegação revisável e uma vista | ChatGPT Works; Claude previsto, não acionado em W2 (aceite preservado) | Crítico | Do original à vista e de volta ao ID; testes de contagem, cenário e integridade |
+| W3 | Responder às três questões | MVP W2, registros, cenários e rubrica | A: Ledger generalizado e exploração transversal; B: Q1; C: Q2; D: Q3; E: revisão adversarial. Produzir Atlas exploratório V01–V07, expectativas, resíduos e validação lógica | W3-P + W3-COL; Gemini Pro principal externo; Claude, Grok e DeepSeek em tarefas delimitadas | Crítico, em paralelo a W4 | Q1–Q3, contagens e O/E/r reproduzíveis, deduções revisadas, evidências e impacto S0–S2; Atlas exploratório |
 | W4 | Testar o desenho visual e a explicitação da incerteza | MVP W2 e amostras rastreáveis de W3 | A: Atlas/identidade; B: vistas estatísticas/investigativas; C: interatividade/coordenação/incerteza; D: avaliação e ensaio opcional | ChatGPT Works; Kimi em design | Paralelo após MVP | V01–V07 executáveis quando empíricas, filtros/legendas, recuperar registro, distinguir hipótese/observação e explicar divergências; documentar limites do ensaio, se realizado |
 | W5 | Integrar argumentos e produtos acadêmicos | Resultados W3 + W4 revisados | Integrar notebook modular em cinco partes/doze capítulos, Atlas anterior à estatística, relatório, figuras, slides e roteiro/gravação do vídeo | ChatGPT Works + proprietário | Crítico após as duas frentes | Q1–Q3 cobertas; referências cruzadas resolvem; versão candidata ao aceite |
 | W6 | Verificar reprodução e preparar entrega | Versão candidata W5 e critérios acadêmicos vigentes | Reexecutar notebook, conferir afirmações, cenários, créditos, vídeo e abertura dos arquivos; avaliar onze tarefas de compreensão/exploração | Revisor independente + Og; proprietário entrega | Crítico; contingência ao final | Parecer, limites, artefatos acessíveis e concordância do proprietário antes da entrega |
@@ -131,3 +131,7 @@ D --> E[Concluir: resultados e limites]
 ## Condições de saída
 
 Ao encerrar cada incremento, registrar o requisito, o produto localizado, os testes realizados, o estado das alegações e a versão de integração. Entrega acadêmica prevista até 20/12/2026. As datas intermediárias cedem aos critérios de aceite. [Decisões D-01 a D-33](decisions.md) · [Estado corrente](status.md)
+
+## Revisão aprovada em 09/12/2026 — D-34–D-42
+
+[Protocolo e RACI revisados](works/revisao-multillm-w3.md) e [mandatos individuais](works/externos/README.md) vinculam W3. O proprietário é A em planejamento/adjudicação. R1 investigação independente (Gemini Pro Q1–Q3 e W3-COL ampliado); R2 auditorias especializadas (Claude, Grok, DeepSeek); R3 confrontação, correção seletiva e adjudicação. Revisão externa verificável antes de aceitar W3; exceções só por aprovação. Preservar produtos congelados; não reabrir W2, não iniciar W4. Ciclo indução–abdução–dedução–confrontação. Público jurídico CivicLoom; seis atos como camada editorial, mantendo sete objetivos cognitivos e doze capítulos; [Atlas](atlas.md). Cronograma e P0–P2 preservados.

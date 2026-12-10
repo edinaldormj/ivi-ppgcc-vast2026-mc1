@@ -12,3 +12,7 @@ Depois de depositar e congelar relatório independente (data, revisão, hash/ver
 
 ## Entregáveis e regras
 Relatório independente (cronologia, até 5 episódios prioritários, hipóteses e alternativas, premissas, IDs/ponteiros, fontes, contraevidências, limites, dúvidas ao Og), tabela de evidências em CSV/JSONL ou tabela nativa, scripts auxiliares se usados, registro do que leu e não viu. Em caso de indisponibilidade de ferramentas, pedir apenas a intermediação indispensável e informar impacto. Não modificar main, issues, Ledger principal ou arquivos do W3-P. Caso código auxiliar precise de GitHub, usar branch w3/col-* e área isolada com PR não integrada; não publicar originais, trechos nem URLs/IDs do Drive. Arquivos completos ficam no Drive autorizado. Preservar separação até o Og comparar. Não iniciar W4–W6. Informar à colaboradora as tarefas humanas, solicitar revisão do que realmente requer julgamento, creditar sua participação conforme regras acadêmicas. Começar pela familiarização e tarefa Q1, sem aguardar W3-P.
+
+## Adendo aprovado (D-34–D-42)
+
+Q1 v1.0 congelado; ampliar investigação substantiva Q1–Q3, conforme [EXT-COL-02](externos/w3-col.md) e [protocolo](revisao-multillm-w3.md). Investigar Q2 e Q3 de modo próprio e julgar a amostra cega somente após congelar o complemento. Preservar separação das frentes e avaliação jurídica. Não aguardar W3-P para iniciar a ampliação.

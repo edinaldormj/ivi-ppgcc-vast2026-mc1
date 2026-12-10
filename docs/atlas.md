@@ -48,3 +48,18 @@ Aceite W3/W4: sete famílias com cobertura mínima; campos/contagens validados, 
 
 ## Cronograma
 Acréscimo bruto estimado 8–13 h de projeto (1–2 domínio/esquema, 2–3 exploração, 3–5 design, 1–2 integração, 1 auditoria), parcialmente absorvível por atividades previstas e sobreposto à exploração quantitativa; não é medição nem somar automaticamente as estimativas. Meta 18/12, prazo 20/12 e contingência 19–20 preservados, marcos flexíveis. Caminho crítico integração W2 → W3/W4 parcialmente paralelos → W5 → W6. 
+
+## Complemento narrativo aprovado — D-38–D-40 e D-42
+
+Público-alvo: equipe jurídica fictícia da CivicLoom. A narrativa explica o incidente, atores, regras, dados e limites antes das estatísticas; pergunta jurídica concreta antes de gráfico. Preservar V01–V07, cinco partes e doze capítulos aprovados. Seis atos são camada editorial sobre a progressão original do W0 (sete objetivos cognitivos), não redivisão operacional.
+
+| Ato | Capítulos | Objetivo cognitivo |
+|---|---|---|
+| I — O incidente | 1 | Conhecer |
+| II — Cena e envolvidos | 2–4 | Conhecer, compreender, explorar |
+| III — O que era normal? | 5–7 | Descobrir (compreender comportamento) |
+| IV — Possíveis explicações | 8–9 | Explicar |
+| V — Colocar hipóteses à prova | 10–11 | Validar |
+| VI — O desfecho | 12 | Comunicar |
+
+Indução, abdução, dedução, confrontação empírica e revisão atravessam a operação; testes discriminantes retrospectivos, não fabricação de eventos. Suspense deriva da descoberta, nunca ocultação de evidência contrária. Epígrafes de Sherlock Holmes após verificar obra e passagem no original, tradução própria indicada; não usar literatura como argumento empírico. Conclusão pode ser indeterminada; não alegar que hipóteses esgotam possibilidades. Avaliar compreensão por público não técnico em W6.
