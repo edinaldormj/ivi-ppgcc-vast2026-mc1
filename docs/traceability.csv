@@ -1,7 +1,7 @@
 requisito,tarefa,work,fonte,artefato_previsto,claim_ids,evidencia_de_verificacao,estado,github_issue
-Q1,T05,W3,formulário,"Linha do tempo, explicação causal qualificada e registros vinculados",,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/5
-Q2,T06,W3,formulário,"Baseline explícita com recorte, exposição e comparação por papel",,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/6
-Q3,T07,W3,formulário,"Comparações datadas, fontes das regras e limites sobre ausência de registro",,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/7
+Q1,T05,W3,formulário,"Linha do tempo, explicação causal qualificada e registros vinculados",,docs/works/parecer-og-w3.md,aceito W3,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/5
+Q2,T06,W3,formulário,"Baseline explícita com recorte, exposição e comparação por papel",,docs/works/parecer-og-w3.md,aceito W3,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/6
+Q3,T07,W3,formulário,"Comparações datadas, fontes das regras e limites sobre ausência de registro",,docs/works/parecer-og-w3.md,aceito W3,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/7
 V01,T12,W6,formulário,Proveniência de cada fonte empírica verificada,,,condicional à submissão,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/12
 V02,T12,W6,formulário,Checklist caso haja submissão ao evento,,,condicional à submissão,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/12
 V03,T12,W6,formulário,Metadados do formulário revisados se houver submissão,,,condicional à submissão,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/12
@@ -12,14 +12,14 @@ P01,T01,W2,D-07/D-10/D-12,"Chaves, nulos, campos e contagens reconciliados",,tes
 P02,T02,W2,D-11,"Todos os 749 valores localizáveis, com 174 candidatos separados",,tests/test_w2_relations.py; docs/works/parecer-og-w2.md,aceito com ressalvas não impeditivas,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/2
 P03,T03,W2,D-09,Claim percorre link e registro até o original e tem revisão,C-W2-01 e C-W2-02,tests/test_w2_ledger.py; docs/works/parecer-og-w2.md,aceito com ressalvas não impeditivas,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/3
 P04,T04,W2,D-02/D-03,Notebook reproduz uma vista e recupera o registro original,C-W2-01 e C-W2-02,tests/test_w2_demo.py; docs/works/parecer-og-w2.md,aceito com ressalvas não impeditivas,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/4
-P05,T08,W3,D-12/D-15,Divergências adjudicadas e resultados por cenário,,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/8
-P06,T10,W4,D-06/D-16,"Vista legível; se houver ensaio, protocolo, resultados e limitações; senão, justificar redução de escopo",,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/10
+P05,T08,W3,D-12/D-15,Divergências adjudicadas e resultados por cenário,,docs/works/parecer-og-w3.md,aceito W3 com ressalva expressa; limites preservados,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/8
+P06,T10,W4,D-06/D-16,"Vista legível; se houver ensaio, protocolo, resultados e limitações; senão, justificar redução de escopo",,docs/works/parecer-og-w3.md,W4 autorizado; avaliação pendente,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/10
 P07,W1,W1,D-04/D-13/D-14,"Guia, fontes oficiais, manifesto, GitHub público com edição restrita ao escopo autorizado e backlog verificável",,docs/works/parecer-og-w1.md,aceito com ressalvas,
-P08,T09,W4,D-03,"Protótipos com legenda, filtros e retorno à origem",,,planejado,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/9
-"P09","T06","W3","D-18–D-20/D-25","Tabelas e módulo quantitativo com O/E/r","","","planejado","https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/6"
-"P10","T08","W3","D-21/D-22","Protocolo lógico, revisão e matriz piloto se útil","","","planejado","https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/8"
-"P11","T05–T08","W3","D-23/D-24","Ledger genérico, testes e compatibilidade MVP","","","planejado","https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/5"
-"P12","T05–T09","W3/W4","D-26/D-29–D-31/D-33","Atlas V01–V07 e matriz de fontes/testes","","","planejado","https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/9"
+P08,T09,W4,D-03,"Protótipos com legenda, filtros e retorno à origem",,docs/works/parecer-og-w3.md,W4 autorizado; avaliação pendente,https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/9
+"P09","T06","W3","D-18–D-20/D-25","Tabelas e módulo quantitativo com O/E/r","","docs/works/parecer-og-w3.md","aceito W3","https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/6"
+"P10","T08","W3","D-21/D-22","Protocolo lógico, revisão e matriz piloto se útil","","docs/works/parecer-og-w3.md","aceito W3","https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/8"
+"P11","T05–T08","W3","D-23/D-24","Ledger genérico, testes e compatibilidade MVP","","docs/works/parecer-og-w3.md","aceito W3","https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/5"
+"P12","T05–T09","W3/W4","D-26/D-29–D-31/D-33","Atlas V01–V07 e matriz de fontes/testes","","docs/works/parecer-og-w3.md","W3 aceito; W4 design em execução","https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/9"
 "P13","T11","W5","D-27/D-28/D-30","Notebook narrativo e produtos integrados","","","planejado","https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/11"
 "P14","T12","W6","D-32","Avaliação das onze perguntas e reprodução","","","planejado","https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/12"
-"P15","T08/T11/T12","W3/W5/W6","D-34–D-42","Mandatos, devolutivas, matriz de divergências, adjudicação e arquitetura narrativa preservada","","","em execução; aceite pendente","https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/8"
+"P15","T08/T11/T12","W3/W5/W6","D-34–D-42","Mandatos, devolutivas, matriz de divergências, adjudicação e arquitetura narrativa preservada","","docs/works/parecer-og-w3.md","aceito W3 com ressalva expressa; limites preservados","https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/8"

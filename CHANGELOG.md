@@ -1,5 +1,13 @@
 # Histórico
 
+## 0.2.0 · Work 3 integrado · 10/12/2026 (publicação remota pendente)
+
+- W3 A–F, Ledger generalizado/versionado, respostas Q1–Q3, investigação quantitativa e lógica, Atlas exploratório V01–V07.
+- PR #30 integrou exatamente 26 blobs do candidato congelado d42868aa3f9b2f05910f00408d00fce3fcd3c245, preservando governança.
+- [Parecer final](docs/works/parecer-og-w3.md), ressalvas P05/P15 aceitas expressamente, D-43 encerrada sem alteração de alegações.
+- [Plano W4](docs/works/plano-w4.md) autorizado; tag/release ainda pendente de publicação manual.
+
+
 ## 0.1.0 · Work 2 aceito · 09/12/2026
 
 - Contexto e participantes por rodada, referências brutas e candidatas em três cenários.
