@@ -31,7 +31,7 @@ def frames(tables, relations):
         message[field] = message.message_id.map({k:v[field] for k,v in indexed_relations.items()})
     quality = {r["source_id"]: r["temporal_status"] or r["relation_type"] for r in relations}
     message["reference_class"] = message.message_id.map(quality)
-    if "internal_state" not in message or not message.internal_state.map(lambda x: isinstance(x, dict)).all():
+    if "internal_state" not in message or not all("internal_state" in row and (row["internal_state"] is None or isinstance(row["internal_state"], dict)) for row in tables["messages"]):
         raise ValueError("internal_state inválido")
     for key in ("reacting", "rationalizing", "deliberating"):
         message[key] = message.internal_state.map(lambda state: bool((state or {}).get(key)))
