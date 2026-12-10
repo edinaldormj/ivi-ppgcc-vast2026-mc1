@@ -19,3 +19,7 @@ W3 autorizado pelo proprietário. Mandatos [W3-P](prompt-w3-p.md) e [W3-COL](pro
 ## Revisão D-34–D-42
 
 Aplicar [protocolo](revisao-multillm-w3.md), [mandatos](externos/README.md), P15 e [Atlas atualizado](../atlas.md). Gemini Pro é investigador externo principal; W3-COL ampliado Q1–Q3; auditorias Claude/Grok/DeepSeek delimitadas e confrontação R3 antes do aceite. RACI proprietário A planejamento/adjudicação. W5/W6 preservam arquitetura original W0 e doze capítulos, seis atos editoriais e público jurídico. Sem autorização de W4–W6.
+
+## Liberação W4 — D-44–D-50, 10/12/2026
+
+W3 encerrado com ressalvas autorizadas e integração conferida; [parecer](parecer-og-w3.md). [Plano W4](plano-w4.md) operacional vigente; quatro incrementos, P/COL/Kimi/Gemini/NotebookLM na primeira mobilização, especialistas após protótipos. Sem início W5/W6.

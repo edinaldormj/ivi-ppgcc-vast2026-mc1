@@ -18,3 +18,5 @@ O guia do Drive chama-se **LEIA PRIMEIRO — MC1 | Guia de colaboração**, na p
 **Revisão multi-LLM:** [D-34–D-42](decisions.md), [protocolo/RACI](works/revisao-multillm-w3.md), [mandatos externos](works/externos/README.md). Revisores externos não devem abrir toda esta árvore; receber apenas o próprio pacote para preservar independência. W3 ainda sem aceite; W4–W6 não autorizados.
 
 **Estado vigente D-43 (10/12):** W3 em revisão complementar limitada. Candidato W3-F congelado; [protocolo complementar](works/revisao-complementar-w3.md). Não integrar as PRs técnicas nem iniciar W4–W6. Revisores externos recebem somente seus anexos e prompts da fase autorizada, sem acesso à árvore do projeto.
+
+**Estado vigente D-44–D-50:** W3 encerrado e integrado pela PR #30, com ressalvas autorizadas. [Parecer final W3](works/parecer-og-w3.md) · [Plano e mobilização W4](works/plano-w4.md). W4 autorizado após integração verificada; W5/W6 não. Base técnica f1501dd89f7f7353769f16204879992a8be1d8f0. Publicação v0.2.0 pendente de ação manual.

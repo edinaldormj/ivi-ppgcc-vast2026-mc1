@@ -135,3 +135,7 @@ Ao encerrar cada incremento, registrar o requisito, o produto localizado, os tes
 ## Revisão aprovada em 09/12/2026 — D-34–D-42
 
 [Protocolo e RACI revisados](works/revisao-multillm-w3.md) e [mandatos individuais](works/externos/README.md) vinculam W3. O proprietário é A em planejamento/adjudicação. R1 investigação independente (Gemini Pro Q1–Q3 e W3-COL ampliado); R2 auditorias especializadas (Claude, Grok, DeepSeek); R3 confrontação, correção seletiva e adjudicação. Revisão externa verificável antes de aceitar W3; exceções só por aprovação. Preservar produtos congelados; não reabrir W2, não iniciar W4. Ciclo indução–abdução–dedução–confrontação. Público jurídico CivicLoom; seis atos como camada editorial, mantendo sete objetivos cognitivos e doze capítulos; [Atlas](atlas.md). Cronograma e P0–P2 preservados.
+
+## Deliberações D-43–D-50 — 10/12/2026
+
+D-43 revisão limitada encerrada; D-44–D-50 aprovaram ressalvas, preservação W3-F, integração e mobilização W4. [Parecer final W3](works/parecer-og-w3.md) e [plano W4](works/plano-w4.md) complementam v0.5; objetivos, critérios P0, cronograma e precedências mantidos. W3 integrado PR #30; W4 autorizado, W5/W6 aguardam decisão. Release v0.2.0 pendente de publicação manual.

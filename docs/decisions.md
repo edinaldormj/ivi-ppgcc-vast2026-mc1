@@ -76,3 +76,17 @@ Detalhamento vinculante: [revisão multi-LLM](works/revisao-multillm-w3.md), [ma
 | D-43 | Revogar indicação anterior de encerramento do W3; autorizar revisão complementar limitada com Maritaca e Qwen em duas fases, preservar W3-F e julgamentos congelados, avaliar independência por item, dispor diferenças rastreáveis e submeter adjudicação ao proprietário antes do parecer final. |
 
 [Protocolo complementar D-43](works/revisao-complementar-w3.md). D-01–D-42 preservadas. Sem autorização de integração técnica, nova release ou início W4–W6.
+
+## Deliberação final W3 e autorização W4 — 10/12/2026
+
+| ID | Decisão expressa |
+|---|---|
+| D-44 | Aceitar Maritaca como registro de tentativa e limitações, sem revisão empírica. |
+| D-45 | Aceitar seletivamente Qwen, sem certificação de execução externa. |
+| D-46 | Aceitar ressalva residual de independência P05/P15, sem declarar cumprimento integral. |
+| D-47 | Preservar integralmente alegações e hipóteses W3-F, sem nova versão. |
+| D-48 | Encerrar revisão D-43 e autorizar parecer final W3. |
+| D-49 | Autorizar integração técnica W3 e publicação v0.2.0 após parecer favorável. |
+| D-50 | Ratificar organização e Grande Ideia do W4, mobilização após integração. |
+
+[Parecer final](works/parecer-og-w3.md) · [Plano W4](works/plano-w4.md). D-01–D-43 preservadas; W5/W6 não autorizados.
