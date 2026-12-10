@@ -29,7 +29,11 @@ def load_sources():
     hashes = {s["name"]: s["sha256"] for s in manifest["sources"]}
     names = ("VAST_Challenge_2026_MC1.zip", "VAST2026_artefatos_2026-12-03.zip")
     paths = []
-    for name, variable in zip(names, ("MC1_INPUT", "MC1_MARITACA")):
+    reproduce_member = os.environ.get("MC1_REBUILD_NORMAL") == "1"
+    inputs = zip(names, ("MC1_INPUT", "MC1_MARITACA"))
+    for name, variable in inputs:
+        if name == names[1] and reproduce_member:
+            continue
         path = Path(os.environ.get(variable, ROOT / "data/raw" / name))
         check(digest(path.read_bytes()) == hashes[name], f"Hash divergente: {name}")
         paths.append(path)
@@ -37,9 +41,16 @@ def load_sources():
         raw = archive.read(MEMBER)
     expected = next(m["sha256"] for m in manifest["official_mc1_members"] if m["path"] == MEMBER)
     check(digest(raw) == expected, "JSON primário divergente")
-    with ZipFile(paths[1]) as archive:
-        normalized = json.loads(archive.read(NORMAL))
-    return json.loads(raw), normalized, expected
+    original = json.loads(raw)
+    if reproduce_member:
+        from .w3_normal import reproduce
+        normalized_bytes = reproduce(original)
+    else:
+        with ZipFile(paths[1]) as archive:
+            normalized_bytes = archive.read(NORMAL)
+    check(digest(normalized_bytes) == "2a37e0c051e0fa0f82477db7a7be212c6f90de7371b486db4f129d0b6e1b3e9d",
+          "Membro normalizado divergente")
+    return original, json.loads(normalized_bytes), expected
 
 
 def build_tables(original, normalized):
