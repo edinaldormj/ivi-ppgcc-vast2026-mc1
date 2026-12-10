@@ -137,7 +137,6 @@ def build_case(recipe, prior, out):
         for link in ledger["links"]:
             if link["claim_id"]==claim["cid"]:
                 link["rule"]=recipe["version"]
-        ledger["reviews"][-1]["levels"]=["estrutural","temporal","semantica"]
     persist(ledger,out,original,sha,f)
     write_table(out,"eventos",events)
     if "cuts" in recipe:

@@ -9,6 +9,8 @@ VERSION = "W3-A/1"
 
 
 def window(hour):
+    if not isinstance(hour, str) or pd.isna(pd.to_datetime(hour, errors="coerce")):
+        raise ValueError("Hora inválida")
     if hour < "2046-06-05":
         return "A"
     if hour < "2046-06-05T17":
@@ -21,11 +23,19 @@ def frames(tables, relations):
     result = {name: pd.DataFrame(rows).assign(window=lambda f: f.hour.map(window))
               for name, rows in tables.items()}
     message = result["messages"]
+    ids = [r["source_id"] for r in relations]
+    if len(ids) != len(set(ids)) or not set(ids).issubset(message.message_id):
+        raise ValueError("Origem relacional repetida ou ausente")
     quality = {r["source_id"]: r["temporal_status"] or r["relation_type"] for r in relations}
     message["reference_class"] = message.message_id.map(quality)
+    if "internal_state" not in message or not message.internal_state.map(lambda x: isinstance(x, dict)).all():
+        raise ValueError("internal_state inválido")
     for key in ("reacting", "rationalizing", "deliberating"):
         message[key] = message.internal_state.map(lambda state: bool((state or {}).get(key)))
     presences = result["participants"]
+    if not presences.agent_round_metadata.map(lambda x: isinstance(x, dict) and
+            {"action_classification", "sentiment_at_turn"}.issubset(x)).all():
+        raise ValueError("Metadados de participante inválidos")
     for key in ("action_classification", "sentiment_at_turn"):
         presences[key] = presences.agent_round_metadata.map(lambda meta: meta[key])
     presences["declared"] = presences.declared_action.notna()
@@ -33,6 +43,8 @@ def frames(tables, relations):
 
 
 def count_cell(frame, filters):
+    if not set(filters).issubset(frame.columns):
+        raise ValueError('Campo de filtro desconhecido')
     selected = frame
     for field, expected in filters.items():
         mask = selected[field].isna() if expected is None else selected[field].eq(expected)
@@ -42,6 +54,8 @@ def count_cell(frame, filters):
 
 def contingency(frame, category, periods=WINDOWS):
     """Zéros explicites. p_cell est conjointe, p_period et p_category conditionnelles."""
+    if frame[category].isna().any():
+        raise ValueError("Categoria ausente: explicitar cobertura antes de calcular")
     categories = sorted(frame[category].dropna().unique())
     counts = Counter(zip(frame[category], frame.window))
     total = len(frame)

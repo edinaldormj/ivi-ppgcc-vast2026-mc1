@@ -29,7 +29,7 @@ def composition(messages, category, value, period, reference=None):
                 E_adjusted=float(total) if covered==len(group) else None)
 
 
-def model_cell(data,sha,category,value,period):
+def model_cell(data,sha,category,value,period, *, legacy=False):
     m=data["messages"]
     rec=aggregate("messages",{"window":period,category:value},{"window":period},data,sha)
     row=next(r for r in contingency(m,category) if r["window"]==period and r["category"]==value)
@@ -41,6 +41,15 @@ def model_cell(data,sha,category,value,period):
     rec["result"].update(row,**{k:v for k,v in adjustment.items() if k!="N_period"})
     rec["result"]["all_members_sha256"]=value_hash(sorted(m.pointer))
     rec["result"]["baseline_sha256"]=value_hash(sorted(m.loc[m.window.eq("A"),"pointer"]))
+    if not legacy:
+        baseline = m[m.window.eq("A")]
+        current = m[m.window.eq(period)]
+        covered = current[current.agent_id.isin(baseline.agent_id.unique())]
+        observed = covered[covered[category].eq(value)]
+        rec["result"].update(N=len(current), N_universe=len(m), N_window=len(current),
+            O_covered=len(observed), covered_sha256=value_hash(sorted(covered.pointer)),
+            observed_covered_sha256=value_hash(sorted(observed.pointer)))
+        rec["query"]["rule"] = "W3-F1/1"
     rec["recipe_sha256"]=value_hash(rec["query"])
     rec["record_id"]="D3-"+rec["recipe_sha256"][:18]
     rec["value_sha256"]=value_hash(rec["result"])

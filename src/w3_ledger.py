@@ -70,7 +70,7 @@ def validate_general(ledger, corpus, source_hash, frames, *, public=None):
         if rec["kind"] == "model_cell":
             from .w3_behavior import model_cell
             q=rec["query"]
-            rebuilt=model_cell(frames,source_hash,q["column"],q["category"],q["period"])
+            rebuilt=model_cell(frames,source_hash,q["column"],q["category"],q["period"], legacy=rec["version"] == 1 and q["rule"] == "W3-C/1")
         elif rec["kind"] == "aggregate":
             q = rec["query"]
             rebuilt = aggregate(q["unit"], q["filters"], q["denominator_filters"], frames, source_hash)
@@ -95,6 +95,7 @@ def validate_general(ledger, corpus, source_hash, frames, *, public=None):
         check(link["scenario"] == claim["scenario"] and link["role"] in ROLES, "Vínculo incompatível")
     seen = set()
     for rev in ledger["reviews"]:
+        check(all(rev.get(k) for k in ("reviewer", "verdict", "levels", "counterevidence_search", "alternatives")), "Revisão incompleta")
         group = (rev["claim_id"], rev["claim_version"])
         check(not rev["previous_review"] or (*group,rev["previous_review"]) in seen, "Revisão órfã")
         seen.add((*group,rev["review_id"]))
@@ -104,19 +105,62 @@ def validate_general(ledger, corpus, source_hash, frames, *, public=None):
 
 
 def attach(ledger, cid, text, questions, alternative, reason, records, *,
-           support="moderada", epistemic="observacao", state="em_revisao", scenario="todos"):
-    ledger["claims"].append(dict(**HEADER, claim_id=cid, text=text, questions=questions,
-        alternatives=alternative, rationale=reason, responsible="W3-P", support=support,
-        epistemic_class=epistemic, state=state, scenario=scenario))
-    existing = {(r["record_id"],r["version"]) for r in ledger["records"]}
+           support="moderada", epistemic="observacao", state="em_revisao", scenario="todos",
+           previous_version=None, change_reason=None, date="2026-12-10"):
+    """Cria uma versão imutável da alegação e liga os registros a essa versão."""
+    versions = [c["version"] for c in ledger["claims"] if c["claim_id"] == cid]
+    if versions:
+        check(previous_version == max(versions) and bool(change_reason), "Versão anterior ou motivo inválido")
+    else:
+        check(previous_version is None, "Alegação inicial sem antecessora")
+    version = (previous_version or 0) + 1
+    check(all((cid, text, questions, alternative, reason)), "Alegação incompleta")
+    check(epistemic in CLASSES and support in SUPPORT, "Classe/sustentação")
+    claim = dict(version=version, previous_version=previous_version, date=date, claim_id=cid,
+                 text=text, questions=questions, alternatives=alternative, rationale=reason,
+                 change_reason=change_reason, responsible="W3-P", support=support,
+                 epistemic_class=epistemic, state=state, scenario=scenario)
+    known = {(r["record_id"], r["version"]): r for r in ledger["records"]}
+    new_records, links = [], []
+    used = set()
     for role, rec in records:
-        rid = rec["record_id"]
-        if (rid,rec["version"]) not in existing:
-            ledger["records"].append(rec)
-            existing.add((rid,rec["version"]))
-        ledger["links"].append(dict(**HEADER, link_id=f"L-{cid}-{rid}", claim_id=cid,
-            claim_version=1, record_id=rid, record_version=rec["version"], role=role, scenario=scenario,
-            rule=VERSION, rationale=reason, responsible="W3-P"))
-    ledger["reviews"].append(dict(**HEADER, review_id="V-"+cid, claim_id=cid, claim_version=1,
-        previous_review=None, reviewer="W3-P", verdict=state, levels=["estrutural","descritiva"],
-        counterevidence_search=reason, alternatives=alternative, disagreements=None, adjudication=None))
+        key = rec["record_id"], rec["version"]
+        check(role in ROLES and key not in used, "Vínculo inválido ou duplicado")
+        used.add(key)
+        if key in known:
+            check(known[key] == rec, "Colisão de registro")
+        else:
+            new_records.append(rec)
+        links.append(dict(version=1, previous_version=None, date=date,
+                          link_id=f"L-{cid}-v{version}-{key[0]}-v{key[1]}", claim_id=cid,
+                          claim_version=version, record_id=key[0], record_version=key[1],
+                          role=role, scenario=scenario, rule=VERSION, rationale=reason, responsible="W3-P"))
+    ledger["claims"].append(claim)
+    ledger["records"].extend(new_records)
+    ledger["links"].extend(links)
+    return claim
+
+
+def history(ledger, cid, version):
+    claims = [r for r in ledger["claims"] if (r["claim_id"], r["version"]) == (cid, version)]
+    check(len(claims) == 1, "Versão ausente ou ambígua")
+    links = [r for r in ledger["links"] if (r["claim_id"], r["claim_version"]) == (cid, version)]
+    keys = {(r["record_id"], r["record_version"]) for r in links}
+    return dict(claim=claims[0], links=links, records=[r for r in ledger["records"]
+                if (r["record_id"], r["version"]) in keys], reviews=[r for r in ledger["reviews"]
+                if (r["claim_id"], r["claim_version"]) == (cid, version)])
+
+
+def record_review(ledger, cid, version, *, rid, kind, reviewer, verdict, levels, search,
+                  alternatives, source, date, disagreements=None, adjudication=None):
+    prior = history(ledger, cid, version)["reviews"]
+    check(kind in {"autoavaliacao", "revisao_independente", "contestacao_dirigida", "adjudicacao"},
+          "Natureza de revisão inválida")
+    check(all((rid, reviewer, verdict, levels, search, alternatives, source, date)), "Revisão incompleta")
+    check(not any(r["review_id"] == rid for r in ledger["reviews"]), "ID de revisão repetido")
+    check(bool(adjudication) == (kind == "adjudicacao"), "Deliberação incompatível")
+    ledger["reviews"].append(dict(version=1, previous_version=None, date=date, review_id=rid,
+        claim_id=cid, claim_version=version, previous_review=prior[-1]["review_id"] if prior else None,
+        nature=kind, source=source, reviewer=reviewer, verdict=verdict, levels=levels,
+        counterevidence_search=search, alternatives=alternatives, disagreements=disagreements,
+        adjudication=adjudication))
