@@ -20,3 +20,5 @@ O guia do Drive chama-se **LEIA PRIMEIRO — MC1 | Guia de colaboração**, na p
 **Estado vigente D-43 (10/12):** W3 em revisão complementar limitada. Candidato W3-F congelado; [protocolo complementar](works/revisao-complementar-w3.md). Não integrar as PRs técnicas nem iniciar W4–W6. Revisores externos recebem somente seus anexos e prompts da fase autorizada, sem acesso à árvore do projeto.
 
 **Estado vigente D-44–D-50:** W3 encerrado e integrado pela PR #30, com ressalvas autorizadas. [Parecer final W3](works/parecer-og-w3.md) · [Plano e mobilização W4](works/plano-w4.md). W4 autorizado após integração verificada; W5/W6 não. Base técnica f1501dd89f7f7353769f16204879992a8be1d8f0. [Release v0.2.0](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/releases/tag/v0.2.0) publicada e verificada.
+
+**Ajuste operacional W4:** W4-COL assume execução principal A–D por solicitação do proprietário; W4-P apenas transferência de trabalho existente e auditoria eventual. Consultar [plano W4 atualizado](works/plano-w4.md) e adendos v2 nas respectivas áreas internas. Sem alteração da base v0.2.0.
