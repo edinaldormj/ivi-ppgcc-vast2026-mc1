@@ -49,6 +49,8 @@ def model_cell(data,sha,category,value,period, *, legacy=False):
         rec["result"].update(N=len(current), N_universe=len(m), N_window=len(current),
             O_covered=len(observed), covered_sha256=value_hash(sorted(covered.pointer)),
             observed_covered_sha256=value_hash(sorted(observed.pointer)))
+        rec["result"]["small_E_A"] = None if row["E_A"] is None else row["E_A"] < 5
+        rec["query"]["formula"] = "Eind=N_category*N_window/N_universe; EA=N_window*Ocat,A/NA; r=(O-E)/sqrt(E); E_covered=sum(Ng,t*p(cat|g,A))"
         rec["query"]["rule"] = "W3-F1/1"
     rec["recipe_sha256"]=value_hash(rec["query"])
     rec["record_id"]="D3-"+rec["recipe_sha256"][:18]
@@ -131,3 +133,26 @@ if __name__=="__main__":
         parser.add_argument("--"+key,required=True,type=Path)
     args=parser.parse_args()
     build(args.prior,json.loads(args.recipe.read_bytes()),args.out)
+
+
+def channel_adjusted(data, sha, period, role):
+    """Padronização por canal com baseline A. O e E usam a mesma cobertura."""
+    frame = data["messages"]
+    base = frame[frame.window.eq("A")]
+    current = frame[frame.window.eq(period)]
+    included = current[current.channel.isin(base.channel.unique())]
+    observed = included[included.agent_role.eq(role)]
+    expected = sum(len(g)*base.loc[base.channel.eq(ch),"agent_role"].eq(role).mean()
+                   for ch,g in included.groupby("channel"))
+    rec = aggregate("messages", {"window":period,"agent_role":role}, {"window":period}, data, sha)
+    rec["kind"] = "channel_adjusted"
+    rec["query"].update(function="w3_behavior.channel_adjusted",rule="W3-F/1",role=role,
+                        model="composição por canal",formula="sum(N_c,t * O_role,c,A / N_c,A) sobre canais presentes em A")
+    rec["result"] = dict(N_universe=len(frame),N_window=len(current),N_covered=len(included),
+                         O_window=int(current.agent_role.eq(role).sum()),O_covered=len(observed),E_covered=float(expected),
+                         denominator_sha256=value_hash(sorted(included.pointer)), members_sha256=value_hash(sorted(observed.pointer)),
+                         window_sha256=value_hash(sorted(current.pointer)),baseline_sha256=value_hash(sorted(base.pointer)))
+    rec["recipe_sha256"] = value_hash(rec["query"])
+    rec["record_id"] = "D3-"+rec["recipe_sha256"][:18]
+    rec["value_sha256"] = value_hash(rec["result"])
+    return rec

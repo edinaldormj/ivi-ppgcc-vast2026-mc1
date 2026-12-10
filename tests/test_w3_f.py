@@ -73,3 +73,20 @@ def test_model_members_coverage_and_historical_recipe():
 def test_missing_category_requires_explicit_coverage():
     with pytest.raises(ValueError):
         contingency(pd.DataFrame({"window":["B"],"channel":[None]}),"channel")
+
+
+def test_structural_anomaly_and_consent_are_distinct():
+    from src.w3_review import assess_case
+    assert assess_case({"id":"L04"}, "V", "F") == ("integridade_estrutural", "inconsistência estrutural")
+    assert assess_case({"id":"L02"}, "I", "F") == ("norma", "indeterminado")
+
+
+def test_channel_adjustment_matches_observed_coverage():
+    from src.w3_behavior import channel_adjusted
+    from src.mc1_demo import prepare
+    from src.w3_query import frames
+    _, tables, relations, historical = prepare()
+    data = frames(tables, relations)
+    r = channel_adjusted(data,historical["records"][0]["source_sha256"],"B","legal")["result"]
+    assert (r["N_window"], r["N_covered"], r["O_window"], r["O_covered"]) == (384,380,120,116)
+    assert r["E_covered"] == pytest.approx(86.60964439655)

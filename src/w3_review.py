@@ -29,6 +29,20 @@ def operational(p,q):
     return "conforme" if q=="V" else "violação demonstrada"
 
 
+def assess_case(case, p, q):
+    """O juízo normativo requer uma obrigação. A inversão é propriedade da aresta."""
+    domain = case.get("domain") or {
+        "L01":"cronologia", "L02":"norma", "L03":"sequencia_planejada",
+        "L04":"integridade_estrutural", "L05":"disponibilidade", "L06":"norma",
+        "L07":"corroboracao", "L08":"expectativa_estatistica", "L09":"intervencao_observada",
+    }[case["id"]]
+    if domain == "norma":
+        return domain, operational(p,q)
+    if domain == "integridade_estrutural" and p == "V" and q == "F":
+        return domain, "inconsistência estrutural"
+    return domain, {"V":"previsão corroborada","F":"previsão contrariada","I":"indeterminado"}[q] if p=="V" else "indeterminado"
+
+
 def evaluate(spec,original,data,sha):
     paths=spec["pointers"]
     values=[resolve(original,path) for path in paths]
@@ -73,9 +87,9 @@ def review(recipe,prior,out):
         claim=claims[cid]
         p,pa=evaluate(case["P"],original,data,sha)
         q,qa=evaluate(case["Q"],original,data,sha)
-        state=operational(p,q)
+        domain,state=assess_case(case,p,q)
         entry=dict(id=case["id"],claim=cid,rule=case["rule"],act=case["act"],condition=case["condition"],
-                   P=p,Q=q,implication=implication(p,q),operational=state,conflict=case["conflict"],
+                   P=p,Q=q,domain=domain,implication=implication(p,q),operational=state,conflict=case["conflict"],
                    P_evidence=pa,Q_evidence=qa,alternative=case["alternative"])
         cases.append(entry)
         prev=next((r["review_id"] for r in reversed(ledger["reviews"]) if r["claim_id"]==cid),None)

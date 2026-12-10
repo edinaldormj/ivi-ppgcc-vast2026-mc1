@@ -79,6 +79,10 @@ def validate_general(ledger, corpus, source_hash, frames, *, public=None):
             from .w3_behavior import model_cell
             q=rec["query"]
             rebuilt=model_cell(frames,source_hash,q["column"],q["category"],q["period"], legacy=rec["version"] == 1 and q["rule"] == "W3-C/1")
+        elif rec["kind"] == "channel_adjusted":
+            from .w3_behavior import channel_adjusted
+            q = rec["query"]
+            rebuilt = channel_adjusted(frames,source_hash,q["period"],q["role"])
         elif rec["kind"] == "aggregate":
             q = rec["query"]
             rebuilt = aggregate(q["unit"], q["filters"], q["denominator_filters"], frames, source_hash)
