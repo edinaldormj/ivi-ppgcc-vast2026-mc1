@@ -16,3 +16,5 @@ No Drive, abra **Work 0 — Seleção e transferência de conhecimento**. Leia 0
 O guia do Drive chama-se **LEIA PRIMEIRO — MC1 | Guia de colaboração**, na pasta **Og — Organização geral**. A [Wiki](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/wiki) está habilitada como ponto de navegação complementar. As versões oficiais do plano, das decisões e dos pareceres ficam nesta árvore Git.
 
 **Revisão multi-LLM:** [D-34–D-42](decisions.md), [protocolo/RACI](works/revisao-multillm-w3.md), [mandatos externos](works/externos/README.md). Revisores externos não devem abrir toda esta árvore; receber apenas o próprio pacote para preservar independência. W3 ainda sem aceite; W4–W6 não autorizados.
+
+**Estado vigente D-43 (10/12):** W3 em revisão complementar limitada. Candidato W3-F congelado; [protocolo complementar](works/revisao-complementar-w3.md). Não integrar as PRs técnicas nem iniciar W4–W6. Revisores externos recebem somente seus anexos e prompts da fase autorizada, sem acesso à árvore do projeto.

@@ -31,3 +31,7 @@ R3 — Og confere integridade, execução real, IDs, versões e cobertura dos pr
 ## Permissões e custódia
 GitHub público: leitura dos arquivos autorizados por SHA; não dar credenciais nem permissão de escrita a modelos externos. W3-P/COL escrevem exclusivamente suas áreas/branches conforme protocolo; Og integra após aceite. Drive: pastas W3-EXT/01–06, com insumos e devolutivas separadas; separação operacional, não isolamento por ACL. Não compartilhar raiz, conclusões nem julgamentos antes do congelamento. O proprietário fornece anexos seletivos a cada plataforma, testa acesso e guarda a resposta original em sua pasta. Sem alteração de permissões globais. Externos só produzem arquivos ou texto para entrega; não presumir conectores, Python, Google Drive, GitHub ou capacidade de escrever. Nenhum material de outros desafios ou respostas premiadas como evidência. Nenhum trecho original/URL privada no GitHub.
 Manifesto de cada pacote: ID, revisão, SHA base/corpus, entradas e checksums (quando disponíveis), escopo, acesso concedido e testado, exposição, ferramenta/modelo, execução real, saída, verificações, limites e responsável. Relatar o que viu/não viu. 
+
+## Adendo superveniente D-43 — 10/12/2026
+
+O proprietário revogou a indicação anterior de encerramento e autorizou revisão complementar limitada por Maritaca e Qwen. Aplicar o [protocolo complementar](revisao-complementar-w3.md) preservando W3-F e julgamentos originais. A/B separadas, exposição avaliada por item, disposição das diferenças antes da adjudicação. Nenhuma votação, nova release ou início W4.
