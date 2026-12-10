@@ -1,4 +1,4 @@
-# Decisões aprovadas · Plano Diretor v0.4
+# Decisões aprovadas · Plano Diretor v0.5
 
 Proprietário do projeto. Registro consolidado em 06/12/2026 a partir do mandato W1. D-01 a D-07 também constam da transição v1.0. Alterações posteriores recebem novo ID, justificativa, autoridade e referência ao registro substituído.
 
@@ -50,3 +50,21 @@ D-26–D-33 aprovadas expressamente na deliberação do Atlas, seguidas da aprov
 | D-33 | Priorizar a cobertura visual fundamental e preservar integralmente o adendo quantitativo e lógico |
 
 Especificações vinculantes: [metodologia W3](methodology-w3.md), [Atlas](atlas.md), [diretrizes operacionais](works/diretrizes-w3-w6.md). A versão v0.4 designa somente a revisão do Plano Diretor, não a versão técnica v0.1.0 candidata do W2.
+
+## Deliberações do proprietário — revisão metodológica e colaboração, 09/12/2026
+
+Oito deliberações e ratificação complementar da arquitetura do W0 expressamente aprovadas. Cumulativas com D-01–D-33. W3 permanece autorizado; W4–W6 não autorizados. Não invalidam nem autorizam modificar unilateralmente as entregas já depositadas.
+
+| ID | Decisão vigente |
+|---|---|
+| D-34 | Proprietário accountable pelo planejamento, critérios, delegação, decisões metodológicas e adjudicação; Og responsável pela execução da coordenação. |
+| D-35 | W3-COL ampliado: investigação substantiva Q1–Q3, contextual, semântica, normativa e causal; compreensão pelo público jurídico. |
+| D-36 | Gemini Pro investigador externo principal Q1–Q3, independente e com corpus integral. |
+| D-37 | Claude auditoria técnica delimitada; Grok contestação adversarial; DeepSeek revisão matemática e lógica. |
+| D-38 | Ciclo investigativo explícito: observação/indução, abdução, dedução, confrontação empírica e revisão. |
+| D-39 | Público-alvo: equipe jurídica fictícia da CivicLoom; storytelling em seis atos, sem substituir conteúdo aprovado. |
+| D-40 | Epígrafes de Sherlock Holmes após verificação das fontes originais; tradução própria ou edição identificada, sem valor probatório. |
+| D-41 | Três rodadas de colaboração, com entregas verificáveis e revisão independente antes do aceite definitivo W3. |
+| D-42 | Preservar arquitetura narrativa do W0, sete objetivos cognitivos e doze capítulos D-27; incorporar público jurídico, abdução, testes discriminantes e incerteza sem alterar objetivos aprovados. |
+
+Detalhamento vinculante: [revisão multi-LLM](works/revisao-multillm-w3.md), [mandatos](works/externos/README.md), [narrativa](atlas.md). v0.5 é revisão do plano, não nova release técnica.

@@ -22,3 +22,4 @@
 "P12","Projeto","D-26/D-29–D-31/D-33","Atlas V01–V07 obrigatório, exploração e design executáveis com rastreabilidade","W3/W4","Sete famílias e cobertura mínima de docs/atlas.md; fontes, código, filtros e testes","T05–T09"
 "P13","Projeto","D-27/D-28/D-30","Notebook final em cinco partes/doze capítulos, fluxo narrativo distinto","W5","Atlas antes da investigação estatística/lógica; notebook reproduzível e coerente com demais produtos","T11"
 "P14","Projeto","D-32","Avaliação de compreensão e exploração visual","W6","Onze perguntas, resultados e lacunas documentados; reexecução e teste de interação","T12"
+"P15","Projeto","D-34–D-42","Colaboração multi-LLM efetiva em três rodadas, revisão independente, adjudicação e narrativa jurídica preservada","W3/W5/W6","Devolutivas verificáveis Gemini/COL/Claude/Grok/DeepSeek ou exceção aprovada; amostra cega e confronto; proprietário adjudica; seis atos sem eliminar sete objetivos e doze capítulos","T08/T11/T12"
