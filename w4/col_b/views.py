@@ -84,7 +84,7 @@ def residual_panel(data):
     numbers=base.mark_text(fontSize=12).encode(text="texto:N",color=alt.condition(
         "datum.faixa === 'zero' || datum.faixa === 'indefinido'",alt.value(T["ink"]),alt.value(T["paper"])))
     return (cells+numbers).properties(width=340,height=150,title=alt.TitleParams(
-        text="Resíduos por janela e modelo",subtitle=[
+        text=alt.ExprRef(expr="'Resíduos · ' + modelo + ' · ' + metrica"),subtitle=[
         f"Domínio simétrico −{max_r} a +{max_r}; tom mais escuro acima de |r| = {max_r/2:g}.",
         "O sinal e o número indicam a direção. * E < 5; traço = resíduo indefinido."]))
 
@@ -100,7 +100,7 @@ def activity(root):
         x=alt.X("rodada:O",scale=R,title="Rodada · ordem de observação"),
         y=alt.Y("category:N",title=None),tooltip=["query:N","hour:N","O:Q","N:Q","p:Q","unidade:N"])
     numeric=base.mark_text(fontSize=10,color=T["ink"]).encode(text=alt.Text("valor:Q",format=".1~f")).properties(
-        width=680,height=alt.Step(22),title=alt.TitleParams(text="Perfil das 23 rodadas",subtitle=[
+        width=680,height=alt.Step(22),title=alt.TitleParams(text=alt.ExprRef(expr="'23 rodadas · ' + dimensao + ' · ' + medida"),subtitle=[
             "Contagem em unidades; proporção em % do denominador da rodada.",
             "Estados internos contam campos registrados. Ação declarada e sentimento usam presenças."]))
     models=expectation_data(root)
@@ -111,6 +111,7 @@ def activity(root):
 
 def lanes(root):
     charts,tables=a.lanes(root,T)
+    charts[0]=charts[0].properties(title=alt.TitleParams(text=alt.ExprRef(expr="'Comunicações e contexto · ' + periodo")))
     catalog=a.get_csv(root,"B_raias")
     msgs=catalog[~catalog.id.str.startswith("EV-") & catalog.kind.isin(["Comunicação interna","Post público"])]
     q=a.get_csv(root,"V07_qualidade")
@@ -157,14 +158,14 @@ def network(root):
         strokeDash=alt.condition("relacao === 'S2 · candidata'",alt.value([6,3]),alt.value([1,0])),
         color=alt.condition("relacao === 'S2 · candidata'",alt.value(T["warning"]),alt.value(T["accent"])),
         tooltip=["sender:N","destino:N","peso:Q"])
-    graph=(lines+nodes+lhs+rhs).properties(width=295,height=195,title="Origem → destino")
+    graph=(lines+nodes+lhs+rhs).properties(width=295,height=195,title="Origem e destino")
     matrix=pairs.mark_text(fontSize=13,fontWeight="bold",color=T["ink"]).encode(
         x=alt.X("destino:N",scale=alt.Scale(domain=NODES),title="Destino",axis=alt.Axis(labelAngle=-35)),
         y=alt.Y("sender:N",scale=alt.Scale(domain=a.AGENTS),title="Origem"),
         text="peso:Q",tooltip=["sender:N","destino:N","peso:Q"]).properties(width=290,height=195,title="Matriz dirigida · nº de referências")
     # O quadro da contagem também funciona para campos sem destino e para seleções vazias.
     counter=alt.Chart(weights).transform_calculate(contrib=alt.expr.if_(matches,alt.datum.size,0)).transform_aggregate(total="sum(contrib)").transform_calculate(
-        rotulo="'Registros no recorte: ' + (datum.total || 0) + (indexof(['Menção · S0','Ausência · S0','S1 · excluída'],relacao)>=0 ? ' · sem destino para desenhar' : '')"
+        rotulo="'Registros no recorte: ' + (datum.total || 0) + (indexof(['Menção · S0','Ausência · S0','S1 · excluída'],relacao)>=0 ? ' · sem destino para desenhar' : '') + ' · ' + janela + ' / ' + canal + ' / ' + agente + ' / ' + relacao"
     ).mark_text(align="left",fontSize=14,color=T["ink"]).encode(x=alt.value(0),text="rotulo:N").properties(width=650,height=23)
     combined=alt.vconcat(counter,alt.hconcat(graph,matrix,spacing=30)).add_params(scope,channel,author,relation)
     return [combined],[("Catálogo de referências · inclui valores brutos, membros e exclusões",raw),

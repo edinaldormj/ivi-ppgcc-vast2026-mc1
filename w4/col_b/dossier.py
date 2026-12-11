@@ -4,6 +4,7 @@ from html import escape
 import json
 from pathlib import Path
 import shutil
+import subprocess
 
 import altair as alt
 import pandas as pd
@@ -12,7 +13,12 @@ from w4.col_a import atlas as a
 RUNNER = """
 (async () => {
   for (const block of document.querySelectorAll('script.spec')) {
-    const spec = vegaLite.compile(JSON.parse(block.textContent)).spec;
+    const input = JSON.parse(block.textContent);
+    const compiled = JSON.parse(block.nextElementSibling.textContent);
+    const spec = compiled.output;
+    for (const item of spec.data || []) {
+      if (compiled.reuse.includes(item.name)) item.values = input.datasets[item.name];
+    }
     const view = new vega.View(vega.parse(spec), {renderer:'svg', container:block.previousElementSibling, hover:true});
     await view.runAsync();
   }
@@ -60,7 +66,7 @@ details{border-top:1px solid var(--grid);padding:9px 0}summary{cursor:pointer;co
 table{border-collapse:collapse;font-size:13px;width:100%}td,th{vertical-align:top;text-align:left;padding:5px 8px;border-bottom:1px solid var(--grid);max-width:580px;overflow-wrap:anywhere}th{position:sticky;top:0;background:var(--ivory)}
 .scroll{overflow:auto;max-height:460px}code,.id{font-family:var(--mono);overflow-wrap:anywhere}.notice{border-left:3px solid var(--burgundy);padding-left:12px;color:var(--burgundy)}
 a:focus-visible,summary:focus-visible,select:focus-visible{outline:3px solid var(--ochre)}select{font:inherit;color:var(--ink);background:var(--ivory);border:1px solid var(--blue)}.vega-bindings{display:flex;flex-wrap:wrap;gap:8px 15px}
-@media print{nav,.vega-bindings{display:none}body{font-size:11pt}.top,.cover{print-color-adjust:exact}figure{overflow:visible;break-inside:avoid}figure svg{max-width:100%;height:auto}.scroll{overflow:visible;max-height:none}summary{color:var(--ink)}main{padding-inline:0}.top img{width:76px}}
+@page{size:A4;margin:12mm}@media print{nav,.vega-bindings{display:none}body{font-size:11pt}.top,.cover{print-color-adjust:exact}figure{overflow:visible;break-inside:avoid}figure svg{max-width:100%;height:auto}.scroll{overflow:visible;max-height:none}tr{break-inside:avoid}summary{color:var(--ink)}main{padding-inline:0}.top img{width:76px}}
 '''
 SUPERVISION=("Envio → recepção → compreensão → oportunidade → intervenção. Cada etapa exige evidência própria. "
              "A ausência de mensagem de Judge em uma rodada deixa em aberto o acesso, a capacidade de agir e a responsabilidade.")
@@ -128,7 +134,7 @@ def page(out,code,title,body):
     variables={**ident.PALETTE,**ident.FONTS,"grid":T["grid"],"muted":T["muted"]}
     html=('<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'+
           f'<title>{escape(title)} · 221B</title><style>:root{{'+ ";".join("--"+k+":"+v for k,v in variables.items())+
-          '}'+CSS+'</style><script src="vega.min.js"></script><script src="vega-lite.min.js"></script></head><body>'+
+          '}'+CSS+'</style><script src="vega.min.js"></script></head><body>'+
           '<header class="top"><div class="barinner"><img src="selo.png" alt="Selo 221B"><span>Investigações Corporativas<br>Dossiê acadêmico · CivicLoom</span></div></header>'+
           '<nav aria-label="Percurso">'+nav+'</nav><main>'+body+'</main><script>'+RUNNER+'</script></body></html>')
     (out/f"{code}.html").write_text(html)
@@ -219,6 +225,7 @@ def build(root,out,js,board):
         body+='</section>'
     body+='<p class="meta">'+' → '.join(ident.OBJECTIVES)+'</p>'
     page(out,"index","O caso TenantThread",body)
+    subprocess.run(["node",str(Path(__file__).with_name("compile.cjs")),str(out)],check=True)
 
 
 if __name__=="__main__":
