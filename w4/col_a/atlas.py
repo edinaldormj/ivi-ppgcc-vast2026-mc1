@@ -132,7 +132,7 @@ def chronology(root, t):
         ["EV-11","EV-17","EV-20","EV-21","EV-22","EV-25","EV-26","EV-27"],names)))
     detail = alt.Chart(sample).mark_point(size=105, filled=True, color=t["accent"]).encode(
         x=alt.X("timestamp:T", title="Hora registrada em 05/06", axis=alt.Axis(format="%H:%M")),
-        y=alt.Y("marco:N", title=None, sort=sample.marco.tolist(),axis=alt.Axis(labelLimit=210)), shape=alt.Shape("precision:N", title="Precisão"),
+        y=alt.Y("marco:N", title=None, sort=sample.marco.tolist(),axis=alt.Axis(labelLimit=0)), shape=alt.Shape("precision:N", title="Precisão"),
         tooltip=["id", "title", "hour", "timestamp", "record_id", "pointer"])
     return [common.properties(width=550, height=56, title="Marcos selecionados pelo W3 no calendário geral"),
             detail.properties(width=520, height=215, title="Do primeiro sinal ao relato retrospectivo")], [
@@ -191,7 +191,7 @@ def lanes(root, t):
     chart = alt.Chart(visible).add_params(period).transform_filter(
         "periodo == 'Geral' || (periodo == 'Dia crítico' && datum.dia_critico) || (periodo == 'Episódio' && datum.episodio)"
     ).mark_point(size=74, opacity=.8).encode(
-        x=alt.X("timestamp:T", title="Calendário e hora do registro ou rodada",axis=alt.Axis(tickCount=7)),
+        x=alt.X("timestamp:T", title="Calendário e hora do registro ou rodada",axis=alt.Axis(tickCount=7,labelExpr="periodo == 'Geral' ? timeFormat(datum.value, '%d/%m') : timeFormat(datum.value, '%H:%M')")),
         y=alt.Y("actor:N",scale=alt.Scale(domain=AGENTS+["Contexto"]),title="Raia"),
         shape=alt.Shape("camada:N",title="Marca",legend=alt.Legend(orient="bottom",labelLimit=180)),
         color=alt.Color("camada:N",title="Marca",scale=alt.Scale(range=[t["muted"],t["warning"],t["accent"]]),legend=alt.Legend(orient="bottom",labelLimit=180)),
@@ -237,7 +237,7 @@ def context(root, t):
     q["estado"] = q.nota.map(lambda n: n if n in ["ausente","presente"] else "conflito de extração")
     x = alt.X("indice:O",title="Índice da rodada · espaçamento ordinal",axis=alt.Axis(labelAngle=0))
     price = alt.Chart(q[q.preco.notna()]).mark_point(filled=True,size=74).encode(
-        x=x,y=alt.Y("preco:Q",title="Preço bruto ($)"),shape=alt.Shape("estado:N",title="Qualidade",legend=alt.Legend(orient="bottom",labelLimit=220)),
+        x=x,y=alt.Y("preco:Q",title="Preço bruto ($)"),shape=alt.Shape("estado:N",title="Qualidade",scale=alt.Scale(domain=["presente","conflito de extração"],range=["circle","diamond"]),legend=alt.Legend(orient="bottom",labelLimit=220)),
         color=alt.Color("estado:N",title="Qualidade",scale=alt.Scale(domain=["presente","conflito de extração"],
             range=[t["accent"],t["warning"]]),legend=alt.Legend(orient="bottom",labelLimit=220)),tooltip=["hora","preco_original","nota","pointer"])
     missing = alt.Chart(q[q.preco.isna()]).mark_text(text="×",fontSize=18,color=t["warning"]).encode(

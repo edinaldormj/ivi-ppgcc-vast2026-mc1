@@ -18,6 +18,7 @@ async function run() {
       const compiled = ctx.vegaLite.compile(input).spec;
       const view = new ctx.vega.View(ctx.vega.parse(compiled),{renderer:"none"});
       const svg = await view.toSVG();
+      if (file === "V03.html" && index === 1 && !svg.includes("Ordem de Legal</text>")) throw new Error("Rótulo de Legal cortado");
       if (!svg.includes("role-mark")) throw new Error("Vista sem marcas: "+file);
       fs.writeFileSync(path.join(out,file.slice(0,-5)+"-"+(index+1)+".svg"),svg);
       console.log(file,index+1,svg.length);
