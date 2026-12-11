@@ -90,3 +90,11 @@ Detalhamento vinculante: [revisão multi-LLM](works/revisao-multillm-w3.md), [ma
 | D-50 | Ratificar organização e Grande Ideia do W4, mobilização após integração. |
 
 [Parecer final](works/parecer-og-w3.md) · [Plano W4](works/plano-w4.md). D-01–D-43 preservadas; W5/W6 não autorizados.
+
+## Deliberação de 11/12/2026
+
+| ID | Decisão expressa |
+|---|---|
+| D-51 | Adotar 221B Investigações Corporativas como consultoria fictícia narradora do dossiê para a equipe jurídica da CivicLoom; identidade editorial 221B com base funcional Caderno, paleta, tipografia e títulos editoriais aprovados. Preservar W3-F, W4-A, dados, conclusões, arquitetura narrativa e critérios. Implementar a partir de W4-B, sem reabrir W4-A. |
+
+[Especificação editorial 221B](works/identidade-221b.md). W4-COL continua executor técnico principal; W5/W6 aguardam autorização específica.
