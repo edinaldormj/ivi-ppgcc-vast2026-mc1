@@ -143,3 +143,7 @@ D-43 revisão limitada encerrada; D-44–D-50 aprovaram ressalvas, preservação
 ## Redistribuição operacional W4 — 10/12/2026
 
 Por solicitação do proprietário, W4-COL assume execução técnica integral; W4-P não duplica a implementação. Og mantém coordenação e aceite. Ver [plano W4](works/plano-w4.md), adendos v2 internos. Escopo, critérios, quatro incrementos e cronograma preservados; W5/W6 aguardam autorização específica.
+
+## D-51 — Identidade editorial (11/12/2026)
+
+[Identidade 221B](works/identidade-221b.md) aprovada; adoção incremental a partir de W4-B. Mantidos os objetivos, critérios, arquitetura e quatro incrementos. W4-A aceito e integrado (#34). W5/W6 não autorizados.
