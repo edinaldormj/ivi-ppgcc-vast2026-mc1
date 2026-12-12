@@ -24,3 +24,7 @@
 **Redistribuição W4 (10/12, solicitação do proprietário):** W4-COL responsável técnico principal A–D; W4-P suspenso para evitar duplicação, preservados eventuais produtos; Og coordena e avalia. Adendos v2 no Drive, critérios e metas inalterados. [Plano operacional atualizado](works/plano-w4.md#redistribuição-operacional--10122026-solicitação-do-proprietário). W5/W6 permanecem não autorizados.
 
 **11/12 — W4-A aceito e integrado (#34); W4-B autorizado.** D-51 aprovada: [identidade 221B](works/identidade-221b.md), base Caderno preservada, alteração incremental em W4-B. Muse substitui Kimi; contribuições externas avaliadas. W5/W6 não autorizados.
+
+## Gate B — 12/12/2026
+
+W4-B aceito com ressalvas não impeditivas e integrado pela PR #36 (candidato `27cf49c62baa654a57b64e34b20b6148775e3520`, merge `6a663382248693693ed93836c5bfa6d681cacd07`). Og conferiu 92/92 hashes B, 45/45 W3-F, 9/9 blobs, 27/27 marcos no corpus e reproduziu 18 gráficos e testes Vega V05/V06. Identidade 221B aplicada. Build Python e navegador independente não confirmados pelo Og; execução reportada pelo executor preservada. W4-C autorizado, com coordenação de filtros, detalhe de evidências, distinção S0/S1/S2 e gramática de incerteza; gate D e W5/W6 aguardam autorização. Auditorias externas delimitadas após C. Mandato C depositado na área interna W4-COL. W3 e v0.2.0 preservados.
