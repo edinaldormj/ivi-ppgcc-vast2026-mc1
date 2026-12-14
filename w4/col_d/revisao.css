@@ -1,0 +1,17 @@
+body{font-family:Inter,Arial,"Caderno Sans",sans-serif}h1,h2,h3{font-family:Baskerville,Georgia,"Caderno Serif",serif}
+figure svg text,.relogios,.atalhos,#prova{font-family:"Caderno Sans",sans-serif}
+h1,h2,h3,summary,caption,.filtros label{overflow-wrap:normal;word-break:normal}
+figure{margin-inline:0;overflow:visible;max-width:100%}.grafico{overflow:auto;max-width:100%;padding:5px}
+footer{border-top:1px solid #48545B;padding:1rem;text-align:center;color:#48545B}
+.pular{position:absolute;left:-10000px}.pular:focus{left:1rem;top:1rem;background:#F4EFE6;z-index:10}
+:focus{outline:3px solid #765B20;outline-offset:2px}.filtros button,.atalhos button,.via select,.via button,.filtros select{min-height:44px}
+.matriz th,.matriz td{white-space:nowrap;overflow-wrap:normal;word-break:normal}.matriz table{width:max-content;min-width:100%}.matriz button{min-height:36px;min-width:36px}
+.matriz tbody th{position:sticky;left:0;background:#F4EFE6;z-index:1}.matriz caption{text-align:left;font-weight:bold;color:#245C46}
+.via{margin:.65rem 0}.via select{max-width:100%;display:block}.via button{margin-top:.4rem}
+.aviso{border-left:4px solid #765B20;padding:.5rem .75rem}.comparar{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:1rem}
+.comparar blockquote{margin:.3rem 0}.instrucoes{font-size:.9rem;color:#48545B}
+@media(max-width:650px){nav{gap:.4rem .9rem}.filtros select{width:100%}.filtros label{min-width:0}.grafico svg{max-width:none}.barinner span{overflow-wrap:normal}.matriz th,.matriz td{max-width:none}.scroll th{min-width:6em}}
+@media print{.via,.instrucoes,.pular,.filtros,.zoom{display:none}footer{font-size:8pt}.grafico{overflow:visible}.grafico svg{max-width:100%;height:auto}.matriz table{width:100%;min-width:0}.matriz button{min-width:0;min-height:0}.matriz th,.matriz td{white-space:normal}.matriz tbody th{position:static}.resumo{font-size:9pt}}
+footer{position:fixed;bottom:0;left:0;right:0;z-index:4;background:#F4EFE6;font-size:.75rem;padding:.3rem .6rem;line-height:1.3}body{padding-bottom:3rem}
+.grafico.ajustado svg{max-width:100%;height:auto}.titulo-figura{font-weight:700;margin:.5rem 0}
+@media print{footer{position:static}.grafico.ajustado svg{max-width:100%;height:auto}}
