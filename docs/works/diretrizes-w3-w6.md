@@ -23,3 +23,6 @@ Aplicar [protocolo](revisao-multillm-w3.md), [mandatos](externos/README.md), P15
 ## Liberação W4 — D-44–D-50, 10/12/2026
 
 W3 encerrado com ressalvas autorizadas e integração conferida; [parecer](parecer-og-w3.md). [Plano W4](plano-w4.md) operacional vigente; quatro incrementos, P/COL/Kimi/Gemini/NotebookLM na primeira mobilização, especialistas após protótipos. Sem início W5/W6.
+
+## Liberação W5 — D-52–D-54
+W4 aceito; release v0.3.0 verificada. [Mandato W5-COL](prompt-w5-col.md) vigente. Vídeo pelo proprietário, A01 pendente; execução técnica W5 A–D autorizada. W6 não autorizado.

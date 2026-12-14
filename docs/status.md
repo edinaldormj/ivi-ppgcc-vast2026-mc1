@@ -31,4 +31,8 @@ W4-B aceito com ressalvas não impeditivas e integrado pela PR #36 (candidato `2
 
 ## Gate final W4 — 13/12/2026
 
-W4 A–D aceito tecnicamente com ressalvas não impeditivas. D candidato `f3cdfd41e584a98c221a408ecce549c47f848fb2`, PR #39 integrada em C (`38e9717542577f5aeff63aa3a92249d1ca279ed6`), PR #38 integrada na main (`27beb0a6cdab6feb83deadfab0682b6e4150e3b5`). Og verificou 32/32 blobs A–D na main. [Parecer final W4](works/parecer-og-w4.md). W3-F e v0.2.0 preservados. Proposta de release v0.3.0 e início W5 submetidos ao proprietário; W6 não autorizado.
+W4 A–D aceito tecnicamente com ressalvas não impeditivas. D candidato `f3cdfd41e584a98c221a408ecce549c47f848fb2`, PR #39 integrada em C (`38e9717542577f5aeff63aa3a92249d1ca279ed6`), PR #38 integrada na main (`27beb0a6cdab6feb83deadfab0682b6e4150e3b5`). Og verificou 32/32 blobs A–D na main. [Parecer final W4](works/parecer-og-w4.md). W3-F e v0.2.0 preservados. Release v0.3.0 publicada; W5 autorizado conforme D-52–D-54; W6 não autorizado.
+
+## D-52–D-54 — Aceite W4, publicação e autorização W5 (13/12/2026)
+
+Proprietário aceitou W4 com ressalvas do parecer, publicou v0.3.0 e autorizou W5. Og verificou tag no commit `d4e5bee44c5b802e8d28ee739279629fc7e6ff48`, release definitiva em 13/12 às 22:23:49 (UTC−03; 14/12 01:23:49 UTC). W5-COL assume execução técnica A–D; proprietário produzirá o vídeo, A01 pendente, sem produção audiovisual nesta mobilização. W6 não autorizado. Escopo acadêmico, W3-F e W4 preservados. [Mandato W5-COL](works/prompt-w5-col.md).

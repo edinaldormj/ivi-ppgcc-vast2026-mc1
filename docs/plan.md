@@ -147,3 +147,7 @@ Por solicitação do proprietário, W4-COL assume execução técnica integral; 
 ## D-51 — Identidade editorial (11/12/2026)
 
 [Identidade 221B](works/identidade-221b.md) aprovada; adoção incremental a partir de W4-B. Mantidos os objetivos, critérios, arquitetura e quatro incrementos. W4-A aceito e integrado (#34). W5/W6 não autorizados.
+
+## D-52–D-54 — Aceite W4, publicação e autorização W5 (13/12/2026)
+
+Proprietário aceitou W4 com ressalvas do parecer, publicou v0.3.0 e autorizou W5. Og verificou tag no commit `d4e5bee44c5b802e8d28ee739279629fc7e6ff48`, release definitiva em 13/12 às 22:23:49 (UTC−03; 14/12 01:23:49 UTC). W5-COL assume execução técnica A–D; proprietário produzirá o vídeo, A01 pendente, sem produção audiovisual nesta mobilização. W6 não autorizado. Escopo acadêmico, W3-F e W4 preservados. [Mandato W5-COL](works/prompt-w5-col.md).
