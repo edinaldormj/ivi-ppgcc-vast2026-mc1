@@ -98,3 +98,13 @@ Detalhamento vinculante: [revisão multi-LLM](works/revisao-multillm-w3.md), [ma
 | D-51 | Adotar 221B Investigações Corporativas como consultoria fictícia narradora do dossiê para a equipe jurídica da CivicLoom; identidade editorial 221B com base funcional Caderno, paleta, tipografia e títulos editoriais aprovados. Preservar W3-F, W4-A, dados, conclusões, arquitetura narrativa e critérios. Implementar a partir de W4-B, sem reabrir W4-A. |
 
 [Especificação editorial 221B](works/identidade-221b.md). W4-COL continua executor técnico principal; W5/W6 aguardam autorização específica.
+
+## Deliberações de 13/12/2026
+
+| ID | Decisão |
+|---|---|
+| D-52 | Aceitar W4 e suas ressalvas não impeditivas; publicar v0.3.0 (realizada e verificada). |
+| D-53 | Autorizar W5; manter execução técnica na conta colaboradora, com quatro incrementos e gate consolidado. |
+| D-54 | Reservar ao proprietário a produção do vídeo; concentrar W5-COL no notebook, relatório, respostas, slides e integração; A01 permanece pendente, sem simular conclusão. |
+
+W6 aguarda autorização específica.
