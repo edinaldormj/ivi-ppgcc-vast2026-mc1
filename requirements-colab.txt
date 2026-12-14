@@ -1,0 +1,4 @@
+# Complementos ausentes. O notebook preserva o núcleo já instalado.
+altair==5.5.0
+vl-convert-python==1.8.0
+Pillow==11.3.0
