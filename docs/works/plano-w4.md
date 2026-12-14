@@ -24,3 +24,7 @@ W4-A aceito e integrado pela PR #34. W4-B autorizado. Adotar [identidade 221B](i
 ## Gate B — 12/12/2026
 
 W4-B aceito com ressalvas não impeditivas e integrado pela PR #36 (candidato `27cf49c62baa654a57b64e34b20b6148775e3520`, merge `6a663382248693693ed93836c5bfa6d681cacd07`). Og conferiu 92/92 hashes B, 45/45 W3-F, 9/9 blobs, 27/27 marcos no corpus e reproduziu 18 gráficos e testes Vega V05/V06. Identidade 221B aplicada. Build Python e navegador independente não confirmados pelo Og; execução reportada pelo executor preservada. W4-C autorizado, com coordenação de filtros, detalhe de evidências, distinção S0/S1/S2 e gramática de incerteza; gate D e W5/W6 aguardam autorização. Auditorias externas delimitadas após C. Mandato C depositado na área interna W4-COL. W3 e v0.2.0 preservados.
+
+## Gate final W4 — 13/12/2026
+
+W4 A–D aceito tecnicamente com ressalvas não impeditivas. D candidato `f3cdfd41e584a98c221a408ecce549c47f848fb2`, PR #39 integrada em C (`38e9717542577f5aeff63aa3a92249d1ca279ed6`), PR #38 integrada na main (`27beb0a6cdab6feb83deadfab0682b6e4150e3b5`). Og verificou 32/32 blobs A–D na main. [Parecer final W4](parecer-og-w4.md). W3-F e v0.2.0 preservados. Proposta de release v0.3.0 e início W5 submetidos ao proprietário; W6 não autorizado.

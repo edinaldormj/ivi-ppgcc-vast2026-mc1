@@ -24,3 +24,7 @@ O guia do Drive chama-se **LEIA PRIMEIRO — MC1 | Guia de colaboração**, na p
 **Ajuste operacional W4:** W4-COL assume execução principal A–D por solicitação do proprietário; W4-P apenas transferência de trabalho existente e auditoria eventual. Consultar [plano W4 atualizado](works/plano-w4.md) e adendos v2 nas respectivas áreas internas. Sem alteração da base v0.2.0.
 
 **D-51 (11/12):** W4-A integrado; W4-B autorizado com [identidade 221B](works/identidade-221b.md). Consultar adendo específico na área W4-COL. 221B é enquadramento fictício, não entidade observada. W3 e v0.2.0 preservados.
+
+## Gate final W4 — 13/12/2026
+
+W4 A–D aceito tecnicamente com ressalvas não impeditivas. D candidato `f3cdfd41e584a98c221a408ecce549c47f848fb2`, PR #39 integrada em C (`38e9717542577f5aeff63aa3a92249d1ca279ed6`), PR #38 integrada na main (`27beb0a6cdab6feb83deadfab0682b6e4150e3b5`). Og verificou 32/32 blobs A–D na main. [Parecer final W4](works/parecer-og-w4.md). W3-F e v0.2.0 preservados. Proposta de release v0.3.0 e início W5 submetidos ao proprietário; W6 não autorizado.

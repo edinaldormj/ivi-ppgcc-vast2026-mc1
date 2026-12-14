@@ -28,3 +28,7 @@
 
 - D-18–D-25 e D-26–D-33 aprovadas; especificações metodologia W3 e Atlas, requisitos P09–P14, rastreabilidade, backlog e diretrizes W3–W6.
 - Preservados W2 e sua cadeia PR #16–19; nenhum novo Work autorizado ou iniciado.
+
+## 0.3.0 — Work 4 integrado (proposta de publicação)
+
+- Atlas 221B A–D, navegação coordenada, incertezas e saneamento das auditorias. PRs #38/#39 integradas. Parecer técnico favorável; avaliação humana W6 e fontes W5 pendentes. Release ainda não publicada.
