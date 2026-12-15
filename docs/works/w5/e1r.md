@@ -8,6 +8,8 @@ Abra o candidato B autorizado em uma sessão de CPU privada e execute tudo. Sele
 
 A primeira interação combina uma seleção por janela com um filtro de canal. Experimente A e B, depois o canal anônimo. A segunda mantém as mensagens fixas e alterna três regras de vínculo. As imagens estáticas preservam as comparações se o navegador bloquear scripts. O Atlas completo continua disponível localmente no pacote histórico. Não há servidor público.
 
+Na revisão r3 a conferência final verifica 14 imagens e 2 renderizações de controle pelo nome. Repetir uma célula não altera o total de saídas distintas. Se faltar apenas a ampliação da sequência de Q1, a conferência exibe a figura e as três fichas. Se houver outras ausências, execute as células indicadas e repita a conferência. Se repetir a preparação do ambiente, execute novamente as células seguintes para reconstruir o registro de saídas.
+
 ## Reprodução técnica
 
 O modelo em notebooks/W5E1R_modelo.ipynb mantém as células de código legíveis, sem saídas, transcrições, figuras ou recursos reservados. A geração local exige acesso autorizado aos insumos. O gerador confere a distribuição histórica, 31 origens congeladas e o inventário de 76 recursos. A lista inclui os módulos de normalização, dossiê, identidade e métricas, as duas camadas do Ledger, as licenças, o controle CLI e 11 figuras de leitura. O JSON original vem somente do ZIP do usuário. O manifesto v2 exclui a si próprio. Seu SHA-256 está fixado separadamente no gerador e no notebook.

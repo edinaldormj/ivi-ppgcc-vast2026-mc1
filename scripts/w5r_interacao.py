@@ -37,13 +37,13 @@ def montar_paineis(d, grade):
     recorte = pd.DataFrame([r for r in d.atlas["edges"] if r["window"]=="C" and r["sender"]=="legal"
         and r["channel"]=="comms_huddle" and r["classe"] in ("S0 · futura","S1 · excluída","S2 · candidata")])
     assert len(recorte)==30 and recorte.source.nunique()==10 and recorte.groupby("classe").source.nunique().eq(10).all()
-    recorte["Alvo"] = recorte.destino.map({"legal":"Legal","":"Sem alvo","intern":"Estágio","social_media":"Mídias sociais"})
+    recorte["Alvo"] = recorte.destino.map({"legal":"Legal","":"Sem alvo","intern":"Estagiário geral","social_media":"Mídias sociais"})
     recorte = recorte[["Alvo","classe","source","pointer"]]
     eixo = alt.Chart(recorte).transform_filter(alt.datum.classe==filtros).mark_circle(size=155,color=verde).encode(
         y=alt.Y("source:N",title="Mensagem de Legal"),x=alt.X("Alvo:N",title=None,axis=alt.Axis(orient="top",labelAngle=0),
-        scale=alt.Scale(domain=["Legal","Sem alvo","Estágio","Mídias sociais"])),
+        scale=alt.Scale(domain=["Legal","Sem alvo","Estagiário geral","Mídias sociais"])),
         tooltip=["source:N","classe:N","Alvo:N","pointer:N"]
-    ).properties(width=490,height=245,title="Mesmos dez registros em C   /   canal da equipe").add_params(filtros)
+    ).properties(width=520,height=245,title="Mesmos dez registros em C   /   canal da equipe").add_params(filtros)
     def estilo(v):
         return v.configure(background="#fffdf7",font="Arial").configure_view(stroke=None).configure_axis(
             labelFontSize=12,titleFontSize=13,gridColor="#dfe6e2").configure_title(fontSize=14,anchor="start",color=tinta)

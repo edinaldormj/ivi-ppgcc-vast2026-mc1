@@ -11,8 +11,8 @@ from .w5r_interacao import montar_paineis
 
 RAIZ = Path(__file__).resolve().parents[1]
 MODELO = RAIZ/"notebooks/W5E1R_modelo.ipynb"
-SELO = "26890bacc8e5fa387fd678a38be67fac0ebdfcacd292dceedae4ba3cc56ce2c1"
-TEXTO = "f6a8589e8e8a5ea44e206d2d6d943bc62c88cf5511f72bbac06693ff8359d46a"
+SELO = "e37358be6ff036c6f647233e690103ffe5fc991bfe42f4fa69b2fd746028782b"
+TEXTO = "3edf4e824367450031f5d047996d4985963a7161125c917f6b319e7302ef11bf"
 
 
 def verificador():

@@ -123,3 +123,33 @@ with patch.object(display,'Image',imagem_antiga), patch.object(display,'display'
 """
     subprocess.run([sys.executable,"-c",script,str(MODELO)],cwd=tmp_path,
                    env=dict(os.environ,TMPDIR=str(tmp_path)),check=True)
+
+
+def test_conferencia_por_identidade(capsys):
+    from unittest.mock import Mock
+    from IPython.display import Markdown
+
+    codigo = next(c.source for c in notebook().cells if c.id == "resultado")
+    saidas = [
+        "V01-atores", "V03-panorama", "V07-contexto", "V04-rotina",
+        "modelos · PNG de controle", "Q2-modelos", "V04-canais", "V04-tipos",
+        "V05-raias", "Q1 [0]", "Q1-relogio", "Q2 [0]", "Q3 [0]",
+        "Q3-precedentes", "cenarios · PNG de controle", "V06-cenarios",
+    ]
+    recuperar = Mock(side_effect=lambda: saidas.append("Q1-relogio"))
+    ns = dict(display=Mock(), Markdown=Markdown, diagnostico={"CLI": "confere"},
+              renderizados=saidas, mostrar_escrito=recuperar)
+    exec(codigo, ns)
+    assert ns["amostra_completa"] and len(saidas) == 16
+    recuperar.assert_not_called()
+    saidas.remove("Q1-relogio")
+    exec(codigo, ns)
+    recuperar.assert_called_once_with()
+    assert ns["amostra_completa"] and len(saidas) == 16
+    saidas.append("V01-atores")
+    exec(codigo, ns)
+    assert ns["amostra_completa"]
+    saidas.remove("Q2 [0]")
+    exec(codigo, ns)
+    assert len(saidas) == 16 and not ns["amostra_completa"]
+    assert "Q2 · Voltar ao canal paralelo em B" in capsys.readouterr().out
