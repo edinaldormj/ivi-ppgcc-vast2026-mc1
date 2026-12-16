@@ -50,7 +50,7 @@ Ruleset [MC1 - Proteger main](https://github.com/edinaldormj/ivi-ppgcc-vast2026-
 
 PR #42 apresentou conflito (`dirty`) com a evolução documental da main; a interseção de arquivos é `docs/traceability.csv`. PRs #43/#44 estavam sem conflitos e nenhuma das três apresentava discussão pendente na inspeção. Reconciliar a cadeia e verificar novamente no gate E2, preservando os candidatos e a governança. Nenhuma integração técnica autorizada por D-58. W5-E2 em consolidação, W6 não autorizado, v0.3.0 preservada.
 
-## D-59 — Recebimento E2 e gate Ogf (16/12/2026)
+## Registro histórico D-59 — Recebimento E2 e gate preliminar Ogf (16/12/2026; superado pelo parecer consolidado abaixo)
 
 Produção COL declarada concluída pelo proprietário. Gate W5 pendente de verificação direta dos bytes do pacote técnico/kit; sete arquivos localizados na biblioteca, depósito no Drive reservado ainda não localizado. W6 receberá refinamentos não impeditivos, mediante autorização específica. Slides e vídeo pendentes conforme D-55. Main e candidatos preservados; #42 não mergeável, #43/#44 mergeáveis nas respectivas bases. [Registro preliminar Ogf](works/parecer-ogf-w5-preliminar.md).
 
