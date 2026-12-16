@@ -134,3 +134,7 @@ Decisão do proprietário em 16/12/2026, complementar a D-02, D-04, D-07, D-13�
 | D-59 | Registrar a conclusão da etapa de produção pela COL, encaminhar W5 ao parecer de encerramento e transferir refinamentos não impeditivos ao W6, preservando o notebook homologado salvo erro relevante. |
 
 A decisão não substitui o gate de integridade, não autoriza merge, release ou início do W6. [Registro preliminar Ogf](works/parecer-ogf-w5-preliminar.md).
+
+### Disposição do gate D-59 pelo Ogf (16/12/2026)
+
+O [parecer consolidado E2](works/parecer-ogf-w5-e2.md) é favorável ao encerramento da produção técnica W5, com ressalvas não impeditivas. O [plano W6](works/plano-w6.md) é proposta para deliberação. Preservar E1R-r8.1, W3-F/W4-D, releases, D-55 e D-58; A01 e slides finais pendentes. Não há autorização nova de início, merge, release ou submissão.
