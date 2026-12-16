@@ -165,3 +165,7 @@ O proprietário implantou a proteção da main, [ruleset 29738180](https://githu
 ## Adendo D-59 — Transição de produção para auditoria (16/12/2026)
 
 O proprietário encerrou a produção técnica COL e encaminhou W5 ao gate do Ogf, reservando lapidação não impeditiva para W6. A proposta de W6 inclui verificação independente, refinamento focalizado, conferência da entrega acadêmica e gestão de configuração; depende de autorização. Não reabrir W3/W4 ou alterar E1R-r8.1 sem erro relevante. Priorizar apresentação e vídeo. [Registro e proposta](works/parecer-ogf-w5-preliminar.md).
+
+### Gate E2 — proposta de transição Ogf (16/12/2026)
+
+Produção técnica W5 aceita em [parecer consolidado](works/parecer-ogf-w5-e2.md), com lapidação não impeditiva reservada ao W6. [Proposta W6-A–D](works/plano-w6.md): auditoria focalizada; lapidação; validação acadêmica; gestão de configuração/encerramento. Apresentação e vídeo constituem caminho crítico. W6 aguarda deliberação; não implica integração técnica nem release.
