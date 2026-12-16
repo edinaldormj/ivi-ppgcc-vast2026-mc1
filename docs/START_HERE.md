@@ -1,6 +1,8 @@
 # Comece aqui · MC1 TenantThread
 
-**Estado vigente (16/12/2026):** [Plano Diretor v0.5 com adendos D-55–D-58](plan.md), base técnica v0.3.0 e notebook E1R-r8.1 homologado. W5-E2 autorizado; W6 não autorizado. [Parecer de homologação](works/parecer-og-w5-e1r.md). Os registros datados abaixo são históricos; prevalece a decisão mais recente.
+**Estado vigente — gate E2 (16/12/2026):** produção técnica W5 aceita pelo Ogf com ressalvas; [parecer consolidado](works/parecer-ogf-w5-e2.md), [proposta W6](works/plano-w6.md). Slides e vídeo pendentes; W6, merge técnico e release ainda não autorizados.
+
+**Estado anterior (16/12/2026):** [Plano Diretor v0.5 com adendos D-55–D-58](plan.md), base técnica v0.3.0 e notebook E1R-r8.1 homologado. W5-E2 autorizado; W6 não autorizado. [Parecer de homologação](works/parecer-og-w5-e1r.md). Os registros datados abaixo são históricos; prevalece a decisão mais recente.
 
 **Histórico de mobilização:** Plano Diretor v0.5 e base técnica W2. Consulte o [estado](status.md) e o [relatório público](works/relatorio-w1.md) antes de executar uma tarefa. O Og coordena e avalia cada incremento. W1 foi [aceito com ressalvas](works/parecer-og-w1.md); o [prompt W2](works/prompt-w2.md) está disponível, execução autorizada pelo proprietário em 07/12/2026; W2 aceito com ressalvas não impeditivas e encerrado em 09/12/2026. Consulte [parecer](works/parecer-og-w2.md), [relatório](works/relatorio-w2.md), [transição](works/transicao-w2-og.md) e [MVP](../notebooks/work2_mvp.ipynb). Tag v0.1.0 publicada e verificada. D-18–D-33 aprovadas em 08/12; leia [metodologia W3](methodology-w3.md), [Atlas](atlas.md) e [diretrizes W3–W6](works/diretrizes-w3-w6.md). W3 autorizado em 09/12/2026: [mandato W3-P](works/prompt-w3-p.md), [mandato W3-COL](works/prompt-w3-col.md), [protocolo colaborativo](works/colaboracao-w3.md). W4–W6 ainda não autorizados.
 
@@ -42,3 +44,7 @@ Em 16/12/2026, o proprietário aceitou expressamente a revisão E1R-r8.1 e o Og 
 ## D-58 — Regra operacional vigente para todos os Works (16/12/2026)
 
 A main está protegida pelo [ruleset ativo MC1 - Proteger main](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/rules/29738180). Antes de qualquer alteração, leia [gestão de configuração](configuracao.md) e [decisões](decisions.md). Trabalhe em branch própria e submeta PR, inclusive para documentação; não grave diretamente na main, não use force push, não exclua a branch e não crie bypass. Zero aprovações mínimas e ausência de checks obrigatórios no GitHub não dispensam revisão, testes, parecer e autorização. Toda tarefa deve registrar versão candidata, evidências, limites e estado de integração. Se houver conflito ou rejeição, trate-o no fluxo de PR e reporte ao Og; não contorne a proteção. W5-E2 continua no escopo autorizado e W6 aguarda deliberação.
+
+## D-59 — Gate E2 (16/12/2026)
+
+Ogf emitiu parecer favorável ao encerramento da produção técnica W5. Pacote reservado verificado e depositado; r8.1, W3-F/W4-D e v0.3.0 preservados. Consultar [parecer](works/parecer-ogf-w5-e2.md) e [proposta W6](works/plano-w6.md). W6 aguarda autorização. Slides e vídeo acadêmicos ainda pendentes.
