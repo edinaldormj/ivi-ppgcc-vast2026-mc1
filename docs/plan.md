@@ -130,7 +130,7 @@ D --> E[Concluir: resultados e limites]
 
 ## Condições de saída
 
-Ao encerrar cada incremento, registrar o requisito, o produto localizado, os testes realizados, o estado das alegações e a versão de integração. Entrega acadêmica prevista até 20/12/2026. As datas intermediárias cedem aos critérios de aceite. [Decisões D-01 a D-57](decisions.md) · [Estado corrente](status.md)
+Ao encerrar cada incremento, registrar o requisito, o produto localizado, os testes realizados, o estado das alegações e a versão de integração. Entrega acadêmica prevista até 20/12/2026. As datas intermediárias cedem aos critérios de aceite. [Decisões D-01 a D-58](decisions.md) · [Estado corrente](status.md)
 
 ## Revisão aprovada em 09/12/2026 — D-34–D-42
 
@@ -157,3 +157,7 @@ Proprietário aceitou W4 com ressalvas do parecer, publicou v0.3.0 e autorizou W
 Em 16/12/2026, o proprietário aceitou expressamente a revisão E1R-r8.1 e o Og homologou o notebook como referência editorial e investigativa definitiva. E2 autorizado para consolidação, não encerramento do W5. [Parecer de homologação](works/parecer-og-w5-e1r.md). Slides finais: Og e proprietário; vídeo: proprietário. W6, integração técnica e nova release aguardam deliberação específica. W3-F, W4-D e v0.3.0 preservados.
 
 O mandato integral v4, depositado no acervo interno W5-E1R, rege E2. Preservar a narrativa homologada, doze capítulos, cobertura visual do conjunto notebook/Atlas/kit e resultados W3-F. E2 consolida relatório PDF/editável, folha formal Q1–Q3, kit visual atualizado e pacote com notebook limpo/executado reservado, HTML, mapa argumentativo, código, testes e manifestos. A01 permanece pendente. Não antecipar W6, integração técnica ou publicação. Esta atualização documental não altera a versão da release.
+
+## Adendo D-58 — Gestão de configuração (16/12/2026)
+
+O proprietário implantou a proteção da main, [ruleset 29738180](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/rules/29738180). Toda alteração destinada à main, inclusive documental, será integrada por branch de trabalho e PR, com revisão, testes aplicáveis, rastreabilidade, resolução efetiva de discussões e autorização conforme os gates. Os mandatos atuais e futuros devem observar [gestão de configuração](configuracao.md) e [D-58](decisions.md). Não há bypass; não alterar regras ou permissões sem autorização expressa. D-58 complementa o ciclo iterativo-incremental sem alterar o escopo, as entregas, os aceites existentes ou o prazo. W5-E2 permanece em consolidação e W6 aguarda autorização.

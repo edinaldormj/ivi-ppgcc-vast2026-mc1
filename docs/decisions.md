@@ -118,3 +118,11 @@ W6 aguarda autorização específica.
 | D-57 | Registrar autorização do Og para E2 conforme mandato v4, sem encerrar W5. Manter W6, merge técnico e nova release condicionados ao gate e deliberação. |
 
 [Parecer de homologação](works/parecer-og-w5-e1r.md). D-55 consolida a distribuição solicitada pelo proprietário em 14/12; D-56 registra aceite comunicado em 16/12; D-57 registra a autorização operacional do Og. Não implica nova aprovação de resultados investigativos ou encerramento do projeto.
+
+## D-58 — Proteção da branch main (16/12/2026)
+
+| ID | Decisão expressa |
+|---|---|
+| D-58 | Incorporar à gestão de configuração o ruleset ativo MC1 - Proteger main (ID 29738180). Toda alteração destinada à main, inclusive documental, deve passar por branch de trabalho e pull request, sem gravação direta, exclusão, force push ou bypass. Manter revisão técnica, testes, rastreabilidade, aceite do Og, autorizações do proprietário e publicação versionada. Não modificar a proteção ou permissões sem autorização expressa. |
+
+Decisão do proprietário em 16/12/2026, complementar a D-02, D-04, D-07, D-13–D-15 e às deliberações de integração. [Ruleset](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/rules/29738180) · [Procedimento de configuração](configuracao.md#d-58--proteção-obrigatória-da-main-16122026). Não reabre etapas aceitas nem altera D-55–D-57, escopo ou cronograma.
