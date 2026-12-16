@@ -8,4 +8,4 @@ O código autorizado, a documentação técnica e os testes são públicos. Os i
 
 ## Estado atual — 16/12/2026
 
-W3 e W4 aceitos. Notebook investigativo E1R-r8.1 homologado; W5-E2 em consolidação. [Parecer de homologação](docs/works/parecer-og-w5-e1r.md) · [Estado vigente](docs/status.md). A última release técnica permanece v0.3.0. O notebook acadêmico homologado e suas saídas reservadas não integram ainda a distribuição pública. Slides e vídeo são os entregáveis obrigatórios do TP4.
+W3 e W4 aceitos. Notebook investigativo E1R-r8.1 homologado; produção técnica W5-E2 aceita pelo Ogf com ressalvas não impeditivas; [parecer consolidado](docs/works/parecer-ogf-w5-e2.md). W6 aguarda autorização. [Parecer de homologação](docs/works/parecer-og-w5-e1r.md) · [Estado vigente](docs/status.md). A última release técnica permanece v0.3.0. O notebook acadêmico homologado e suas saídas reservadas não integram ainda a distribuição pública. Slides e vídeo são os entregáveis obrigatórios do TP4.
