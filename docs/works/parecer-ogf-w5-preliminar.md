@@ -1,4 +1,6 @@
-# Ogf — registro preliminar do gate W5-E2
+# Ogf — registro preliminar do gate W5-E2 (histórico)
+
+**Superado pelo [parecer consolidado](parecer-ogf-w5-e2.md), após recebimento do pacote.**
 16/12/2026 · Ref. #11/#12 · Não constitui parecer final ou autorização de integração/W6.
 
 ## Deliberação e escopo
