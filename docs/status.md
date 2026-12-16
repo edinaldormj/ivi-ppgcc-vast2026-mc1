@@ -43,3 +43,9 @@ Proprietário aceitou W4 com ressalvas do parecer, publicou v0.3.0 e autorizou W
 Em 16/12/2026, o proprietário aceitou expressamente a revisão E1R-r8.1 e o Og homologou o notebook como referência editorial e investigativa definitiva. E2 autorizado para consolidação, não encerramento do W5. [Parecer de homologação](works/parecer-og-w5-e1r.md). Slides finais: Og e proprietário; vídeo: proprietário. W6, integração técnica e nova release aguardam deliberação específica. W3-F, W4-D e v0.3.0 preservados.
 
 PRs técnicas #42, #43 e #44 permanecem abertas. A issue #11 permanece aberta até o gate E2. Não publicar dados originais, saídas reservadas ou endereços privados. A documentação de governança é atualizada separadamente da integração técnica.
+
+## D-58 — Proteção da main (16/12/2026)
+
+Ruleset [MC1 - Proteger main](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/rules/29738180) ativo, confirmado pelo Og via API: PR obrigatória, exclusão e atualização não fast-forward bloqueadas, discussões resolvidas, zero aprovações mínimas, sem bypass e sem checks obrigatórios no ruleset. A revisão e os gates do projeto permanecem vinculantes. Toda atualização da main passa por branch e PR, inclusive documentação. [Procedimento](configuracao.md).
+
+PR #42 apresentou conflito (`dirty`) com a evolução documental da main; a interseção de arquivos é `docs/traceability.csv`. PRs #43/#44 estavam sem conflitos e nenhuma das três apresentava discussão pendente na inspeção. Reconciliar a cadeia e verificar novamente no gate E2, preservando os candidatos e a governança. Nenhuma integração técnica autorizada por D-58. W5-E2 em consolidação, W6 não autorizado, v0.3.0 preservada.

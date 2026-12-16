@@ -9,3 +9,37 @@ Backlog oficial em GitHub Issues. O título identifica Work e tarefa. Usar as la
 **Acesso público aprovado pelo proprietário em 06/12/2026.** O repositório contém apenas código, documentação e metadados de integridade. Endereços de acesso ao Drive, IDs que permitam reconstruí-los e dados originais ficam no canal de colaboração do projeto. Antes de publicar, verificar arquivos e o histórico que será transferido. A licença preexistente do repositório não estabelece licença para os insumos externos.
 
 **Verificações.** Leitura e escrita no Drive confirmadas. O conector autenticou a conta edinaldormj e passou a gravar no repositório MC1 após sua inclusão entre os repositórios selecionados. A ativação da Wiki foi confirmada. A publicação de páginas da Wiki e o acesso das outras LLMs não foram testados.
+
+## D-58 — Proteção obrigatória da main (16/12/2026)
+
+O proprietário implantou o ruleset [MC1 - Proteger main](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/rules/29738180), ID 29738180. O Work 1 reportou verificação independente; o Og confirmou a configuração pela leitura da API de rulesets do repositório em 16/12/2026.
+
+| Parâmetro | Configuração vigente |
+|---|---|
+| Enforcement | Active |
+| Referência abrangida | refs/heads/main |
+| Exclusão | Bloqueada (deletion) |
+| Force push / atualização não fast-forward | Bloqueado (non_fast_forward) |
+| Pull request | Obrigatória |
+| Aprovações mínimas | 0 |
+| Resolução de discussões de revisão | Obrigatória |
+| Métodos permitidos pelo ruleset | Merge, Squash e Rebase |
+| Bypass | Nenhum |
+| Checks automatizados exigidos pelo ruleset | Nenhum |
+
+A API também informa `require_extra_approval_for_unattributed_changes: true` nos parâmetros da regra de PR; não houve teste específico de seu comportamento. Não confundir zero aprovações exigidas pelo GitHub com dispensa de revisão: a opção decorre da utilização da mesma conta por diferentes chats. A revisão técnica, os testes aplicáveis, o parecer do Og e as autorizações do proprietário conforme os gates continuam obrigatórios. A ausência de checks obrigatórios na plataforma não dispensa registrar e examinar os resultados dos testes.
+
+### Fluxo obrigatório para toda alteração destinada à main
+
+1. Identificar a tarefa, issue ou decisão autorizadora; conferir o SHA atual da base e os limites do escopo.
+2. Criar ou utilizar branch de trabalho identificada, preservar as versões candidatas e registrar commits rastreáveis. Toda alteração, inclusive exclusivamente documental, deve chegar à main por PR; vedadas gravações diretas, force push e exclusão da main.
+3. Abrir PR com base e head explícitos, motivação, arquivos, evidências, resultados dos testes e limitações. Em PRs encadeadas, manter a precedência e conferir a base efetiva; não integrar na main antes do gate pertinente.
+4. Revisar o diff e a procedência de dados, conferir requisitos, testes, conflitos, alterações supervenientes e discussões de revisão. Resolver discussões após tratamento efetivo, não apenas para liberar o merge. Documentar parecer e autorização aplicáveis, ainda que o GitHub não exija aprovação formal de outra conta.
+5. Integrar somente pela PR autorizada, após confirmar head, base, estado de merge e ausência de discussão pendente. Se a base avançar ou houver conflito, reconciliar em branch de trabalho, preservar os registros vigentes, reaplicar verificações e obter revisão do candidato atualizado. Não sobrescrever documentação de governança nem reescrever versões congeladas.
+6. Conferir o commit/árvore resultante na main, atualizar rastreabilidade, issues, estado e histórico por PR quando necessário. Releases e tags seguem autorização específica e convenções existentes; não mover tags publicadas.
+
+Se uma gravação direta for recusada, tratar a recusa como comportamento esperado da proteção, não como defeito do conector. Não desativar o ruleset, criar bypass, alterar permissões ou contornar a regra; se uma PR legítima for bloqueada, registrar o impedimento e submeter a situação ao proprietário. Não realizar testes destrutivos contra a main.
+
+### Impacto nas integrações em curso
+
+Inspeção em 16/12/2026, antes da atualização D-58: PR #42 (base main) apresentou conflito (`dirty`); desde a base anterior, o único arquivo em comum com o diff documental da main é `docs/traceability.csv`. PRs #43 (base w5/col-d) e #44 (base w5/col-e) estavam `clean`; nenhuma das três apresentava discussão de revisão pendente. O conflito decorre da evolução das branches, não constitui evidência de falha do ruleset. Antes do gate E2, conferir novamente a cadeia, reconciliar a rastreabilidade sem perder D-55–D-58 e testar a projeção pública. Preservar os heads históricos e não integrar as PRs técnicas nesta atualização. W5-E2 permanece autorizado; W6 aguarda autorização. Nenhuma alteração de regras ou permissões é necessária.
