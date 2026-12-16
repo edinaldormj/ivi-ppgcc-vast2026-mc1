@@ -108,3 +108,13 @@ Detalhamento vinculante: [revisão multi-LLM](works/revisao-multillm-w3.md), [ma
 | D-54 | Reservar ao proprietário a produção do vídeo; concentrar W5-COL no notebook, relatório, respostas, slides e integração; A01 permanece pendente, sem simular conclusão. |
 
 W6 aguarda autorização específica.
+
+## Deliberações de 14–16/12/2026 — consolidadas em 16/12
+
+| ID | Decisão / registro |
+|---|---|
+| D-55 | Adequar prioridades ao enunciado definitivo do TP4: slides e vídeo obrigatórios; Og e proprietário produzem slides, proprietário grava/publica vídeo; W5-COL consolida notebook, relatório, respostas e kit visual. Mandato integral v4 prevalece quanto à distribuição operacional sobre D-54; A01 permanece pendente. |
+| D-56 | Registrar aceite expresso do proprietário e homologação do Og da E1R-r8.1 como referência editorial e investigativa definitiva; preservar versões históricas, W3-F, W4-D e identidade 221B. Alterações posteriores somente mediante erro relevante ou nova deliberação. |
+| D-57 | Registrar autorização do Og para E2 conforme mandato v4, sem encerrar W5. Manter W6, merge técnico e nova release condicionados ao gate e deliberação. |
+
+[Parecer de homologação](works/parecer-og-w5-e1r.md). D-55 consolida a distribuição solicitada pelo proprietário em 14/12; D-56 registra aceite comunicado em 16/12; D-57 registra a autorização operacional do Og. Não implica nova aprovação de resultados investigativos ou encerramento do projeto.

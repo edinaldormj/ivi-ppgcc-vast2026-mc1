@@ -1,4 +1,4 @@
-# Estado do projeto · 10/12/2026
+# Estado do projeto · 16/12/2026
 
 | Frente | Estado | Verificação ou próxima decisão |
 |---|---|---|
@@ -8,8 +8,9 @@
 | W1-C | Aceito com ressalvas | Quatro células executadas no kernel em processo, três testes aprovados e backlog no GitHub |
 | W2 | Aceito com ressalvas não impeditivas; encerramento autorizado em 09/12 | [Parecer](works/parecer-og-w2.md); base candidata ec969b9396c758f854557d62c55af63f792db5cf; integração #16–19; tag v0.1.0 publicada e verificada no commit 971c010abbc428a916cde01438fe99c589d11016 |
 | W3 | Encerrado, aceito com ressalvas autorizadas | [Parecer final](works/parecer-og-w3.md); candidato congelado d42868aa; PR #30 integrada, 26/26 blobs conferidos; tag/release v0.2.0 publicada e verificada. |
-| W4 | Autorizado após integração W3; mobilização inicial preparada | [Plano W4](works/plano-w4.md); W4-A primeiro gate, mandatos P/COL/Kimi/Gemini/NotebookLM depositados; retornos pendentes. |
-| W5–W6 | Planejados, não autorizados | Aguardar autorização específica. |
+| W4 | Encerrado, aceito com ressalvas não impeditivas | [Parecer W4](works/parecer-og-w4.md); PRs #38/#39 integradas; release v0.3.0 verificada. |
+| W5 | Notebook E1R-r8.1 homologado; E2 autorizado | [Parecer](works/parecer-og-w5-e1r.md); relatório, respostas, kit visual e pacote final pendentes; slides e vídeo em trilha própria. |
+| W6 | Não autorizado | Aguardar gate E2 e deliberação específica. |
 
 **Work 1 concluído:** [parecer do Og](works/parecer-og-w1.md), aceito com ressalvas não impeditivas. Base técnica: `2fe8e0f85649b2e5548641eb96052c8aa1fb461f`. Tag anotada remota `v0.0.1` verificada em 07/12/2026, apontando à base técnica acima. Wiki não verificável pelo conector; não impeditiva. O proprietário autorizou expressamente o início do W2 em 07/12/2026. W2 entregou a revisão candidata, recebeu parecer em 07/12 e foi formalmente aceito em 09/12 mediante autorização do proprietário. Colab hospedado consta como validado no documento de transição do executor, sem reexecução pelo Og nesta integração. [Relatório](works/relatorio-w1.md) · [Transição](works/transicao-w2.md) · [Issues](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues).
 
@@ -19,7 +20,7 @@
 
 **Registro histórico 10/12 — D-43 (superado por D-44–D-50):** a revisão complementar limitada substitui a indicação anterior de encerramento. Preservados candidato W3-F, julgamentos e pareceres anteriores. Inventário das devolutivas ainda em curso; conteúdo novo não avaliado. Não integrar W3, publicar v0.2.0 nem iniciar W4–W6. Ver [protocolo complementar](works/revisao-complementar-w3.md).
 
-**Estado vigente — D-44–D-50 (10/12):** D-43 encerrada; W3 integrado e aceito com ressalvas P05/P15 expressamente autorizadas. Nenhuma alegação alterada. [Parecer](works/parecer-og-w3.md) e [W4](works/plano-w4.md). Os estados anteriores acima são históricos. Tag v0.2.0 publicada pelo proprietário em 10/12/2026 às 12h49 (UTC−03), verificada pelo Og no commit `031477659445ed6a7802e5abcfe0dfd382fb5a83`. W4 autorizado; W5/W6 não.
+**Registro histórico — D-44–D-50 (10/12):** D-43 encerrada; W3 integrado e aceito com ressalvas P05/P15 expressamente autorizadas. Nenhuma alegação alterada. [Parecer](works/parecer-og-w3.md) e [W4](works/plano-w4.md). Os estados anteriores acima são históricos. Tag v0.2.0 publicada pelo proprietário em 10/12/2026 às 12h49 (UTC−03), verificada pelo Og no commit `031477659445ed6a7802e5abcfe0dfd382fb5a83`. W4 autorizado; W5/W6 não.
 
 **Redistribuição W4 (10/12, solicitação do proprietário):** W4-COL responsável técnico principal A–D; W4-P suspenso para evitar duplicação, preservados eventuais produtos; Og coordena e avalia. Adendos v2 no Drive, critérios e metas inalterados. [Plano operacional atualizado](works/plano-w4.md#redistribuição-operacional--10122026-solicitação-do-proprietário). W5/W6 permanecem não autorizados.
 
@@ -36,3 +37,9 @@ W4 A–D aceito tecnicamente com ressalvas não impeditivas. D candidato `f3cdfd
 ## D-52–D-54 — Aceite W4, publicação e autorização W5 (13/12/2026)
 
 Proprietário aceitou W4 com ressalvas do parecer, publicou v0.3.0 e autorizou W5. Og verificou tag no commit `d4e5bee44c5b802e8d28ee739279629fc7e6ff48`, release definitiva em 13/12 às 22:23:49 (UTC−03; 14/12 01:23:49 UTC). W5-COL assume execução técnica A–D; proprietário produzirá o vídeo, A01 pendente, sem produção audiovisual nesta mobilização. W6 não autorizado. Escopo acadêmico, W3-F e W4 preservados. [Mandato W5-COL](works/prompt-w5-col.md).
+
+## D-55–D-57 — Estado vigente (16/12/2026)
+
+Em 16/12/2026, o proprietário aceitou expressamente a revisão E1R-r8.1 e o Og homologou o notebook como referência editorial e investigativa definitiva. E2 autorizado para consolidação, não encerramento do W5. [Parecer de homologação](works/parecer-og-w5-e1r.md). Slides finais: Og e proprietário; vídeo: proprietário. W6, integração técnica e nova release aguardam deliberação específica. W3-F, W4-D e v0.3.0 preservados.
+
+PRs técnicas #42, #43 e #44 permanecem abertas. A issue #11 permanece aberta até o gate E2. Não publicar dados originais, saídas reservadas ou endereços privados. A documentação de governança é atualizada separadamente da integração técnica.

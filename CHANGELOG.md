@@ -1,5 +1,12 @@
 # Histórico
 
+## Não publicado — governança W5 (16/12/2026)
+
+- Homologação E1R-r8.1; E2 autorizado, sem aceite integral de W5.
+- D-55–D-57, estado, plano, rastreabilidade e [parecer](docs/works/parecer-og-w5-e1r.md) atualizados.
+- Slides e vídeo obrigatórios; produtos técnicos de apoio em consolidação. W6 não autorizado.
+- Nenhuma integração de código W5 ou nova release; v0.3.0 preservada.
+
 ## 0.2.0 · Work 3 integrado · 10/12/2026 (publicada e verificada)
 
 - W3 A–F, Ledger generalizado/versionado, respostas Q1–Q3, investigação quantitativa e lógica, Atlas exploratório V01–V07.
