@@ -10,7 +10,7 @@ A unidade de coordenação é o Work. Uma tarefa resolve uma parte delimitada; u
 
 ## Produtos e precedência
 
-Vídeo de apresentação dos resultados informado pelo professor. Relatório técnico-acadêmico central, notebook Colab/Jupyter, slides e vídeo são os produtos preferidos do proprietário. O formato acadêmico detalhado e a rubrica do professor seguem em aberto. Aplicação web própria é opcional. As condições do formulário do evento têm trilha separada na [matriz de requisitos](requirements.csv).
+Enunciado definitivo do TP4: entrega obrigatória de apresentação de slides (arquivo de até 10 MB no SIGAA) e link de vídeo de 15–30 minutos, até 20/12/2026 às 23h59. Slides incluem tecnologias, metodologia, pré-processamento, respostas Q1–Q3 e capturas contextualizadas das visualizações; vídeo demonstra estratégias, respostas e interatividade. Notebook Colab/Jupyter, relatório e folha de respostas são produtos de apoio e reprodução; kit visual subsidia slides. Rubrica com pesos não informada. Aplicação web própria é opcional. As condições do formulário do evento têm trilha separada na [matriz de requisitos](requirements.csv).
 
 ## Plano por Work
 
@@ -21,7 +21,7 @@ Vídeo de apresentação dos resultados informado pelo professor. Relatório té
 | W2 | Entregar primeira fatia executável | Aceite W1, manifesto, JSON e normalização auditada | Integrar contexto e participantes; reconstruir relações com origem preservada; ligar um registro a uma alegação revisável e uma vista | ChatGPT Works; Claude previsto, não acionado em W2 (aceite preservado) | Crítico | Do original à vista e de volta ao ID; testes de contagem, cenário e integridade |
 | W3 | Responder às três questões | MVP W2, registros, cenários e rubrica | A: Ledger generalizado e exploração transversal; B: Q1; C: Q2; D: Q3; E: revisão adversarial. Produzir Atlas exploratório V01–V07, expectativas, resíduos e validação lógica | W3-P + W3-COL; Gemini Pro principal externo; Claude, Grok e DeepSeek em tarefas delimitadas | Crítico, em paralelo a W4 | Q1–Q3, contagens e O/E/r reproduzíveis, deduções revisadas, evidências e impacto S0–S2; Atlas exploratório |
 | W4 | Testar o desenho visual e a explicitação da incerteza | MVP W2 e amostras rastreáveis de W3 | A: Atlas/identidade; B: vistas estatísticas/investigativas; C: interatividade/coordenação/incerteza; D: avaliação e ensaio opcional | ChatGPT Works; Kimi em design | Paralelo após MVP | V01–V07 executáveis quando empíricas, filtros/legendas, recuperar registro, distinguir hipótese/observação e explicar divergências; documentar limites do ensaio, se realizado |
-| W5 | Integrar argumentos e produtos acadêmicos | Resultados W3 + W4 revisados | Integrar notebook modular em cinco partes/doze capítulos, Atlas anterior à estatística, relatório, figuras, slides e roteiro/gravação do vídeo | ChatGPT Works + proprietário | Crítico após as duas frentes | Q1–Q3 cobertas; referências cruzadas resolvem; versão candidata ao aceite |
+| W5 | Integrar argumentos e produtos acadêmicos | Resultados W3 + W4 revisados | Integrar notebook narrativo, Atlas anterior à estatística, relatório, respostas e kit visual; slides e vídeo obrigatórios | W5-COL: produtos técnicos; Og + proprietário: slides; proprietário: vídeo | Crítico após as duas frentes | Q1–Q3 cobertas; referências cruzadas resolvem; versão candidata ao aceite |
 | W6 | Verificar reprodução e preparar entrega | Versão candidata W5 e critérios acadêmicos vigentes | Reexecutar notebook, conferir afirmações, cenários, créditos, vídeo e abertura dos arquivos; avaliar onze tarefas de compreensão/exploração | Revisor independente + Og; proprietário entrega | Crítico; contingência ao final | Parecer, limites, artefatos acessíveis e concordância do proprietário antes da entrega |
 
 ## Integração e dimensionamento
@@ -130,7 +130,7 @@ D --> E[Concluir: resultados e limites]
 
 ## Condições de saída
 
-Ao encerrar cada incremento, registrar o requisito, o produto localizado, os testes realizados, o estado das alegações e a versão de integração. Entrega acadêmica prevista até 20/12/2026. As datas intermediárias cedem aos critérios de aceite. [Decisões D-01 a D-33](decisions.md) · [Estado corrente](status.md)
+Ao encerrar cada incremento, registrar o requisito, o produto localizado, os testes realizados, o estado das alegações e a versão de integração. Entrega acadêmica prevista até 20/12/2026. As datas intermediárias cedem aos critérios de aceite. [Decisões D-01 a D-57](decisions.md) · [Estado corrente](status.md)
 
 ## Revisão aprovada em 09/12/2026 — D-34–D-42
 
@@ -151,3 +151,9 @@ Por solicitação do proprietário, W4-COL assume execução técnica integral; 
 ## D-52–D-54 — Aceite W4, publicação e autorização W5 (13/12/2026)
 
 Proprietário aceitou W4 com ressalvas do parecer, publicou v0.3.0 e autorizou W5. Og verificou tag no commit `d4e5bee44c5b802e8d28ee739279629fc7e6ff48`, release definitiva em 13/12 às 22:23:49 (UTC−03; 14/12 01:23:49 UTC). W5-COL assume execução técnica A–D; proprietário produzirá o vídeo, A01 pendente, sem produção audiovisual nesta mobilização. W6 não autorizado. Escopo acadêmico, W3-F e W4 preservados. [Mandato W5-COL](works/prompt-w5-col.md).
+
+## Adendo D-55–D-57 — 16/12/2026
+
+Em 16/12/2026, o proprietário aceitou expressamente a revisão E1R-r8.1 e o Og homologou o notebook como referência editorial e investigativa definitiva. E2 autorizado para consolidação, não encerramento do W5. [Parecer de homologação](works/parecer-og-w5-e1r.md). Slides finais: Og e proprietário; vídeo: proprietário. W6, integração técnica e nova release aguardam deliberação específica. W3-F, W4-D e v0.3.0 preservados.
+
+O mandato integral v4, depositado no acervo interno W5-E1R, rege E2. Preservar a narrativa homologada, doze capítulos, cobertura visual do conjunto notebook/Atlas/kit e resultados W3-F. E2 consolida relatório PDF/editável, folha formal Q1–Q3, kit visual atualizado e pacote com notebook limpo/executado reservado, HTML, mapa argumentativo, código, testes e manifestos. A01 permanece pendente. Não antecipar W6, integração técnica ou publicação. Esta atualização documental não altera a versão da release.
