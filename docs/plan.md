@@ -161,3 +161,7 @@ O mandato integral v4, depositado no acervo interno W5-E1R, rege E2. Preservar a
 ## Adendo D-58 — Gestão de configuração (16/12/2026)
 
 O proprietário implantou a proteção da main, [ruleset 29738180](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/rules/29738180). Toda alteração destinada à main, inclusive documental, será integrada por branch de trabalho e PR, com revisão, testes aplicáveis, rastreabilidade, resolução efetiva de discussões e autorização conforme os gates. Os mandatos atuais e futuros devem observar [gestão de configuração](configuracao.md) e [D-58](decisions.md). Não há bypass; não alterar regras ou permissões sem autorização expressa. D-58 complementa o ciclo iterativo-incremental sem alterar o escopo, as entregas, os aceites existentes ou o prazo. W5-E2 permanece em consolidação e W6 aguarda autorização.
+
+## Adendo D-59 — Transição de produção para auditoria (16/12/2026)
+
+O proprietário encerrou a produção técnica COL e encaminhou W5 ao gate do Ogf, reservando lapidação não impeditiva para W6. A proposta de W6 inclui verificação independente, refinamento focalizado, conferência da entrega acadêmica e gestão de configuração; depende de autorização. Não reabrir W3/W4 ou alterar E1R-r8.1 sem erro relevante. Priorizar apresentação e vídeo. [Registro e proposta](works/parecer-ogf-w5-preliminar.md).
