@@ -43,3 +43,9 @@ Se uma gravação direta for recusada, tratar a recusa como comportamento espera
 ### Impacto nas integrações em curso
 
 Inspeção em 16/12/2026, antes da atualização D-58: PR #42 (base main) apresentou conflito (`dirty`); desde a base anterior, o único arquivo em comum com o diff documental da main é `docs/traceability.csv`. PRs #43 (base w5/col-d) e #44 (base w5/col-e) estavam `clean`; nenhuma das três apresentava discussão de revisão pendente. O conflito decorre da evolução das branches, não constitui evidência de falha do ruleset. Antes do gate E2, conferir novamente a cadeia, reconciliar a rastreabilidade sem perder D-55–D-58 e testar a projeção pública. Preservar os heads históricos e não integrar as PRs técnicas nesta atualização. W5-E2 permanece autorizado; W6 aguarda autorização. Nenhuma alteração de regras ou permissões é necessária.
+
+## Referência do W5 após a PR #48 (17/12/2026)
+
+A tag `v0.4.0` aponta para a base anterior ao W5. O proprietário autorizou a versão corretiva `v0.4.1` sobre [41cb8e2c](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/commit/41cb8e2c5cdeecfaabcc8051a92c73755c7e6e2b), commit da [PR #48](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/pull/48). A branch `release/v0.4.1-w5` foi criada nesse ponto para separar a base do W5 de atualizações posteriores da `main`. Preservar essa branch e as cinco branches históricas. O [relatório de configuração](works/relatorio-git-w5.md) documenta a reconciliação de #42–#44 e #47.
+
+Antes de publicar, comparar o alvo com o SHA completo do merge e a árvore homologada. Depois da publicação, resolver a tag até o commit, comparar a árvore e conferir o estado público da release. Registrar o resultado na [issue #11](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/11). Uma branch ou uma autorização isolada não comprova publicação.

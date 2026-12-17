@@ -1,6 +1,8 @@
 # Comece aqui · MC1 TenantThread
 
-**Estado vigente — gate E2 (16/12/2026):** produção técnica W5 aceita pelo Ogf com ressalvas; [parecer consolidado](works/parecer-ogf-w5-e2.md), [proposta W6](works/plano-w6.md). Slides e vídeo pendentes; W6, merge técnico e release ainda não autorizados.
+**Estado vigente em 17/12/2026** — Produção técnica W5-E2 encerrada com ressalvas não impeditivas. W6 autorizado pelo proprietário. A tag `v0.4.0` aponta para a base anterior ao W5. O proprietário autorizou a versão corretiva `v0.4.1` sobre [41cb8e2c](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/commit/41cb8e2c5cdeecfaabcc8051a92c73755c7e6e2b), commit da [PR #48](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/pull/48). Consulte o [relatório de configuração](works/relatorio-git-w5.md) antes de selecionar a base de trabalho.
+
+O [plano W6](works/plano-w6.md) e a [issue #12](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/12) orientam as próximas atividades. Continuam pendentes a auditoria de reprodução, os slides, o vídeo e a submissão no SIGAA. D-58 continua em vigor. Os registros anteriores refletem a situação em cada data.
 
 **Estado anterior (16/12/2026):** [Plano Diretor v0.5 com adendos D-55–D-58](plan.md), base técnica v0.3.0 e notebook E1R-r8.1 homologado. W5-E2 autorizado; W6 não autorizado. [Parecer de homologação](works/parecer-og-w5-e1r.md). Os registros datados abaixo são históricos; prevalece a decisão mais recente.
 

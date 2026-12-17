@@ -169,3 +169,7 @@ O proprietário encerrou a produção técnica COL e encaminhou W5 ao gate do Og
 ### Gate E2 — proposta de transição Ogf (16/12/2026)
 
 Produção técnica W5 aceita em [parecer consolidado](works/parecer-ogf-w5-e2.md), com lapidação não impeditiva reservada ao W6. [Proposta W6-A–D](works/plano-w6.md): auditoria focalizada; lapidação; validação acadêmica; gestão de configuração/encerramento. Apresentação e vídeo constituem caminho crítico. W6 aguarda deliberação; não implica integração técnica nem release.
+
+## Atualização de 17/12/2026 — D-60
+
+Produção técnica W5-E2 encerrada com ressalvas não impeditivas. W6 autorizado pelo proprietário. A base de transição é [41cb8e2c](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/commit/41cb8e2c5cdeecfaabcc8051a92c73755c7e6e2b). Ver [relatório de configuração](works/relatorio-git-w5.md). O [plano W6](works/plano-w6.md) incorpora a orientação editorial do proprietário. W6-A audita a reprodução e a compreensão. W6-B revisa primeiro as respostas Q1–Q3 e depois o relatório. W6-C prepara a apresentação e o roteiro com o proprietário, responsável pela gravação, publicação do vídeo e submissão. W6-D verifica a configuração e o encerramento. Continuam pendentes a auditoria de reprodução, os slides, o vídeo e a submissão no SIGAA.

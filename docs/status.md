@@ -1,4 +1,4 @@
-# Estado do projeto · 16/12/2026
+# Estado do projeto · 17/12/2026
 
 | Frente | Estado | Verificação ou próxima decisão |
 |---|---|---|
@@ -9,8 +9,12 @@
 | W2 | Aceito com ressalvas não impeditivas; encerramento autorizado em 09/12 | [Parecer](works/parecer-og-w2.md); base candidata ec969b9396c758f854557d62c55af63f792db5cf; integração #16–19; tag v0.1.0 publicada e verificada no commit 971c010abbc428a916cde01438fe99c589d11016 |
 | W3 | Encerrado, aceito com ressalvas autorizadas | [Parecer final](works/parecer-og-w3.md); candidato congelado d42868aa; PR #30 integrada, 26/26 blobs conferidos; tag/release v0.2.0 publicada e verificada. |
 | W4 | Encerrado, aceito com ressalvas não impeditivas | [Parecer W4](works/parecer-og-w4.md); PRs #38/#39 integradas; release v0.3.0 verificada. |
-| W5 | Produção técnica E2 aceita pelo Ogf com ressalvas não impeditivas | [Parecer consolidado](works/parecer-ogf-w5-e2.md); slides e vídeo pendentes; integração de governança proposta. |
-| W6 | Não autorizado | [Plano proposto](works/plano-w6.md); aguarda deliberação específica. |
+| W5 | Produção técnica E2 encerrada com ressalvas não impeditivas | [Parecer](works/parecer-ogf-w5-e2.md) e [relatório de configuração](works/relatorio-git-w5.md). Base integrada em [41cb8e2c](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/commit/41cb8e2c5cdeecfaabcc8051a92c73755c7e6e2b). |
+| W6 | Autorizado | [Plano](works/plano-w6.md) e [#12](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/12). A01, A02, A03 e P14 em aberto. |
+
+A tag `v0.4.0` aponta para a base anterior ao W5. O proprietário autorizou a versão corretiva `v0.4.1` sobre [41cb8e2c](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/commit/41cb8e2c5cdeecfaabcc8051a92c73755c7e6e2b), commit da [PR #48](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/pull/48). A referência de publicação é `release/v0.4.1-w5`. Conferir a tag e a release no [GitHub](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/releases) antes de atestar a publicação.
+
+## Histórico das deliberações
 
 **Work 1 concluído:** [parecer do Og](works/parecer-og-w1.md), aceito com ressalvas não impeditivas. Base técnica: `2fe8e0f85649b2e5548641eb96052c8aa1fb461f`. Tag anotada remota `v0.0.1` verificada em 07/12/2026, apontando à base técnica acima. Wiki não verificável pelo conector; não impeditiva. O proprietário autorizou expressamente o início do W2 em 07/12/2026. W2 entregou a revisão candidata, recebeu parecer em 07/12 e foi formalmente aceito em 09/12 mediante autorização do proprietário. Colab hospedado consta como validado no documento de transição do executor, sem reexecução pelo Og nesta integração. [Relatório](works/relatorio-w1.md) · [Transição](works/transicao-w2.md) · [Issues](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues).
 

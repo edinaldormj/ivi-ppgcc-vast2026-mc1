@@ -138,3 +138,9 @@ A decisão não substitui o gate de integridade, não autoriza merge, release ou
 ### Disposição do gate D-59 pelo Ogf (16/12/2026)
 
 O [parecer consolidado E2](works/parecer-ogf-w5-e2.md) é favorável ao encerramento da produção técnica W5, com ressalvas não impeditivas. O [plano W6](works/plano-w6.md) é proposta para deliberação. Preservar E1R-r8.1, W3-F/W4-D, releases, D-55 e D-58; A01 e slides finais pendentes. Não há autorização nova de início, merge, release ou submissão.
+
+## D-60 — Encerramento técnico do W5 e referência corretiva (17/12/2026)
+
+Produção técnica W5-E2 encerrada com ressalvas não impeditivas. W6 autorizado pelo proprietário. O proprietário escolheu a alternativa B. A tag `v0.4.0` aponta para a base anterior ao W5. O proprietário autorizou a versão corretiva `v0.4.1` sobre [41cb8e2c](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/commit/41cb8e2c5cdeecfaabcc8051a92c73755c7e6e2b), commit da [PR #48](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/pull/48). Preservar a publicação original e as versões precedentes. A comprovação da publicação corretiva exige conferir tag, commit, árvore e release pública. Ver [relatório de configuração](works/relatorio-git-w5.md).
+
+A [issue #12](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/12) recebe as obrigações acadêmicas de #11 e a validação independente. Preservar D-55 e D-58, E1R-r8.1, W3-F, W4-D e as ressalvas P05/P15. A integração de produtos W6, a versão final e a submissão seguem sujeitas às respectivas decisões do proprietário.
