@@ -1,5 +1,11 @@
 # Histórico
 
+## 17/12/2026 — Integração do W5
+
+- Produção técnica W5-E2 encerrada com ressalvas não impeditivas. W6 autorizado pelo proprietário.
+- A tag `v0.4.0` aponta para a base anterior ao W5. O proprietário autorizou a versão corretiva `v0.4.1` sobre [41cb8e2c](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/commit/41cb8e2c5cdeecfaabcc8051a92c73755c7e6e2b), commit da [PR #48](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/pull/48).
+- [Auditoria da PR #48 e transição para o W6](docs/works/relatorio-git-w5.md). Continuam pendentes a auditoria de reprodução, os slides, o vídeo e a submissão no SIGAA.
+
 ## Não publicado — governança W5 (16/12/2026)
 
 - Homologação E1R-r8.1; E2 autorizado, sem aceite integral de W5.
