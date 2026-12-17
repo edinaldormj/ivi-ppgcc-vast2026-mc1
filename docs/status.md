@@ -12,7 +12,7 @@
 | W5 | Produção técnica E2 encerrada com ressalvas não impeditivas | [Parecer](works/parecer-ogf-w5-e2.md) e [relatório de configuração](works/relatorio-git-w5.md). Base integrada em [41cb8e2c](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/commit/41cb8e2c5cdeecfaabcc8051a92c73755c7e6e2b). |
 | W6 | Autorizado | [Plano](works/plano-w6.md) e [#12](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/12). A01, A02, A03 e P14 em aberto. |
 
-A tag `v0.4.0` aponta para a base anterior ao W5. O proprietário autorizou a versão corretiva `v0.4.1` sobre [41cb8e2c](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/commit/41cb8e2c5cdeecfaabcc8051a92c73755c7e6e2b), commit da [PR #48](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/pull/48). A referência de publicação é `release/v0.4.1-w5`. Conferir a tag e a release no [GitHub](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/releases) antes de atestar a publicação.
+A tag `v0.4.0` aponta para a base anterior ao W5. A versão corretiva [`v0.4.1`](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/releases/tag/v0.4.1) foi publicada em 17/12/2026 e conferida no commit [41cb8e2c](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/commit/41cb8e2c5cdeecfaabcc8051a92c73755c7e6e2b), resultado da [PR #48](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/pull/48). A tag e a árvore foram verificadas após a publicação às 07h17min28s de Belém. A [issue #11](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/11) registra o encerramento administrativo.
 
 ## Histórico das deliberações
 

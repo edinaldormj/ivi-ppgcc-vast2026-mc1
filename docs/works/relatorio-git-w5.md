@@ -14,7 +14,13 @@ O proprietário escolheu preservar a publicação e autorizar `v0.4.1`. Reposici
 | Merge da #48 e alvo de `v0.4.1` | [`41cb8e2c5cdeecfaabcc8051a92c73755c7e6e2b`](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/commit/41cb8e2c5cdeecfaabcc8051a92c73755c7e6e2b) |
 | Árvore comum ao candidato e ao merge | `1d346c75ba7f444d054e11f5dc2a950b2d00a14c` |
 
-A branch [release/v0.4.1-w5](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/tree/release/v0.4.1-w5) foi conferida nesse commit. Na verificação após o merge, a tag e a release corretivas ainda estavam pendentes. A confirmação posterior deve constar na [issue #11](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/11) e no [catálogo de releases](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/releases). Usar o SHA da tabela mesmo que a documentação ou o W6 avancem na `main`.
+## Verificação após a publicação
+
+O GitHub registrou a [release v0.4.1](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/releases/tag/v0.4.1) em 17/12/2026 às 10h17min28s UTC (07h17min28s em Belém), com alvo [release/v0.4.1-w5](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/tree/release/v0.4.1-w5). A página pública e a API a identificaram como a versão mais recente na conferência. A release é definitiva, sem anexos enviados pelo usuário. O GitHub disponibiliza os arquivos de código-fonte em ZIP e tar.gz.
+
+A API confirmou que a tag aponta diretamente para o merge da #48 e que a árvore é a da tabela. A [comparação com o candidato](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/compare/20a5d6008791c7366f0b4f3503af15e841164151...v0.4.1) mostrou apenas o commit de integração e zero arquivos diferentes. A tag `v0.4.0` continuou em `17e5b9dc`.
+
+A [PR #49](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/pull/49) integrou dez arquivos de documentação e rastreabilidade em `70ac1ed724609b6e74d75d674f6c5cfc00a85d91`. Esse commit e o registro posterior da publicação ficam fora da árvore do W5. A [issue #11](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/11) documenta o encerramento administrativo e a transferência das obrigações acadêmicas para a [#12](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/12).
 
 ## Integração e histórico verificados
 
