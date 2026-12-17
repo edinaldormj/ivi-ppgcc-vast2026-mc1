@@ -9,8 +9,8 @@
 | W2 | Aceito com ressalvas não impeditivas; encerramento autorizado em 09/12 | [Parecer](works/parecer-og-w2.md); base candidata ec969b9396c758f854557d62c55af63f792db5cf; integração #16–19; tag v0.1.0 publicada e verificada no commit 971c010abbc428a916cde01438fe99c589d11016 |
 | W3 | Encerrado, aceito com ressalvas autorizadas | [Parecer final](works/parecer-og-w3.md); candidato congelado d42868aa; PR #30 integrada, 26/26 blobs conferidos; tag/release v0.2.0 publicada e verificada. |
 | W4 | Encerrado, aceito com ressalvas não impeditivas | [Parecer W4](works/parecer-og-w4.md); PRs #38/#39 integradas; release v0.3.0 verificada. |
-| W5 | Notebook E1R-r8.1 homologado; E2 autorizado | [Parecer](works/parecer-og-w5-e1r.md); relatório, respostas, kit visual e pacote final pendentes; slides e vídeo em trilha própria. |
-| W6 | Não autorizado | Aguardar gate E2 e deliberação específica. |
+| W5 | Produção técnica E2 aceita pelo Ogf com ressalvas não impeditivas | [Parecer consolidado](works/parecer-ogf-w5-e2.md); slides e vídeo pendentes; integração de governança proposta. |
+| W6 | Não autorizado | [Plano proposto](works/plano-w6.md); aguarda deliberação específica. |
 
 **Work 1 concluído:** [parecer do Og](works/parecer-og-w1.md), aceito com ressalvas não impeditivas. Base técnica: `2fe8e0f85649b2e5548641eb96052c8aa1fb461f`. Tag anotada remota `v0.0.1` verificada em 07/12/2026, apontando à base técnica acima. Wiki não verificável pelo conector; não impeditiva. O proprietário autorizou expressamente o início do W2 em 07/12/2026. W2 entregou a revisão candidata, recebeu parecer em 07/12 e foi formalmente aceito em 09/12 mediante autorização do proprietário. Colab hospedado consta como validado no documento de transição do executor, sem reexecução pelo Og nesta integração. [Relatório](works/relatorio-w1.md) · [Transição](works/transicao-w2.md) · [Issues](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues).
 
@@ -49,3 +49,11 @@ PRs técnicas #42, #43 e #44 permanecem abertas. A issue #11 permanece aberta at
 Ruleset [MC1 - Proteger main](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/rules/29738180) ativo, confirmado pelo Og via API: PR obrigatória, exclusão e atualização não fast-forward bloqueadas, discussões resolvidas, zero aprovações mínimas, sem bypass e sem checks obrigatórios no ruleset. A revisão e os gates do projeto permanecem vinculantes. Toda atualização da main passa por branch e PR, inclusive documentação. [Procedimento](configuracao.md).
 
 PR #42 apresentou conflito (`dirty`) com a evolução documental da main; a interseção de arquivos é `docs/traceability.csv`. PRs #43/#44 estavam sem conflitos e nenhuma das três apresentava discussão pendente na inspeção. Reconciliar a cadeia e verificar novamente no gate E2, preservando os candidatos e a governança. Nenhuma integração técnica autorizada por D-58. W5-E2 em consolidação, W6 não autorizado, v0.3.0 preservada.
+
+## Registro histórico D-59 — Recebimento E2 e gate preliminar Ogf (16/12/2026; superado pelo parecer consolidado abaixo)
+
+Produção COL declarada concluída pelo proprietário. Gate W5 pendente de verificação direta dos bytes do pacote técnico/kit; sete arquivos localizados na biblioteca, depósito no Drive reservado ainda não localizado. W6 receberá refinamentos não impeditivos, mediante autorização específica. Slides e vídeo pendentes conforme D-55. Main e candidatos preservados; #42 não mergeável, #43/#44 mergeáveis nas respectivas bases. [Registro preliminar Ogf](works/parecer-ogf-w5-preliminar.md).
+
+## Gate E2 — parecer consolidado Ogf (16/12/2026)
+
+Produção técnica W5 aceita com ressalvas não impeditivas. Pacote de 486 arquivos íntegro, 485/485 hashes, E1R-r8.1 50/50 fontes idênticas à homologada, W3-F/W4-D 9/9 e 22/22 preservados. Depósito E2 no Drive reservado confirmado. [Parecer](works/parecer-ogf-w5-e2.md) · [Proposta W6](works/plano-w6.md). Slides e vídeo pendentes; W6, merge técnico e release dependem de autorização. PR #42 em conflito; seis dos sete blobs da #44 divergem do E2. Não confundir aceite do E2 com entrega acadêmica final.
