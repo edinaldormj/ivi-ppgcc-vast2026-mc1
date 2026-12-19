@@ -1,5 +1,10 @@
 # Histórico
 
+## Candidata de 18/12/2026 · sem release
+
+- [W6-N2](docs/works/w6-n2.md) acrescenta o modelo r8.2, consultas recalculadas, onze figuras, quatro vistas complementares, tabela K3 completa e testes.
+- A projeção exclui o pacote incorporado reservado. W5-E2 e v0.4.1 preservados. Integração sujeita a revisão e autorização.
+
 ## 17/12/2026 — Integração do W5
 
 - Produção técnica W5-E2 encerrada com ressalvas não impeditivas. W6 autorizado pelo proprietário.

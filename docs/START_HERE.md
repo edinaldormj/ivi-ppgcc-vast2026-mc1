@@ -1,8 +1,12 @@
 # Comece aqui · MC1 TenantThread
 
-**Estado vigente em 17/12/2026** — Produção técnica W5-E2 encerrada com ressalvas não impeditivas. W6 autorizado pelo proprietário. A tag `v0.4.0` aponta para a base anterior ao W5. A versão corretiva [`v0.4.1`](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/releases/tag/v0.4.1) foi publicada em 17/12/2026 e conferida no commit [41cb8e2c](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/commit/41cb8e2c5cdeecfaabcc8051a92c73755c7e6e2b), resultado da [PR #48](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/pull/48). Consulte o [relatório de configuração](works/relatorio-git-w5.md) antes de selecionar a base de trabalho.
+## O acordo de HarborCrest · 18/12/2026
 
-O [plano W6](works/plano-w6.md) e a [issue #12](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/12) orientam as próximas atividades. Continuam pendentes a auditoria de reprodução, os slides, o vídeo e a submissão no SIGAA. D-58 continua em vigor. Os registros anteriores refletem a situação em cada data.
+Para reproduzir a candidata, siga o [guia W6-N2](works/w6-n2.md) e selecione o ZIP oficial uma vez no [notebook público](../notebooks/W6N_E1R_r8_2.ipynb). W6-A aceito com ressalvas. W6-N reportou conclusão técnica. Avaliação da projeção e autorização de integração pendentes. O ensaio no ambiente de gravação continua necessário. Consulte o [estado das frentes](status.md).
+
+**Referência histórica de 17/12/2026** — Produção técnica W5-E2 encerrada com ressalvas não impeditivas. W6 autorizado pelo proprietário. A tag `v0.4.0` aponta para a base anterior ao W5. A versão corretiva [`v0.4.1`](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/releases/tag/v0.4.1) foi publicada em 17/12/2026 e conferida no commit [41cb8e2c](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/commit/41cb8e2c5cdeecfaabcc8051a92c73755c7e6e2b), resultado da [PR #48](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/pull/48). Consulte o [relatório de configuração](works/relatorio-git-w5.md) antes de selecionar a base de trabalho.
+
+O [plano W6](works/plano-w6.md) e a [issue #12](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/12) orientam as próximas atividades. No marco de 17/12 ainda estavam pendentes a auditoria de reprodução, os slides, o vídeo e a submissão no SIGAA. D-58 continua em vigor. Os registros anteriores refletem a situação em cada data.
 
 **Estado anterior (16/12/2026):** [Plano Diretor v0.5 com adendos D-55–D-58](plan.md), base técnica v0.3.0 e notebook E1R-r8.1 homologado. W5-E2 autorizado; W6 não autorizado. [Parecer de homologação](works/parecer-og-w5-e1r.md). Os registros datados abaixo são históricos; prevalece a decisão mais recente.
 

@@ -63,3 +63,7 @@ Público-alvo: equipe jurídica fictícia da CivicLoom. A narrativa explica o in
 | VI — O desfecho | 12 | Comunicar |
 
 Indução, abdução, dedução, confrontação empírica e revisão atravessam a operação; testes discriminantes retrospectivos, não fabricação de eventos. Suspense deriva da descoberta, nunca ocultação de evidência contrária. Epígrafes de Sherlock Holmes após verificar obra e passagem no original, tradução própria indicada; não usar literatura como argumento empírico. Conclusão pode ser indeterminada; não alegar que hipóteses esgotam possibilidades. Avaliar compreensão por público não técnico em W6.
+
+## Correspondência vigente · W6-N2, 18/12/2026
+
+A [matriz das onze figuras](works/w6-n2.md#matriz) relaciona as vistas da candidata às tarefas do Atlas. As vistas 6.4.1 (V04), 7.3.1 (Q3), 7.4.1 (V05) e 9.2.1 (Q1) são complementares. A numeração editorial segue a revisão 3. W6-B4 revisão 4 está em preparação. As sete famílias e os artefatos W4-D permanecem congelados.

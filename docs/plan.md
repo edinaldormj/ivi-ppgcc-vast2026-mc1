@@ -173,3 +173,7 @@ Produção técnica W5 aceita em [parecer consolidado](works/parecer-ogf-w5-e2.m
 ## Atualização de 17/12/2026 — D-60
 
 Produção técnica W5-E2 encerrada com ressalvas não impeditivas. W6 autorizado pelo proprietário. A base de transição é [41cb8e2c](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/commit/41cb8e2c5cdeecfaabcc8051a92c73755c7e6e2b). Ver [relatório de configuração](works/relatorio-git-w5.md). O [plano W6](works/plano-w6.md) incorpora a orientação editorial do proprietário. W6-A audita a reprodução e a compreensão. W6-B revisa primeiro as respostas Q1–Q3 e depois o relatório. W6-C prepara a apresentação e o roteiro com o proprietário, responsável pela gravação, publicação do vídeo e submissão. W6-D verifica a configuração e o encerramento. Continuam pendentes a auditoria de reprodução, os slides, o vídeo e a submissão no SIGAA.
+
+## Acompanhamento em 18/12/2026 · W6
+
+O [plano operacional](works/plano-w6.md) distingue a auditoria W6-A já aceita com ressalvas da validação em ambiente de gravação. A [candidata r8.2](works/w6-n2.md) aguarda avaliação. W6-B4 prepara a revisão 4. W6-C usará a narrativa consolidada para slides e roteiro. Conferir a entrega acadêmica antes de tratar do encerramento e da eventual versão definitiva. O calendário acadêmico independe do merge.
