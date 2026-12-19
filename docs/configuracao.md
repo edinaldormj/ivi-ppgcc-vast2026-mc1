@@ -49,3 +49,9 @@ Inspeção em 16/12/2026, antes da atualização D-58: PR #42 (base main) aprese
 A tag `v0.4.0` aponta para a base anterior ao W5. O proprietário autorizou a versão corretiva `v0.4.1` sobre [41cb8e2c](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/commit/41cb8e2c5cdeecfaabcc8051a92c73755c7e6e2b), commit da [PR #48](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/pull/48). A branch `release/v0.4.1-w5` foi criada nesse ponto para separar a base do W5 de atualizações posteriores da `main`. Preservar essa branch e as cinco branches históricas. O [relatório de configuração](works/relatorio-git-w5.md) documenta a reconciliação de #42–#44 e #47.
 
 Antes de publicar, comparar o alvo com o SHA completo do merge e a árvore homologada. Depois da publicação, resolver a tag até o commit, comparar a árvore e conferir o estado público da release. Registrar o resultado na [issue #11](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/11). Uma branch ou uma autorização isolada não comprova publicação.
+
+## Candidata W6-N2 · 18/12/2026
+
+A publicação corretiva descrita acima foi verificada em v0.4.1. A branch `w6/n2-integracao-r8-2` parte de `3825c7c98e24af6f1d76197a339dbfef0d58c8c5`. O [guia](works/w6-n2.md) identifica a fonte, os limites da projeção e os testes. O [manifesto](works/w6-n2.sha256) cobre os arquivos da proposta exceto a própria lista. Compare também a árvore e o histórico de commits da PR antes da deliberação.
+
+Conferir novamente base, head, conflitos, discussões e verificações conforme D-58. D-60 e a referência r8.1 continuam vigentes. A candidata não altera tags. A revisão para v1.0.0 exige decisão posterior, validação final e inventário autorizado para publicação.

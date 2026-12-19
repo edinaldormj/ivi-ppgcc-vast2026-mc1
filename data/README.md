@@ -2,6 +2,10 @@
 
 Os insumos permanecem no Drive. [manifest.json](manifest.json) identifica 11 arquivos por nome, tamanho e SHA-256, além de três membros do ZIP e quatro documentos W0. Os endereços e as revisões detalhadas estão no manifesto de acesso do Drive indicado em START_HERE.md. Baixe o ZIP MC1 pelo manifesto de acesso e coloque-o em `data/raw/` ou use uma variável de ambiente com caminho absoluto. Os horários sintéticos permanecem como registrados.
 
+## Reprodução da candidata W6-N2
+
+Use o [guia da r8.2](../docs/works/w6-n2.md) com apenas o ZIP oficial do MC1. O fluxo abaixo permanece como referência para a fundação e os notebooks históricos.
+
 ## Instalar e executar localmente
 
 Na raiz do projeto, com Python 3.12, use um ambiente virtual. Os pacotes fixados são dependências diretas. O executor Jupyter em lote utiliza nbconvert e ipykernel. Para abrir interativamente, selecione o mesmo kernel em sua interface Jupyter. NetworkX pode ser adicionado no Work que efetivamente precisar dele.
