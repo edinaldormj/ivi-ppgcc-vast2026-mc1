@@ -1,8 +1,8 @@
 # Comece aqui · MC1 TenantThread
 
-## O acordo de HarborCrest · 18/12/2026
+## O acordo de HarborCrest · 19/12/2026
 
-Para reproduzir a candidata, siga o [guia W6-N2](works/w6-n2.md) e selecione o ZIP oficial uma vez no [notebook público](../notebooks/W6N_E1R_r8_2.ipynb). W6-A aceito com ressalvas. W6-N reportou conclusão técnica. Avaliação da projeção e autorização de integração pendentes. O ensaio no ambiente de gravação continua necessário. Consulte o [estado das frentes](status.md).
+Para reproduzir a projeção pública simplificada da E1R-r8.2, siga o [guia W6-N2](works/w6-n2.md) e selecione o ZIP oficial uma vez no [notebook público](../notebooks/W6N_E1R_r8_2.ipynb). O notebook acadêmico integral permanece reservado. O Ogf aceitou a revisão 4 do W6-B4 e liberou o W6-C para produzir a apresentação. A PR #51 recebeu aceite técnico com ressalvas documentais não impeditivas e aguarda autorização expressa do proprietário para o merge. O ensaio no ambiente de gravação continua necessário. Consulte o [estado das frentes](status.md).
 
 **Referência histórica de 17/12/2026** — Produção técnica W5-E2 encerrada com ressalvas não impeditivas. W6 autorizado pelo proprietário. A tag `v0.4.0` aponta para a base anterior ao W5. A versão corretiva [`v0.4.1`](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/releases/tag/v0.4.1) foi publicada em 17/12/2026 e conferida no commit [41cb8e2c](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/commit/41cb8e2c5cdeecfaabcc8051a92c73755c7e6e2b), resultado da [PR #48](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/pull/48). Consulte o [relatório de configuração](works/relatorio-git-w5.md) antes de selecionar a base de trabalho.
 

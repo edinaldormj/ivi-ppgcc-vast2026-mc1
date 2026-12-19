@@ -6,7 +6,7 @@
 "V02","Evento","formulário","index.htm com links relativos; vídeo do processo visual; figuras por questão (até cerca de seis) e cerca de 250 palavras por resposta","W6","Checklist caso haja submissão ao evento","T12"
 "V03","Evento","formulário","Registrar equipe, contato principal, condição estudantil, ferramentas, esforço e autorização de publicação; reflexões sobre dados e IA opcionais","W6","Metadados do formulário revisados se houver submissão","T12"
 "A01","Disciplina","orientação informada","Vídeo apresentando os resultados","W5/W6","Vídeo de 15–30 min com demonstração e respostas às três questões. Conferência pendente","T11/T12"
-"A02","Acadêmico","preferência do proprietário","Relatório técnico-acadêmico central, notebook Colab/Jupyter e slides","W5/W6","Slides de até 10 MB e apoios coerentes. E2 técnico aceito com ressalvas, revisão 4 e validação final pendentes","T11/T12"
+"A02","Acadêmico","preferência do proprietário","Relatório técnico-acadêmico central, notebook Colab/Jupyter e slides","W5/W6","Slides de até 10 MB e apoios coerentes. E2 técnico aceito com ressalvas. Revisão 4 aceita pelo Ogf. W6-C liberado para produzir a apresentação. Validação final pendente","T11/T12"
 "A03","Acadêmico","cronograma","Meta 18/12 e prazo 20/12/2026; demais marcos flexíveis","W6","Conferência e submissão no SIGAA até 20/12/2026 às 23h59. Comprovação pendente","T12"
 "P01","Projeto","D-07/D-10/D-12","Completar contexto e participantes e preservar original e normalização auditada","W2","Chaves, nulos, campos e contagens reconciliados","T01"
 "P02","Projeto","D-11","Reconstrução auditável S0/S1/S2","W2","Todos os 749 valores localizáveis, com 174 candidatos separados","T02"

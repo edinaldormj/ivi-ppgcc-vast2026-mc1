@@ -1,4 +1,4 @@
-# Estado do projeto · 18/12/2026
+# Estado do projeto · 19/12/2026
 
 | Frente | Estado | Verificação ou próxima decisão |
 |---|---|---|
@@ -10,13 +10,13 @@
 | W3 | Encerrado, aceito com ressalvas autorizadas | [Parecer final](works/parecer-og-w3.md); candidato congelado d42868aa; PR #30 integrada, 26/26 blobs conferidos; tag/release v0.2.0 publicada e verificada. |
 | W4 | Encerrado, aceito com ressalvas não impeditivas | [Parecer W4](works/parecer-og-w4.md); PRs #38/#39 integradas; release v0.3.0 verificada. |
 | W5 | Produção técnica E2 encerrada com ressalvas não impeditivas | [Parecer](works/parecer-ogf-w5-e2.md) e [relatório de configuração](works/relatorio-git-w5.md). Base integrada em [41cb8e2c](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/commit/41cb8e2c5cdeecfaabcc8051a92c73755c7e6e2b). |
-| W6 | Em curso · W6-A aceito com ressalvas, W6-N2 em avaliação | [Plano](works/plano-w6.md) e [#12](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/12). A01, A02, A03 e P14 em aberto. |
+| W6 | Em curso · W6-A aceito com ressalvas, revisão 4 aceita e W6-C liberado | [Plano](works/plano-w6.md) e [#12](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/12). A01, A02, A03 e P14 em aberto. |
 
 A tag `v0.4.0` aponta para a base anterior ao W5. A versão corretiva [`v0.4.1`](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/releases/tag/v0.4.1) foi publicada em 17/12/2026 e conferida no commit [41cb8e2c](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/commit/41cb8e2c5cdeecfaabcc8051a92c73755c7e6e2b), resultado da [PR #48](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/pull/48). A tag e a árvore foram verificadas após a publicação às 07h17min28s de Belém. A [issue #11](https://github.com/edinaldormj/ivi-ppgcc-vast2026-mc1/issues/11) registra o encerramento administrativo.
 
-## Acompanhamento W6 · 18/12/2026
+## Acompanhamento W6 · 19/12/2026
 
-O proprietário aprovou visualmente W6-B4 revisão 3. A revisão 4 trata das quatro vistas complementares. A [projeção W6-N2](works/w6-n2.md) deriva da candidata W6-N. A leitura favorável à apresentação depende do ensaio de gravação. A homologação da r8.1 permanece válida. P05 e P15 mantêm as ressalvas. P14 registra inspeção por IA de onze tarefas, sete atendidas e quatro parciais. A avaliação com leitores permanece pendente.
+O proprietário aprovou visualmente W6-B4 revisão 3. O Ogf aceitou editorialmente a revisão 4 e liberou o W6-C para produzir a apresentação. Após avaliação independente, o Ogf aceitou tecnicamente a PR #51 com ressalvas documentais não impeditivas. A [projeção pública simplificada](works/w6-n2.md) deriva do notebook acadêmico integral E1R-r8.2, que permanece reservado. O merge requer autorização expressa do proprietário. A demonstração ainda exige ensaio no ambiente de gravação. A homologação da r8.1 permanece válida. P05 e P15 mantêm as ressalvas. P14 registra inspeção por IA de onze tarefas, sete atendidas e quatro parciais. A avaliação com leitores permanece pendente.
 
 ## Histórico das deliberações
 

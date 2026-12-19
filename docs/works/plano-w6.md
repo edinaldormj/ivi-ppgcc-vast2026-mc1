@@ -1,13 +1,13 @@
 # Mobilização do W6 — Ogf
 
-## Situação em 18/12/2026
+## Situação em 19/12/2026
 
 | Frente | Resultado e dependência |
 |---|---|
 | W6-A | Aceito com ressalvas pelo Ogf. P14 teve inspeção por IA, com sete tarefas atendidas e quatro parciais. Faltam leitores e validação no ambiente de apresentação. |
-| W6-B | Revisão 3 aprovada visualmente pelo proprietário. Outro executor prepara a revisão 4 com 6.4.1, 7.3.1, 7.4.1 e 9.2.1. |
-| W6-N e N2 | Conclusão técnica reportada. A [projeção pública](w6-n2.md) está sujeita a parecer e autorização. Para gravar, conferir janela, canal, cenários e mapa no ambiente escolhido. Preservar r8.1 como alternativa. |
-| W6-C | Consolidar roteiro e slides de até 10 MB após a revisão 4. O proprietário grava e publica o vídeo de 15–30 minutos e submete no SIGAA até 20/12/2026 às 23h59. A01, A02 e A03 abertas. |
+| W6-B | Revisão 3 aprovada visualmente pelo proprietário. O Ogf aceitou editorialmente a revisão 4 do W6-B4. A [matriz definitiva](w6-n2.md#matriz) identifica as figuras 04A–04C, 06A–06C e 07. |
+| W6-N e N2 | O Ogf aceitou tecnicamente a PR #51 com ressalvas documentais não impeditivas. O merge da [projeção pública simplificada](w6-n2.md) exige autorização expressa do proprietário. A E1R-r8.2 integral continua reservada. Para gravar, conferir janela, canal, cenários e mapa no ambiente escolhido. Preservar r8.1 como alternativa. |
+| W6-C | O Ogf liberou a produção da apresentação. Preparar o roteiro e os slides de até 10 MB com base na revisão 4 aceita. O proprietário grava e publica o vídeo de 15–30 minutos e submete no SIGAA até 20/12/2026 às 23h59. A01, A02 e A03 abertas. |
 | W6-D | Conferir entregas, permissões de publicação e aceite final em deliberação própria. Manter P05, P14 e P15 com ressalvas. |
 
 A integração no GitHub segue em paralelo e não condiciona a gravação.
